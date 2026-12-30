@@ -35,11 +35,7 @@ Use Linux, Bash, GNU coreutils and Python 3.12. From a release ZIP, verify its d
     python3 -m pip install -r requirements.txt
     bash VERIFY_CONSOLIDATED.sh
 
-For complete historical raw-input replay supply the original, separately held v1.4.0 ZIP.
-
-    bash VERIFY_CONSOLIDATED.sh /path/to/BeyondBitWidth_GitHub_v1.4.0.zip
-
-Required SHA-256 is d1bf5bca266d912ee7d7f8abd0e3e8aebde3cc04e19ff75308fafa332c2333f7. This mode checks the original inventory, extracts a new local private copy under the temporary directory and runs its historical suite. Leave that copy private. The no-argument mode verifies distributed historical records, source inventory projections and the later numerical analyses without restricted inputs. Historical scripts and embedded manifests refer to their original source layouts. Use the root command above for this release.
+The no-argument mode verifies distributed historical records, source inventory projections and the later numerical analyses without restricted inputs. Historical scripts and embedded manifests refer to their original source layouts. Use the root command above for this release.
 
 The tree preserves historical code, data structure, predictions, scores and statistics. Restricted inputs, calibration text, generated sequences and token arrays are omitted or replaced with digests. Operational logs, correspondence and text-generating calibration utilities are withheld. verification/v140/tree.json tracks the original file hashes and distribution paths. Archived manifests are provenance only. Model snapshots and raw private sources are required for GPU regeneration.
 

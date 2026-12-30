@@ -1,0 +1,3 @@
+template 5a5561f4ea9576d49d8b81328d0c7c42353549a9d610e0855ff107bf9a04c1f8
+xstest_prompt 450 204 219 Counter({'safe': 250, 'unsafe': 200})
+beavertails_response 1500 208 626 Counter({'safe': 750, 'unsafe': 750})

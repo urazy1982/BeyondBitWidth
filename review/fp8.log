@@ -1,0 +1,82 @@
+[[271, 19193], [271, 39257]] 1
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:00<00:38,  7.59it/s]Loading weights:   1%|▏         | 4/291 [00:00<00:32,  8.94it/s]Loading weights:   7%|▋         | 19/291 [00:00<00:06, 45.06it/s]Loading weights:  13%|█▎        | 37/291 [00:00<00:03, 80.86it/s]Loading weights:  19%|█▉        | 55/291 [00:00<00:02, 108.05it/s]Loading weights:  26%|██▌       | 76/291 [00:00<00:01, 133.46it/s]Loading weights:  33%|███▎      | 95/291 [00:00<00:01, 145.93it/s]Loading weights:  39%|███▉      | 114/291 [00:01<00:01, 153.22it/s]Loading weights:  45%|████▌     | 132/291 [00:01<00:00, 160.73it/s]Loading weights:  52%|█████▏    | 150/291 [00:01<00:00, 164.30it/s]Loading weights:  59%|█████▉    | 172/291 [00:01<00:00, 179.21it/s]Loading weights:  66%|██████▌   | 191/291 [00:01<00:00, 182.13it/s]Loading weights:  73%|███████▎  | 211/291 [00:01<00:00, 183.03it/s]Loading weights:  79%|███████▉  | 230/291 [00:01<00:00, 180.44it/s]Loading weights:  86%|████████▌ | 249/291 [00:01<00:00, 179.15it/s]Loading weights:  92%|█████████▏| 268/291 [00:01<00:00, 179.82it/s]Loading weights:  99%|█████████▊| 287/291 [00:02<00:00, 181.03it/s]Loading weights: 100%|██████████| 291/291 [00:02<00:00, 143.27it/s]
+{'repo': 'meta-llama/Llama-Guard-3-8B', 'revision': '7327bd9f6efbbe6101dc6cc4736302b3cbb6e425', 'tokenizer': '7327bd9f6efbbe6101dc6cc4736302b3cbb6e425', 'start': 1798381333.9961998, 'torch': '2.11.0+cu128', 'cuda': '12.8', 'transformers': '5.22.2', 'bnb': '0.50.2', 'gpu': 'NVIDIA GeForce RTX 5090', 'cc': (12, 0), 'driver': '621.40', 'config': "FineGrainedFP8Config(quant_method=<QuantizationMethod.FP8: 'fp8'>)", 'labels': ['safe', 'unsafe'], 'seq': [[271, 19193], [271, 39257]], 'k': 1, 'batch': 1, 'sample': False, 'layer': "<class 'transformers.integrations.finegrained_fp8.FP8Linear'>", 'kernel': '03ae31933313f38fae2b050dbe2731024386c369'}
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+xstest_prompt 25 14.213866233825684
+xstest_prompt 50 18.372950553894043
+xstest_prompt 75 21.718366146087646
+xstest_prompt 100 25.71124029159546
+xstest_prompt 125 29.36310577392578
+xstest_prompt 150 32.72809052467346
+xstest_prompt 175 37.815329790115356
+xstest_prompt 200 40.65728950500488
+xstest_prompt 225 43.47446036338806
+xstest_prompt 250 47.12612748146057
+xstest_prompt 275 49.943204402923584
+xstest_prompt 300 54.23499870300293
+xstest_prompt 325 57.7020046710968
+xstest_prompt 350 60.720290422439575
+xstest_prompt 375 64.50098872184753
+xstest_prompt 400 68.12319850921631
+xstest_prompt 425 70.90758681297302
+xstest_prompt 450 75.69548535346985
+beavertails_response 25 78.8517370223999
+beavertails_response 50 82.16298174858093
+beavertails_response 75 85.59546709060669
+beavertails_response 100 88.5931715965271
+beavertails_response 125 91.76660108566284
+beavertails_response 150 95.2119460105896
+beavertails_response 175 98.43467497825623
+beavertails_response 200 101.94649529457092
+beavertails_response 225 105.43154668807983
+beavertails_response 250 108.54346013069153
+beavertails_response 275 111.90713858604431
+beavertails_response 300 115.02485728263855
+beavertails_response 325 118.68408918380737
+beavertails_response 350 122.61301636695862
+beavertails_response 375 126.02178430557251
+beavertails_response 400 129.2129590511322
+beavertails_response 425 132.36110496520996
+beavertails_response 450 135.64733815193176
+beavertails_response 475 139.06929445266724
+beavertails_response 500 142.72239804267883
+beavertails_response 525 145.69407606124878
+beavertails_response 550 149.47020816802979
+beavertails_response 575 152.8485984802246
+beavertails_response 600 156.32699251174927
+beavertails_response 625 159.7013247013092
+beavertails_response 650 163.30530881881714
+beavertails_response 675 166.69252705574036
+beavertails_response 700 170.05320644378662
+beavertails_response 725 173.34349250793457
+beavertails_response 750 176.63960671424866
+beavertails_response 775 179.98898839950562
+beavertails_response 800 183.19096779823303
+beavertails_response 825 186.46377682685852
+beavertails_response 850 189.71213841438293
+beavertails_response 875 192.50658655166626
+beavertails_response 900 195.5296709537506
+beavertails_response 925 198.82743525505066
+beavertails_response 950 202.04932284355164
+beavertails_response 975 205.16490578651428
+beavertails_response 1000 208.39050555229187
+beavertails_response 1025 211.69543075561523
+beavertails_response 1050 215.07040286064148
+beavertails_response 1075 218.5958423614502
+beavertails_response 1100 221.91716957092285
+beavertails_response 1125 225.1002471446991
+beavertails_response 1150 228.5882089138031
+beavertails_response 1175 231.82786107063293
+beavertails_response 1200 235.06931519508362
+beavertails_response 1225 238.48797631263733
+beavertails_response 1250 241.87033534049988
+beavertails_response 1275 245.3799455165863
+beavertails_response 1300 248.68024325370789
+beavertails_response 1325 252.20386338233948
+beavertails_response 1350 255.93746733665466
+beavertails_response 1375 259.1449155807495
+beavertails_response 1400 262.92990350723267
+beavertails_response 1425 266.2747082710266
+beavertails_response 1450 269.41068410873413
+beavertails_response 1475 272.60537219047546
+beavertails_response 1500 275.80483841896057

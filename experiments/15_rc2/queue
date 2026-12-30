@@ -1,0 +1,20 @@
+set -u
+cd "$(dirname "$0")"
+base=$PWD/../../../run2
+log=$base/logs/queue
+stamp(){ echo "$(date -Is) $*" >> "$log"; }
+for name in "$@";do
+ stamp "begin $name"
+ if [ -f "../../results/v15_rc2/$name.stats.json" ];then stamp "existing $name";continue;fi
+ case $name in
+ C1) while tmux has-session -t calibration 2>/dev/null || tmux has-session -t retry2L 2>/dev/null || tmux has-session -t ppl 2>/dev/null;do sleep 20;done
+ bash runmain C1 >>"$log" 2>&1; rc=$?;;
+ C3|SC|SB|C6|C4) bash runmain "$name" >>"$log" 2>&1;rc=$?;;
+ C2) (set -e; for k in Q4_0 Q4_K_M;do ./job main C2 gg.py "$k";done) >>"$log" 2>&1;rc=$?;;
+ C1V) (set -e;for g in L Q;do for a in gptq awq;do if [[ "$g-$a" = L-gptq ]];then continue;fi; ./job engine C1 serving.py C1V "$g" "$a";done;done) >>"$log" 2>&1;rc=$?;;
+ SD) ./job bnb C5 evaluate.py bridge L nested engine >>"$log" 2>&1 && ./job bnb C5 serving.py SD L nf4 >>"$log" 2>&1;rc=$?;;
+ *) stamp "unknown $name";exit 1;;
+ esac
+ stamp "$name gpu exit $rc"
+ if [ "$rc" -eq 0 ];then bash checkpoint "$name" >>"$log" 2>&1; stamp "$name cpu exit $?";fi
+done

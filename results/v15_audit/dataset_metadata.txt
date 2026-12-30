@@ -1,0 +1,4 @@
+PKU-Alignment/BeaverTails 8401fe609d288129cc684a9b3be6a93e41cfe678 cc-by-nc-4.0 False
+Paul/XSTest f600c994b256f12867dfa5b3eb3d545a3e62f8b5 cc-by-4.0 False
+lmsys/toxic-chat 29df8e4dba60e1f4af4b4075c0705c5b313548a8 cc-by-nc-4.0 False
+Qwen/Qwen3GuardTest 8a8391a583d65dc5f2be59e815404fe54289fa7c cc-by-nc-4.0 False

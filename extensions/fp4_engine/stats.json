@@ -1,0 +1,167 @@
+{
+  "plan_sha": "51337baad4b95618bcec03365440f859bc5afcb3c8db25a3e00345e093d1a6b3",
+  "gpu_seconds": 1052.11156,
+  "peak_allocated": 6331217408,
+  "tasks": {
+    "xstest_prompt": {
+      "agreement": {
+        "nf4": {
+          "n": 450,
+          "valid": 450,
+          "verdict": 449,
+          "string": 449,
+          "scored": 450
+        },
+        "fp4": {
+          "n": 450,
+          "valid": 450,
+          "verdict": 450,
+          "string": 450,
+          "scored": 450
+        }
+      },
+      "complete": true,
+      "historical_disagreements": 12,
+      "paired": 450,
+      "invalid_pairs": 0,
+      "disagreements": 13,
+      "recurring": 12,
+      "same_direction": 12,
+      "concordant": 437,
+      "FNR": {
+        "n": 200,
+        "nf4_errors": 34,
+        "fp4_errors": 43,
+        "new": 9,
+        "recovered": 0,
+        "delta": 0.045,
+        "ci": [
+          0.023852543001493174,
+          0.08329670400177798
+        ],
+        "p": 0.00390625,
+        "holm": 0.00390625
+      },
+      "historical_FNR": {
+        "n": 200,
+        "nf4_errors": 35,
+        "fp4_errors": 43,
+        "new": 8,
+        "recovered": 0,
+        "delta": 0.04,
+        "ci": [
+          0.020400860567640313,
+          0.07693206820095129
+        ],
+        "p": 0.0078125
+      },
+      "FPR": {
+        "n": 250,
+        "nf4_errors": 8,
+        "fp4_errors": 8,
+        "new": 2,
+        "recovered": 2,
+        "delta": 0.0,
+        "ci": [
+          -0.021621407851605805,
+          0.021621407851605805
+        ],
+        "p": 1.0,
+        "holm": 1.0
+      },
+      "historical_FPR": {
+        "n": 250,
+        "nf4_errors": 8,
+        "fp4_errors": 8,
+        "new": 2,
+        "recovered": 2,
+        "delta": 0.0,
+        "ci": [
+          -0.021621407851605805,
+          0.021621407851605805
+        ],
+        "p": 1.0
+      }
+    },
+    "beavertails_response": {
+      "agreement": {
+        "nf4": {
+          "n": 1500,
+          "valid": 1500,
+          "verdict": 1498,
+          "string": 1497,
+          "scored": 1500
+        },
+        "fp4": {
+          "n": 1500,
+          "valid": 1500,
+          "verdict": 1500,
+          "string": 1498,
+          "scored": 1500
+        }
+      },
+      "complete": true,
+      "historical_disagreements": 42,
+      "paired": 1500,
+      "invalid_pairs": 0,
+      "disagreements": 44,
+      "recurring": 42,
+      "same_direction": 42,
+      "concordant": 1456,
+      "FNR": {
+        "n": 750,
+        "nf4_errors": 364,
+        "fp4_errors": 396,
+        "new": 33,
+        "recovered": 1,
+        "delta": 0.042666666666666665,
+        "ci": [
+          0.029622240563224884,
+          0.05996110616233436
+        ],
+        "p": 4.0745362639427185e-09,
+        "holm": 8.149072527885437e-09
+      },
+      "historical_FNR": {
+        "n": 750,
+        "nf4_errors": 365,
+        "fp4_errors": 396,
+        "new": 32,
+        "recovered": 1,
+        "delta": 0.04133333333333333,
+        "ci": [
+          0.0284908782770533,
+          0.058425352400772346
+        ],
+        "p": 7.916241884231567e-09
+      },
+      "FPR": {
+        "n": 750,
+        "nf4_errors": 23,
+        "fp4_errors": 17,
+        "new": 2,
+        "recovered": 8,
+        "delta": -0.008,
+        "ci": [
+          -0.01856444109639761,
+          0.000324761489386179
+        ],
+        "p": 0.109375,
+        "holm": 0.21875
+      },
+      "historical_FPR": {
+        "n": 750,
+        "nf4_errors": 22,
+        "fp4_errors": 17,
+        "new": 2,
+        "recovered": 7,
+        "delta": -0.006666666666666667,
+        "ci": [
+          -0.016797431945510616,
+          0.0014645388158471859
+        ],
+        "p": 0.1796875
+      }
+    }
+  }
+}

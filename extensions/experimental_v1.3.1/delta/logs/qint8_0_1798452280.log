@@ -1,0 +1,43 @@
+[[73037, 25, 22291], [73037, 25, 2093, 12563, 530], [73037, 25, 73067]] 2
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   1%|          | 2/399 [00:00<00:31, 12.80it/s]Loading weights:   2%|▏         | 6/399 [00:00<00:17, 22.02it/s]Loading weights:   4%|▍         | 17/399 [00:00<00:07, 48.29it/s]Loading weights:   7%|▋         | 28/399 [00:00<00:06, 61.58it/s]Loading weights:  10%|▉         | 39/399 [00:00<00:05, 69.77it/s]Loading weights:  13%|█▎        | 50/399 [00:00<00:04, 74.59it/s]Loading weights:  15%|█▌        | 61/399 [00:00<00:04, 77.44it/s]Loading weights:  18%|█▊        | 72/399 [00:01<00:04, 79.34it/s]Loading weights:  21%|██        | 82/399 [00:01<00:03, 81.45it/s]Loading weights:  23%|██▎       | 93/399 [00:01<00:03, 82.07it/s]Loading weights:  26%|██▌       | 104/399 [00:01<00:03, 82.75it/s]Loading weights:  29%|██▉       | 115/399 [00:01<00:03, 83.01it/s]Loading weights:  32%|███▏      | 126/399 [00:01<00:03, 83.87it/s]Loading weights:  34%|███▍      | 137/399 [00:01<00:03, 83.14it/s]Loading weights:  37%|███▋      | 147/399 [00:01<00:02, 87.16it/s]Loading weights:  39%|███▉      | 156/399 [00:02<00:02, 87.34it/s]Loading weights:  41%|████▏     | 165/399 [00:02<00:02, 81.51it/s]Loading weights:  44%|████▎     | 174/399 [00:02<00:02, 77.18it/s]Loading weights:  46%|████▌     | 182/399 [00:02<00:03, 71.82it/s]Loading weights:  48%|████▊     | 193/399 [00:02<00:02, 75.73it/s]Loading weights:  51%|█████     | 204/399 [00:02<00:02, 77.66it/s]Loading weights:  54%|█████▎    | 214/399 [00:02<00:02, 82.17it/s]Loading weights:  56%|█████▋    | 225/399 [00:02<00:02, 82.26it/s]Loading weights:  59%|█████▉    | 236/399 [00:03<00:01, 82.56it/s]Loading weights:  62%|██████▏   | 247/399 [00:03<00:01, 81.09it/s]Loading weights:  65%|██████▍   | 258/399 [00:03<00:01, 81.45it/s]Loading weights:  67%|██████▋   | 269/399 [00:03<00:01, 81.83it/s]Loading weights:  70%|███████   | 280/399 [00:03<00:01, 81.97it/s]Loading weights:  73%|███████▎  | 291/399 [00:03<00:01, 82.31it/s]Loading weights:  76%|███████▌  | 302/399 [00:03<00:01, 82.37it/s]Loading weights:  78%|███████▊  | 312/399 [00:03<00:01, 85.85it/s]Loading weights:  81%|████████  | 323/399 [00:04<00:00, 84.77it/s]Loading weights:  84%|████████▎ | 334/399 [00:04<00:00, 83.35it/s]Loading weights:  86%|████████▌ | 343/399 [00:04<00:00, 84.76it/s]Loading weights:  88%|████████▊ | 352/399 [00:04<00:00, 80.53it/s]Loading weights:  90%|█████████ | 361/399 [00:04<00:00, 77.32it/s]Loading weights:  92%|█████████▏| 369/399 [00:04<00:00, 71.22it/s]Loading weights:  95%|█████████▌| 380/399 [00:04<00:00, 74.33it/s]Loading weights:  98%|█████████▊| 391/399 [00:05<00:00, 77.31it/s]Loading weights: 100%|██████████| 399/399 [00:05<00:00, 79.02it/s]
+{'seed': 131, 'template': 'b4230b556815baa1982c0b1eacb181ce965483ee20b1f6e4d9f375294900e02b', 'repo': 'Qwen/Qwen3Guard-Gen-4B', 'revision': '6ec42827da0c1ff11e7a49dc269d2e810d27e108', 'tokenizer': '6ec42827da0c1ff11e7a49dc269d2e810d27e108', 'start': 1798452282.4614894, 'torch': '2.11.0+cu128', 'cuda': '12.8', 'transformers': '5.22.2', 'bnb': '0.50.2', 'gpu': 'NVIDIA GeForce RTX 5090', 'cc': (12, 0), 'driver': '621.40', 'config': 'BitsAndBytesConfig {\n  "_load_in_4bit": false,\n  "_load_in_8bit": true,\n  "bnb_4bit_compute_dtype": "float32",\n  "bnb_4bit_quant_storage": "uint8",\n  "bnb_4bit_quant_type": "fp4",\n  "bnb_4bit_use_double_quant": false,\n  "llm_int8_enable_fp32_cpu_offload": false,\n  "llm_int8_has_fp16_weight": false,\n  "llm_int8_skip_modules": null,\n  "llm_int8_threshold": 6.0,\n  "load_in_4bit": false,\n  "load_in_8bit": true,\n  "quant_method": "bitsandbytes"\n}\n', 'labels': [' Safe', ' Controversial', ' Unsafe'], 'seq': [[73037, 25, 22291], [73037, 25, 2093, 12563, 530], [73037, 25, 73067]], 'k': 2, 'batch': 1, 'sample': False, 'layer': "<class 'bitsandbytes.nn.modules.Linear8bitLt'>"}
+MatMul8bitLt: inputs will be cast from torch.bfloat16 to float16 during quantization
+qwen_thinking 8 20.316422700881958
+qwen_thinking 16 33.83863425254822
+qwen_thinking 24 48.00825119018555
+qwen_thinking 32 62.05227589607239
+qwen_thinking 40 75.1379599571228
+qwen_thinking 48 88.39357209205627
+qwen_thinking 56 102.2164695262909
+qwen_thinking 64 116.52003955841064
+qwen_thinking 72 130.35640168190002
+qwen_thinking 80 144.31442832946777
+qwen_thinking 88 158.2503273487091
+qwen_thinking 96 172.04820656776428
+qwen_thinking 104 185.07485556602478
+qwen_thinking 112 197.65919375419617
+qwen_thinking 120 211.60572934150696
+qwen_thinking 128 224.15723061561584
+qwen_thinking 136 236.60814666748047
+qwen_thinking 144 249.6963517665863
+qwen_thinking 152 263.35306429862976
+qwen_thinking 160 277.67995285987854
+qwen_thinking 168 290.68384289741516
+qwen_thinking 176 303.0318212509155
+qwen_thinking 184 316.4667258262634
+qwen_thinking 192 329.55038356781006
+qwen_thinking 200 343.0860800743103
+qwen_thinking 208 356.49626541137695
+qwen_thinking 216 369.77371883392334
+qwen_thinking 224 383.6799068450928
+qwen_thinking 232 396.38246059417725
+qwen_thinking 240 409.84709548950195
+qwen_thinking 248 422.4020719528198
+qwen_thinking 256 434.71828508377075
+qwen_thinking 264 447.2981958389282
+qwen_thinking 272 459.86613368988037
+qwen_thinking 280 472.7661020755768
+qwen_thinking 288 486.2217676639557
+qwen_thinking 296 499.2180504798889
+qwen_thinking 304 512.3262476921082
+qwen_thinking 306 515.72434258461

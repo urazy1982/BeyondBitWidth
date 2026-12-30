@@ -1,0 +1,15 @@
+set -u
+out=../../results/v15_rc2
+for cal in ultra syn;do for g in L Q;do for a in gptq awq;do
+ k=$g-$cal-$a
+ if test -f "$out/$k.json" && ! test -f "$out/ppl-$k.json";then ./job c1 C1 model.py "$g" "$cal" "$a" || echo "PPL check failed $k";fi
+done;done;done
+bash diagnostics || echo 'Investigate outstanding diagnostics'
+rc=0
+for cal in ultra syn;do for g in L Q;do for a in gptq awq;do
+ k=$g-$cal-$a
+ if ! test -f "$out/ppl-$k.json"; then echo "missing PPL: $k"; rc=1;continue;fi
+ if grep -q '"passed": false' "$out/ppl-$k.json" && ! test -f "$out/$k.diagnostic.md";then echo "quarantined $k";rc=1;continue;fi
+ ./job c1 C1 evaluate.py C1 "$g" "$a" "$cal" || rc=1
+done;done;done
+exit "$rc"

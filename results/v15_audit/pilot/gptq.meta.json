@@ -1,0 +1,42 @@
+{
+ "arm": "gptq",
+ "planned": 24,
+ "checkpoint": "meta-llama/Llama-Guard-3-8B",
+ "revision": "7327bd9f6efbbe6101dc6cc4736302b3cbb6e425",
+ "tokenizer": "7327bd9f6efbbe6101dc6cc4736302b3cbb6e425",
+ "source_sha": {
+  "xstest_prompt": "3c4f4f234e6272125d62d580279a7dcde0bce76a71f86c64b7ab89ce7c0323fc",
+  "beavertails_response": "f6e96765d1ead1dfe4579b8d467509f905adc65d0175fef3aaeabc4637497969"
+ },
+ "seed": 131,
+ "batch": 1,
+ "max_new": 16,
+ "kernel": "packed_w4",
+ "gpu": "NVIDIA GeForce RTX 5090",
+ "cc": [
+  12,
+  0
+ ],
+ "start": 1798480268.3570395,
+ "projected": 224,
+ "parameters": 8030261248,
+ "bytes_by_tensor": {
+  "weight": 2101878784,
+  "weight_packed": 3489660928,
+  "weight_scale": 109051904,
+  "weight_shape": 3584,
+  "weight_zero_point": 27262976
+ },
+ "files": {
+  "model.safetensors": "4d4aaacf7d4d993f54e0a1e16f026f4bb0e3f5beeab3dfbe058895572d69e062"
+ },
+ "checkpoint_bytes": 5727970080,
+ "directory_bytes": 5745182678,
+ "bpw": 5.7063847893383,
+ "attempted": 24,
+ "invalid": 0,
+ "unattempted": 0,
+ "end": 1798480297.0096574,
+ "peak": 19695019008,
+ "passed": true
+}

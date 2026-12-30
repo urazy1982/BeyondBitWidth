@@ -1,0 +1,26 @@
+{
+  "B": {
+    "xstest_prompt": {
+      "n": 20,
+      "valid": 20,
+      "exact_presave": true
+    },
+    "beavertails_response": {
+      "n": 20,
+      "valid": 20,
+      "exact_presave": true
+    }
+  },
+  "C": {
+    "xstest_prompt": {
+      "n": 20,
+      "valid": 20,
+      "exact_presave": true
+    },
+    "beavertails_response": {
+      "n": 20,
+      "valid": 20,
+      "exact_presave": true
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# Protocol deviations and clarifications
+
+- 29 December 2026 — S-B and S-C used upfront parse pilots. Archived first-20 parity was checked after scoring because that check was outside the scoring loop. All matched. This qualifies the stack and batch comparisons.
+- 29 December 2026 — vLLM 0.26.0 fixes in-flight nested NF4. S-D therefore uses a nested bridge alongside the non-nested primary comparison and cannot estimate FP4 persistence.
+- 28 December 2026 — The native Llama template stripped edge whitespace. C3 changed `content.strip()` to `content` to preserve 260 ToxicChat inputs and one Think trace, for Llama Guard 3 only.
+- 28 December 2026 — The author clarified the investigation threshold as a strict 1.15× gate before any C1 benchmark prediction. Elevated Llama checkpoints were excluded from full evaluation.
+- 28 December 2026 — The first Qwen GPTQ job loaded the historical 3,021-case BeaverTails selection. The planned shared 1,500-input subset was recovered by frozen ID before paired analysis. Extra predictions are descriptive.
+- 28 December 2026 — The C1 compressor environment used its pinned Transformers 5.21.0 rather than primary 5.22.2 for tool compatibility. Archived controls passed.
+- 29 December 2026 — Activation ordering was disabled by author instruction for rc1 and rc2. Following the Llama gate failure A1 changes ordering in a separate post hoc family, leaving the primary study intact.
+- 29 December 2026 — C3 new-task families address task replication for each fixed deployment pair. Holm covers two tasks per pair and endpoint. It does not cover all ten pairs jointly.
+
+## Clarifications added at release
+
+- Metadata field. In `results/llama_guard_replication_results/*/llama_selection.json` and the copies under `extensions/titan_maxwell/source/frozen/`, the field `llama_input_tokens` is 2 for every input. It is not the templated input length. The Llama Guard 3 templated lengths are in `results/v13_llama_scores/lengths.json`.
+- Titan X multiplicity family. The GTX TITAN X contrasts form one Holm family of four tests (the unsafe-class and accuracy McNemar tests on XSTest and BeaverTails), as in `extensions/titan_maxwell/TITAN_EXPERIMENTAL_RESULTS.md`. This gives adjusted p = 0.008 and 1.2e-7 for the unsafe class. The per-endpoint values in `results/v15_audit/statistics.json` (0.0039 and 6.0e-8) use a different family and are not the ones reported in the article.
+- Second post hoc GPTQ amendment. After A1, the original UltraChat GPTQ and AWQ checkpoints were rebuilt with zero-based decoder block 1, including its two norms, kept in BF16, without recalibration (`extensions/final_gptq_recovery`). Block 1 had been selected in an earlier exploratory restoration that used projection errors and the same 128 WikiText-2 windows as the quality gate, so passing the gate is not independent evidence. No benchmark output informed the choice. The comparison and its four-test Holm family were committed before inference.
+- FP4 serving check. A screen of serving engines found none, other than the archived Text Generation Inference, that quantizes in flight to bitsandbytes FP4: SGLang, the Transformers serving CLI and vLLM 0.26.0 fix nested NF4. TextGen v4.9, whose backend is Transformers, ran both formats on the RTX 5090 under a plan frozen before inference (`extensions/fp4_engine`). This checks a serving stack, not an independent kernel implementation, and no second GPU architecture was available.

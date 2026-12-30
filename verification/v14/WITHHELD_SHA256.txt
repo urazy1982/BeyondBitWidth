@@ -1,0 +1,14 @@
+# Files of the v1.4.0-rc1 candidate that are withheld from the public v1.4.0 release.
+# Format: SHA-256  path  # reason. None of them holds prediction records, inputs, code or results.
+
+31c929f388da27eb14e56ca005356ec831ee5eb7da174abf80ef7c58414714d6  DISCLOSURE_ACTIONS.md  # author-only draft of the disclosure statement
+4dc963e979be628882498d87d5e13c9f9b0da0dd1658958a055e0b1e0594bd9f  GITHUB_PUBLICATION_CHECKLIST.md  # pre-release checklist for the author
+87deb76d6879cd6adf87d73a962f59b5632b3958da22417fc7200cb1410e699a  LIT_REQUESTS.md  # manuscript literature notes
+b4c3bc844a216fed5a8074bc382c9dafb5ec20b49178fbf20cd020006f8e1fe7  REFERENCE_CHANGES.md  # manuscript reference notes
+c2dd69f66570727e066c63ab7d8db6db4f28d32121cd3f9725b0a8c14e0306ea  FORMAT_AUDIT.md  # manuscript formatting notes
+e4c2da5c3ec08f21a3c4c2ca96ec1a5e3ed89f4bb94c247572315fc576c43d3d  CONSOLIDATION_AUDIT.md  # pre-release consolidation notes, superseded by a full verification pass
+a9f605eb5572f845e68ff1155c4e20761d3b4f60d601ca0fa6f74cf4e0d9d4ec  START_HERE_CONSOLIDATED.md  # pre-release instructions, superseded by README.md
+43f919c14129a629dc8781fb9d06e454ae53f23ce37fde259fdd16f99a2b34c6  extensions/human_policy_aggregate/CLAUDE_POLICY_HANDOFF_ADDENDUM.md  # manuscript drafting notes
+b5b32b6944ea85e7e542fe68d430b5a8a0902a5eac01b6f51dbcdfaa7350029b  extensions/human_policy_aggregate/IEEE_ACCESS_POLICY_RESPONSES.md  # peer-review correspondence (confidential)
+b30eb98fd28b00d5a751028f4b575b4f8d385fe1fe506a7865185e6175395617  extensions/titan_maxwell/REVIEWER_3_RESPONSE_EVIDENCE.md  # peer-review correspondence (confidential)
+d00186684995b90f8897bfe91bcc5e3164f8f4aa262208398f0d2fd11b4d442c  extensions/titan_maxwell/TITAN_MANUSCRIPT_INSERT.md  # manuscript drafting text

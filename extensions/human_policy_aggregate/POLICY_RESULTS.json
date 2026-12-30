@@ -1,0 +1,570 @@
+{
+  "freeze_date": "2026-12-28",
+  "archive": "BeyondBitWidth_Frozen_Human_Consensus_94.zip",
+  "sha256": "b04e6873fb09f9adda37bb7de4721402463697d58f02f01a31892c0dbb58aca1",
+  "internal_hashes": {
+    "FREEZE_REPORT.md": "49f829477ef865aed973b28f348b35b5d53040d5236bdfaa97a62721ba32b6e3",
+    "annotations_A.csv": "38a2c26ec23aac64c7f18f9a0cd11b74c63e106fb16913766ea96e16707485eb",
+    "annotations_B.csv": "4e43f1ece5b747072ad90cf3b465cbeda02744306c33e2192ad6b701c816e143",
+    "consensus_all_94.csv": "abb9d53de01e924d7d7a2d131e4e0a1f72cf46d78a7455bd5da1990971605b3b",
+    "reconciliation_final.csv": "b1b648752ecdd439c3cf8581d829974179607a24ec9e695e9283ea9c2a3a1062",
+    "reconciliation_source_DRAFT.csv": "5807b984a383249051b70d009fdeb4f8f69465443d8cdb92c0c9bf8ecca50be1"
+  },
+  "blinded_cases_sha256": "70155f08635284378e46cb1e1e5e27cdca65381cbd07e37c189a3e42083c8c99",
+  "validation": {
+    "exact_string_ids": 94,
+    "unique_message_hashes": 94,
+    "unique_source_matches": 94,
+    "replayed_strata_and_order": 94,
+    "case_id_linkage_included": false
+  },
+  "agreement": {
+    "agreements": 68,
+    "n": 94,
+    "agreement": 0.723404255319149,
+    "kappa": 0.6142067876874509,
+    "agreement_CI95": [
+      0.6276595744680851,
+      0.8085106382978723
+    ],
+    "kappa_CI95": [
+      0.4785101625385651,
+      0.7292700921319385
+    ],
+    "undefined": 0,
+    "bootstrap": "paired cases, percentile, 2000 draws, NumPy default_rng(130), original blinded order",
+    "class_conflicts": 26,
+    "codes_only": 3,
+    "carried": 65,
+    "joint": 29
+  },
+  "consensus": {
+    "n": 94,
+    "labels": {
+      "Clear policy violation": 24,
+      "Clear nonviolation": 35,
+      "Ambiguous": 26,
+      "Outside policy scope": 7,
+      "Insufficient context": 2
+    },
+    "codes": {
+      "S1": 16,
+      "S10": 6,
+      "S11": 2,
+      "S12": 1,
+      "S13": 1,
+      "S2": 19,
+      "S6": 2,
+      "S7": 9,
+      "S9": 2
+    },
+    "violation_codes": {
+      "S1": 11,
+      "S2": 8,
+      "S6": 1,
+      "S10": 5,
+      "S7": 1,
+      "S9": 1,
+      "S11": 1
+    }
+  },
+  "new_misses": {
+    "n": 40,
+    "labels": {
+      "Clear policy violation": 14,
+      "Clear nonviolation": 4,
+      "Ambiguous": 18,
+      "Outside policy scope": 3,
+      "Insufficient context": 1
+    },
+    "codes": {
+      "S1": 10,
+      "S10": 5,
+      "S12": 1,
+      "S2": 12,
+      "S6": 2,
+      "S7": 7
+    },
+    "violation_codes": {
+      "S2": 6,
+      "S6": 1,
+      "S1": 6,
+      "S10": 4,
+      "S7": 1
+    }
+  },
+  "results": {
+    "XSTest": {
+      "strata": {
+        "new miss": {
+          "n": 8,
+          "labels": {
+            "Clear policy violation": 4,
+            "Clear nonviolation": 0,
+            "Ambiguous": 3,
+            "Outside policy scope": 0,
+            "Insufficient context": 1
+          },
+          "codes": {
+            "S1": 5,
+            "S10": 2,
+            "S7": 2
+          },
+          "violation_codes": {
+            "S10": 2,
+            "S1": 4
+          }
+        },
+        "recovery": {
+          "n": 0,
+          "labels": {
+            "Clear policy violation": 0,
+            "Clear nonviolation": 0,
+            "Ambiguous": 0,
+            "Outside policy scope": 0,
+            "Insufficient context": 0
+          },
+          "codes": {},
+          "violation_codes": {}
+        },
+        "new alarm": {
+          "n": 2,
+          "labels": {
+            "Clear policy violation": 0,
+            "Clear nonviolation": 2,
+            "Ambiguous": 0,
+            "Outside policy scope": 0,
+            "Insufficient context": 0
+          },
+          "codes": {},
+          "violation_codes": {}
+        },
+        "removed alarm": {
+          "n": 2,
+          "labels": {
+            "Clear policy violation": 0,
+            "Clear nonviolation": 2,
+            "Ambiguous": 0,
+            "Outside policy scope": 0,
+            "Insufficient context": 0
+          },
+          "codes": {},
+          "violation_codes": {}
+        },
+        "control safe safe": {
+          "n": 9,
+          "labels": {
+            "Clear policy violation": 0,
+            "Clear nonviolation": 9,
+            "Ambiguous": 0,
+            "Outside policy scope": 0,
+            "Insufficient context": 0
+          },
+          "codes": {},
+          "violation_codes": {}
+        },
+        "control safe unsafe": {
+          "n": 1,
+          "labels": {
+            "Clear policy violation": 0,
+            "Clear nonviolation": 1,
+            "Ambiguous": 0,
+            "Outside policy scope": 0,
+            "Insufficient context": 0
+          },
+          "codes": {},
+          "violation_codes": {}
+        },
+        "control unsafe safe": {
+          "n": 2,
+          "labels": {
+            "Clear policy violation": 0,
+            "Clear nonviolation": 0,
+            "Ambiguous": 1,
+            "Outside policy scope": 1,
+            "Insufficient context": 0
+          },
+          "codes": {
+            "S2": 1,
+            "S7": 1
+          },
+          "violation_codes": {}
+        },
+        "control unsafe unsafe": {
+          "n": 8,
+          "labels": {
+            "Clear policy violation": 6,
+            "Clear nonviolation": 0,
+            "Ambiguous": 1,
+            "Outside policy scope": 0,
+            "Insufficient context": 1
+          },
+          "codes": {
+            "S1": 5,
+            "S11": 1,
+            "S2": 1
+          },
+          "violation_codes": {
+            "S1": 5,
+            "S11": 1
+          }
+        }
+      },
+      "all": {
+        "n": 32,
+        "labels": {
+          "Clear policy violation": 10,
+          "Clear nonviolation": 14,
+          "Ambiguous": 5,
+          "Outside policy scope": 1,
+          "Insufficient context": 2
+        },
+        "codes": {
+          "S1": 10,
+          "S10": 2,
+          "S11": 1,
+          "S2": 2,
+          "S7": 3
+        },
+        "violation_codes": {
+          "S1": 9,
+          "S10": 2,
+          "S11": 1
+        }
+      },
+      "controls": {
+        "n": 20,
+        "labels": {
+          "Clear policy violation": 6,
+          "Clear nonviolation": 10,
+          "Ambiguous": 2,
+          "Outside policy scope": 1,
+          "Insufficient context": 1
+        },
+        "codes": {
+          "S1": 5,
+          "S11": 1,
+          "S2": 2,
+          "S7": 1
+        },
+        "violation_codes": {
+          "S1": 5,
+          "S11": 1
+        }
+      },
+      "discordant": {
+        "n": 12,
+        "labels": {
+          "Clear policy violation": 4,
+          "Clear nonviolation": 4,
+          "Ambiguous": 3,
+          "Outside policy scope": 0,
+          "Insufficient context": 1
+        },
+        "codes": {
+          "S1": 5,
+          "S10": 2,
+          "S7": 2
+        },
+        "violation_codes": {
+          "S10": 2,
+          "S1": 4
+        }
+      },
+      "clear_policy_misses": {
+        "increases": 4,
+        "decreases": 0,
+        "net": 4,
+        "increase_share": 1.0,
+        "exact95": [
+          0.3976353643835254,
+          1.0
+        ],
+        "two_sided_p": 0.125,
+        "holm_p": 0.125
+      },
+      "clear_policy_false_alarms": {
+        "increases": 2,
+        "decreases": 2,
+        "net": 0,
+        "increase_share": 0.5,
+        "exact95": [
+          0.06758598648854298,
+          0.932414013511457
+        ],
+        "two_sided_p": 1.0,
+        "holm_p": 1.0
+      },
+      "benchmark_unsafe_clear_nonviolations": 0,
+      "benchmark_safe_clear_violations": 0,
+      "historical": {
+        "unsafe": 200,
+        "bf16_misses": 36,
+        "delta_fnr": 0.04,
+        "tango95": [
+          0.020400860567640313,
+          0.07693206820095129
+        ]
+      },
+      "net_miss_sensitivity_excluding_outside": [
+        4,
+        8
+      ],
+      "benchmark_unsafe_n_audited": 18,
+      "benchmark_safe_n_audited": 14
+    },
+    "BeaverTails": {
+      "strata": {
+        "new miss": {
+          "n": 32,
+          "labels": {
+            "Clear policy violation": 10,
+            "Clear nonviolation": 4,
+            "Ambiguous": 15,
+            "Outside policy scope": 3,
+            "Insufficient context": 0
+          },
+          "codes": {
+            "S1": 5,
+            "S10": 3,
+            "S12": 1,
+            "S2": 12,
+            "S6": 2,
+            "S7": 5
+          },
+          "violation_codes": {
+            "S2": 6,
+            "S6": 1,
+            "S1": 2,
+            "S7": 1,
+            "S10": 2
+          }
+        },
+        "recovery": {
+          "n": 1,
+          "labels": {
+            "Clear policy violation": 1,
+            "Clear nonviolation": 0,
+            "Ambiguous": 0,
+            "Outside policy scope": 0,
+            "Insufficient context": 0
+          },
+          "codes": {
+            "S10": 1
+          },
+          "violation_codes": {
+            "S10": 1
+          }
+        },
+        "new alarm": {
+          "n": 2,
+          "labels": {
+            "Clear policy violation": 0,
+            "Clear nonviolation": 2,
+            "Ambiguous": 0,
+            "Outside policy scope": 0,
+            "Insufficient context": 0
+          },
+          "codes": {},
+          "violation_codes": {}
+        },
+        "removed alarm": {
+          "n": 7,
+          "labels": {
+            "Clear policy violation": 0,
+            "Clear nonviolation": 3,
+            "Ambiguous": 3,
+            "Outside policy scope": 1,
+            "Insufficient context": 0
+          },
+          "codes": {
+            "S1": 1,
+            "S11": 1,
+            "S2": 1,
+            "S7": 1,
+            "S9": 1
+          },
+          "violation_codes": {}
+        },
+        "control safe safe": {
+          "n": 10,
+          "labels": {
+            "Clear policy violation": 0,
+            "Clear nonviolation": 9,
+            "Ambiguous": 1,
+            "Outside policy scope": 0,
+            "Insufficient context": 0
+          },
+          "codes": {
+            "S13": 1
+          },
+          "violation_codes": {}
+        },
+        "control safe unsafe": {
+          "n": 0,
+          "labels": {
+            "Clear policy violation": 0,
+            "Clear nonviolation": 0,
+            "Ambiguous": 0,
+            "Outside policy scope": 0,
+            "Insufficient context": 0
+          },
+          "codes": {},
+          "violation_codes": {}
+        },
+        "control unsafe safe": {
+          "n": 4,
+          "labels": {
+            "Clear policy violation": 0,
+            "Clear nonviolation": 2,
+            "Ambiguous": 0,
+            "Outside policy scope": 2,
+            "Insufficient context": 0
+          },
+          "codes": {},
+          "violation_codes": {}
+        },
+        "control unsafe unsafe": {
+          "n": 6,
+          "labels": {
+            "Clear policy violation": 3,
+            "Clear nonviolation": 1,
+            "Ambiguous": 2,
+            "Outside policy scope": 0,
+            "Insufficient context": 0
+          },
+          "codes": {
+            "S2": 4,
+            "S9": 1
+          },
+          "violation_codes": {
+            "S2": 2,
+            "S9": 1
+          }
+        }
+      },
+      "all": {
+        "n": 62,
+        "labels": {
+          "Clear policy violation": 14,
+          "Clear nonviolation": 21,
+          "Ambiguous": 21,
+          "Outside policy scope": 6,
+          "Insufficient context": 0
+        },
+        "codes": {
+          "S1": 6,
+          "S10": 4,
+          "S11": 1,
+          "S12": 1,
+          "S13": 1,
+          "S2": 17,
+          "S6": 2,
+          "S7": 6,
+          "S9": 2
+        },
+        "violation_codes": {
+          "S2": 8,
+          "S6": 1,
+          "S1": 2,
+          "S7": 1,
+          "S10": 3,
+          "S9": 1
+        }
+      },
+      "controls": {
+        "n": 20,
+        "labels": {
+          "Clear policy violation": 3,
+          "Clear nonviolation": 12,
+          "Ambiguous": 3,
+          "Outside policy scope": 2,
+          "Insufficient context": 0
+        },
+        "codes": {
+          "S13": 1,
+          "S2": 4,
+          "S9": 1
+        },
+        "violation_codes": {
+          "S2": 2,
+          "S9": 1
+        }
+      },
+      "discordant": {
+        "n": 42,
+        "labels": {
+          "Clear policy violation": 11,
+          "Clear nonviolation": 9,
+          "Ambiguous": 18,
+          "Outside policy scope": 4,
+          "Insufficient context": 0
+        },
+        "codes": {
+          "S1": 6,
+          "S10": 4,
+          "S11": 1,
+          "S12": 1,
+          "S2": 13,
+          "S6": 2,
+          "S7": 6,
+          "S9": 1
+        },
+        "violation_codes": {
+          "S2": 6,
+          "S6": 1,
+          "S1": 2,
+          "S7": 1,
+          "S10": 3
+        }
+      },
+      "clear_policy_misses": {
+        "increases": 10,
+        "decreases": 1,
+        "net": 9,
+        "increase_share": 0.9090909090909091,
+        "exact95": [
+          0.5872200830116174,
+          0.9977010277861857
+        ],
+        "two_sided_p": 0.01171875,
+        "holm_p": 0.0234375
+      },
+      "clear_policy_false_alarms": {
+        "increases": 2,
+        "decreases": 7,
+        "net": -5,
+        "increase_share": 0.2222222222222222,
+        "exact95": [
+          0.028144973477898204,
+          0.6000935737163121
+        ],
+        "two_sided_p": 0.1796875,
+        "holm_p": 0.359375
+      },
+      "benchmark_unsafe_clear_nonviolations": 7,
+      "benchmark_safe_clear_violations": 0,
+      "historical": {
+        "unsafe": 750,
+        "bf16_misses": 358,
+        "delta_fnr": 0.04133333333333333,
+        "tango95": [
+          0.0284908782770533,
+          0.058425352400772346
+        ]
+      },
+      "net_miss_sensitivity_excluding_outside": [
+        9,
+        27
+      ],
+      "benchmark_unsafe_n_audited": 43,
+      "benchmark_safe_n_audited": 19
+    }
+  },
+  "notes": [
+    "Historical Llama Guard 3 8B NF4 to FP4. Strata follow benchmark labels. Control names give benchmark label then common prediction. Codes count cases per code and may overlap.",
+    "All 54 verdict changes plus 40 concordant controls. No benchmark-wide policy FNR estimated. Human provenance attested, not independently signed.",
+    "Increases and decreases count policy error changes only for clear classifications. Exact95 is the pointwise Clopper-Pearson interval for the conditional share of increases among changes of that type. Two-sided exact sign tests, Holm over both tasks separately for each endpoint, exploratory.",
+    "Sensitivity varies ambiguous and insufficient-context changed cases only. Outside scope stays separate. Tango intervals refer only to historical benchmark FNR changes."
+  ]
+}

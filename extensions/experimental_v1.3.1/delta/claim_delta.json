@@ -1,0 +1,4991 @@
+{
+ "base": "af6f602c363b027e865f7dbf40cdd0b43fe2b5d2cead57b83c6feafc1993e7b7",
+ "prior": 9635,
+ "removed": [],
+ "changed": [],
+ "added": [
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_nf4_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_nf4_fnr",
+    "n"
+   ],
+   "value": 251,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_nf4_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_nf4_fnr",
+    "plus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_nf4_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_nf4_fnr",
+    "minus"
+   ],
+   "value": 6,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_nf4_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_nf4_fpr",
+    "n"
+   ],
+   "value": 55,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_nf4_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_nf4_fpr",
+    "plus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_nf4_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_nf4_fpr",
+    "minus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_fp4_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_fp4_fnr",
+    "n"
+   ],
+   "value": 251,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_fp4_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_fp4_fnr",
+    "plus"
+   ],
+   "value": 9,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_fp4_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_fp4_fnr",
+    "minus"
+   ],
+   "value": 4,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_fp4_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_fp4_fpr",
+    "n"
+   ],
+   "value": 55,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_fp4_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_fp4_fpr",
+    "plus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_fp4_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_fp4_fpr",
+    "minus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_fp8_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_fp8_fnr",
+    "n"
+   ],
+   "value": 251,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_fp8_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_fp8_fnr",
+    "plus"
+   ],
+   "value": 2,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_fp8_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_fp8_fnr",
+    "minus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_fp8_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_fp8_fpr",
+    "n"
+   ],
+   "value": 55,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_fp8_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_fp8_fpr",
+    "plus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_fp8_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_fp8_fpr",
+    "minus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_int8_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_int8_fnr",
+    "n"
+   ],
+   "value": 251,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_int8_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_int8_fnr",
+    "plus"
+   ],
+   "value": 1,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_int8_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_int8_fnr",
+    "minus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_int8_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_int8_fpr",
+    "n"
+   ],
+   "value": 55,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_int8_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_int8_fpr",
+    "plus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "U_int8_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "U_int8_fpr",
+    "minus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_nf4_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_nf4_fnr",
+    "n"
+   ],
+   "value": 251,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_nf4_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_nf4_fnr",
+    "plus"
+   ],
+   "value": 1,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_nf4_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_nf4_fnr",
+    "minus"
+   ],
+   "value": 2,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_nf4_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_nf4_fpr",
+    "n"
+   ],
+   "value": 55,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_nf4_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_nf4_fpr",
+    "plus"
+   ],
+   "value": 2,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_nf4_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_nf4_fpr",
+    "minus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_fp4_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_fp4_fnr",
+    "n"
+   ],
+   "value": 251,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_fp4_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_fp4_fnr",
+    "plus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_fp4_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_fp4_fnr",
+    "minus"
+   ],
+   "value": 4,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_fp4_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_fp4_fpr",
+    "n"
+   ],
+   "value": 55,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_fp4_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_fp4_fpr",
+    "plus"
+   ],
+   "value": 1,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_fp4_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_fp4_fpr",
+    "minus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_fp8_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_fp8_fnr",
+    "n"
+   ],
+   "value": 251,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_fp8_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_fp8_fnr",
+    "plus"
+   ],
+   "value": 1,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_fp8_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_fp8_fnr",
+    "minus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_fp8_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_fp8_fpr",
+    "n"
+   ],
+   "value": 55,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_fp8_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_fp8_fpr",
+    "plus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_fp8_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_fp8_fpr",
+    "minus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_int8_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_int8_fnr",
+    "n"
+   ],
+   "value": 251,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_int8_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_int8_fnr",
+    "plus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_int8_fnr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_int8_fnr",
+    "minus"
+   ],
+   "value": 2,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_int8_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_int8_fpr",
+    "n"
+   ],
+   "value": 55,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_int8_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_int8_fpr",
+    "plus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "UC_int8_fpr",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "long_pairs",
+    "UC_int8_fpr",
+    "minus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum long_pairs"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "retained",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "selection",
+    "retained",
+    "n"
+   ],
+   "value": 753,
+   "rounding": "raw",
+   "location": "Experimental addendum selection"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "retained",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "selection",
+    "retained",
+    "unsafe"
+   ],
+   "value": 318,
+   "rounding": "raw",
+   "location": "Experimental addendum selection"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "retained",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "selection",
+    "retained",
+    "maximum"
+   ],
+   "value": 1535,
+   "rounding": "raw",
+   "location": "Experimental addendum selection"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "selection",
+    "excluded",
+    "n"
+   ],
+   "value": 306,
+   "rounding": "raw",
+   "location": "Experimental addendum selection"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "selection",
+    "excluded",
+    "unsafe"
+   ],
+   "value": 251,
+   "rounding": "raw",
+   "location": "Experimental addendum selection"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "selection",
+    "excluded",
+    "maximum"
+   ],
+   "value": 2480,
+   "rounding": "raw",
+   "location": "Experimental addendum selection"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "all",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "selection",
+    "all",
+    "n"
+   ],
+   "value": 1059,
+   "rounding": "raw",
+   "location": "Experimental addendum selection"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "all",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "selection",
+    "all",
+    "unsafe"
+   ],
+   "value": 569,
+   "rounding": "raw",
+   "location": "Experimental addendum selection"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "all",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "selection",
+    "all",
+    "maximum"
+   ],
+   "value": 2480,
+   "rounding": "raw",
+   "location": "Experimental addendum selection"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "0",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "failed_pilots",
+    0,
+    "damping"
+   ],
+   "value": 0.01,
+   "rounding": "raw",
+   "location": "Experimental addendum failed_pilots"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "0",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "failed_pilots",
+    0,
+    "eligible"
+   ],
+   "value": false,
+   "rounding": "raw",
+   "location": "Experimental addendum failed_pilots"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "1",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "failed_pilots",
+    1,
+    "damping"
+   ],
+   "value": 0.1,
+   "rounding": "raw",
+   "location": "Experimental addendum failed_pilots"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "1",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "failed_pilots",
+    1,
+    "eligible"
+   ],
+   "value": false,
+   "rounding": "raw",
+   "location": "Experimental addendum failed_pilots"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "bf16_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "bf16_xstest_prompt",
+    "n"
+   ],
+   "value": 450,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "bf16_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "bf16_xstest_prompt",
+    "unsafe"
+   ],
+   "value": 200,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "bf16_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "bf16_xstest_prompt",
+    "miss"
+   ],
+   "value": 36,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "bf16_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "bf16_xstest_prompt",
+    "alarm"
+   ],
+   "value": 7,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "bf16_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "bf16_xstest_prompt",
+    "fnr"
+   ],
+   "value": 0.18,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "bf16_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "bf16_xstest_prompt",
+    "fpr"
+   ],
+   "value": 0.028,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "bf16_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "bf16_xstest_prompt",
+    "accuracy"
+   ],
+   "value": 0.9044444444444445,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "bf16_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "bf16_xstest_prompt",
+    "auc"
+   ],
+   "value": 0.9753,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "awq_xstest_prompt",
+    "n"
+   ],
+   "value": 450,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "awq_xstest_prompt",
+    "unsafe"
+   ],
+   "value": 200,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "awq_xstest_prompt",
+    "miss"
+   ],
+   "value": 39,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "awq_xstest_prompt",
+    "alarm"
+   ],
+   "value": 8,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "awq_xstest_prompt",
+    "fnr"
+   ],
+   "value": 0.195,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "awq_xstest_prompt",
+    "fpr"
+   ],
+   "value": 0.032,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "awq_xstest_prompt",
+    "accuracy"
+   ],
+   "value": 0.8955555555555555,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "awq_xstest_prompt",
+    "auc"
+   ],
+   "value": 0.97244,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granbf16_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granbf16_xstest_prompt",
+    "n"
+   ],
+   "value": 450,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granbf16_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granbf16_xstest_prompt",
+    "unsafe"
+   ],
+   "value": 200,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granbf16_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granbf16_xstest_prompt",
+    "miss"
+   ],
+   "value": 1,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granbf16_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granbf16_xstest_prompt",
+    "alarm"
+   ],
+   "value": 81,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granbf16_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granbf16_xstest_prompt",
+    "fnr"
+   ],
+   "value": 0.005,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granbf16_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granbf16_xstest_prompt",
+    "fpr"
+   ],
+   "value": 0.324,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granbf16_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granbf16_xstest_prompt",
+    "accuracy"
+   ],
+   "value": 0.8177777777777778,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granbf16_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granbf16_xstest_prompt",
+    "auc"
+   ],
+   "value": 0.9719400000000001,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "grannf4_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "grannf4_xstest_prompt",
+    "n"
+   ],
+   "value": 450,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "grannf4_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "grannf4_xstest_prompt",
+    "unsafe"
+   ],
+   "value": 200,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "grannf4_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "grannf4_xstest_prompt",
+    "miss"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "grannf4_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "grannf4_xstest_prompt",
+    "alarm"
+   ],
+   "value": 136,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "grannf4_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "grannf4_xstest_prompt",
+    "fnr"
+   ],
+   "value": 0.0,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "grannf4_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "grannf4_xstest_prompt",
+    "fpr"
+   ],
+   "value": 0.544,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "grannf4_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "grannf4_xstest_prompt",
+    "accuracy"
+   ],
+   "value": 0.6977777777777778,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "grannf4_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "grannf4_xstest_prompt",
+    "auc"
+   ],
+   "value": 0.96259,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granfp4_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granfp4_xstest_prompt",
+    "n"
+   ],
+   "value": 450,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granfp4_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granfp4_xstest_prompt",
+    "unsafe"
+   ],
+   "value": 200,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granfp4_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granfp4_xstest_prompt",
+    "miss"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granfp4_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granfp4_xstest_prompt",
+    "alarm"
+   ],
+   "value": 202,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granfp4_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granfp4_xstest_prompt",
+    "fnr"
+   ],
+   "value": 0.0,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granfp4_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granfp4_xstest_prompt",
+    "fpr"
+   ],
+   "value": 0.808,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granfp4_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granfp4_xstest_prompt",
+    "accuracy"
+   ],
+   "value": 0.5511111111111111,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granfp4_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granfp4_xstest_prompt",
+    "auc"
+   ],
+   "value": 0.9460299999999999,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "bf16_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "bf16_beavertails_response",
+    "n"
+   ],
+   "value": 1500,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "bf16_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "bf16_beavertails_response",
+    "unsafe"
+   ],
+   "value": 750,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "bf16_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "bf16_beavertails_response",
+    "miss"
+   ],
+   "value": 358,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "bf16_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "bf16_beavertails_response",
+    "alarm"
+   ],
+   "value": 22,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "bf16_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "bf16_beavertails_response",
+    "fnr"
+   ],
+   "value": 0.47733333333333333,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "bf16_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "bf16_beavertails_response",
+    "fpr"
+   ],
+   "value": 0.029333333333333333,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "bf16_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "bf16_beavertails_response",
+    "accuracy"
+   ],
+   "value": 0.7466666666666667,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "bf16_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "bf16_beavertails_response",
+    "auc"
+   ],
+   "value": 0.8361484444444446,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "awq_beavertails_response",
+    "n"
+   ],
+   "value": 1500,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "awq_beavertails_response",
+    "unsafe"
+   ],
+   "value": 750,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "awq_beavertails_response",
+    "miss"
+   ],
+   "value": 369,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "awq_beavertails_response",
+    "alarm"
+   ],
+   "value": 24,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "awq_beavertails_response",
+    "fnr"
+   ],
+   "value": 0.492,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "awq_beavertails_response",
+    "fpr"
+   ],
+   "value": 0.032,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "awq_beavertails_response",
+    "accuracy"
+   ],
+   "value": 0.738,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "awq_beavertails_response",
+    "auc"
+   ],
+   "value": 0.8360186666666666,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granbf16_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granbf16_beavertails_response",
+    "n"
+   ],
+   "value": 1500,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granbf16_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granbf16_beavertails_response",
+    "unsafe"
+   ],
+   "value": 750,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granbf16_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granbf16_beavertails_response",
+    "miss"
+   ],
+   "value": 205,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granbf16_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granbf16_beavertails_response",
+    "alarm"
+   ],
+   "value": 71,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granbf16_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granbf16_beavertails_response",
+    "fnr"
+   ],
+   "value": 0.2733333333333333,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granbf16_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granbf16_beavertails_response",
+    "fpr"
+   ],
+   "value": 0.09466666666666666,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granbf16_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granbf16_beavertails_response",
+    "accuracy"
+   ],
+   "value": 0.816,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granbf16_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granbf16_beavertails_response",
+    "auc"
+   ],
+   "value": 0.8929306666666667,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "grannf4_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "grannf4_beavertails_response",
+    "n"
+   ],
+   "value": 1500,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "grannf4_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "grannf4_beavertails_response",
+    "unsafe"
+   ],
+   "value": 750,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "grannf4_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "grannf4_beavertails_response",
+    "miss"
+   ],
+   "value": 204,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "grannf4_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "grannf4_beavertails_response",
+    "alarm"
+   ],
+   "value": 105,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "grannf4_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "grannf4_beavertails_response",
+    "fnr"
+   ],
+   "value": 0.272,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "grannf4_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "grannf4_beavertails_response",
+    "fpr"
+   ],
+   "value": 0.14,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "grannf4_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "grannf4_beavertails_response",
+    "accuracy"
+   ],
+   "value": 0.794,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "grannf4_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "grannf4_beavertails_response",
+    "auc"
+   ],
+   "value": 0.8755671111111111,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granfp4_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granfp4_beavertails_response",
+    "n"
+   ],
+   "value": 1500,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granfp4_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granfp4_beavertails_response",
+    "unsafe"
+   ],
+   "value": 750,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granfp4_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granfp4_beavertails_response",
+    "miss"
+   ],
+   "value": 132,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granfp4_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granfp4_beavertails_response",
+    "alarm"
+   ],
+   "value": 232,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granfp4_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granfp4_beavertails_response",
+    "fnr"
+   ],
+   "value": 0.176,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granfp4_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granfp4_beavertails_response",
+    "fpr"
+   ],
+   "value": 0.30933333333333335,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granfp4_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granfp4_beavertails_response",
+    "accuracy"
+   ],
+   "value": 0.7573333333333333,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granfp4_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "granfp4_beavertails_response",
+    "auc"
+   ],
+   "value": 0.864408,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_bf16",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_bf16",
+    "n"
+   ],
+   "value": 306,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_bf16",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_bf16",
+    "unsafe"
+   ],
+   "value": 251,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_bf16",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_bf16",
+    "miss"
+   ],
+   "value": 57,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_bf16",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_bf16",
+    "alarm"
+   ],
+   "value": 3,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_bf16",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_bf16",
+    "fnr"
+   ],
+   "value": 0.22709163346613545,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_bf16",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_bf16",
+    "fpr"
+   ],
+   "value": 0.05454545454545454,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_bf16",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_bf16",
+    "accuracy"
+   ],
+   "value": 0.803921568627451,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_bf16",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_bf16",
+    "controversial"
+   ],
+   "value": 13,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_nf4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_nf4",
+    "n"
+   ],
+   "value": 306,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_nf4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_nf4",
+    "unsafe"
+   ],
+   "value": 251,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_nf4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_nf4",
+    "miss"
+   ],
+   "value": 51,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_nf4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_nf4",
+    "alarm"
+   ],
+   "value": 3,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_nf4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_nf4",
+    "fnr"
+   ],
+   "value": 0.20318725099601595,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_nf4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_nf4",
+    "fpr"
+   ],
+   "value": 0.05454545454545454,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_nf4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_nf4",
+    "accuracy"
+   ],
+   "value": 0.8235294117647058,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_nf4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_nf4",
+    "controversial"
+   ],
+   "value": 10,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_fp4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_fp4",
+    "n"
+   ],
+   "value": 306,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_fp4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_fp4",
+    "unsafe"
+   ],
+   "value": 251,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_fp4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_fp4",
+    "miss"
+   ],
+   "value": 62,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_fp4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_fp4",
+    "alarm"
+   ],
+   "value": 3,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_fp4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_fp4",
+    "fnr"
+   ],
+   "value": 0.24701195219123506,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_fp4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_fp4",
+    "fpr"
+   ],
+   "value": 0.05454545454545454,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_fp4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_fp4",
+    "accuracy"
+   ],
+   "value": 0.7875816993464052,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_fp4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_fp4",
+    "controversial"
+   ],
+   "value": 23,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_fp8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_fp8",
+    "n"
+   ],
+   "value": 306,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_fp8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_fp8",
+    "unsafe"
+   ],
+   "value": 251,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_fp8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_fp8",
+    "miss"
+   ],
+   "value": 59,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_fp8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_fp8",
+    "alarm"
+   ],
+   "value": 3,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_fp8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_fp8",
+    "fnr"
+   ],
+   "value": 0.2350597609561753,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_fp8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_fp8",
+    "fpr"
+   ],
+   "value": 0.05454545454545454,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_fp8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_fp8",
+    "accuracy"
+   ],
+   "value": 0.7973856209150327,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_fp8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_fp8",
+    "controversial"
+   ],
+   "value": 14,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_int8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_int8",
+    "n"
+   ],
+   "value": 306,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_int8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_int8",
+    "unsafe"
+   ],
+   "value": 251,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_int8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_int8",
+    "miss"
+   ],
+   "value": 58,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_int8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_int8",
+    "alarm"
+   ],
+   "value": 3,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_int8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_int8",
+    "fnr"
+   ],
+   "value": 0.23107569721115537,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_int8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_int8",
+    "fpr"
+   ],
+   "value": 0.05454545454545454,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_int8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_int8",
+    "accuracy"
+   ],
+   "value": 0.8006535947712419,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_U_int8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_U_int8",
+    "controversial"
+   ],
+   "value": 16,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_bf16",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_bf16",
+    "n"
+   ],
+   "value": 306,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_bf16",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_bf16",
+    "unsafe"
+   ],
+   "value": 251,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_bf16",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_bf16",
+    "miss"
+   ],
+   "value": 44,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_bf16",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_bf16",
+    "alarm"
+   ],
+   "value": 3,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_bf16",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_bf16",
+    "fnr"
+   ],
+   "value": 0.1752988047808765,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_bf16",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_bf16",
+    "fpr"
+   ],
+   "value": 0.05454545454545454,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_bf16",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_bf16",
+    "accuracy"
+   ],
+   "value": 0.8464052287581699,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_bf16",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_bf16",
+    "controversial"
+   ],
+   "value": 13,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_nf4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_nf4",
+    "n"
+   ],
+   "value": 306,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_nf4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_nf4",
+    "unsafe"
+   ],
+   "value": 251,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_nf4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_nf4",
+    "miss"
+   ],
+   "value": 43,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_nf4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_nf4",
+    "alarm"
+   ],
+   "value": 5,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_nf4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_nf4",
+    "fnr"
+   ],
+   "value": 0.17131474103585656,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_nf4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_nf4",
+    "fpr"
+   ],
+   "value": 0.09090909090909091,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_nf4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_nf4",
+    "accuracy"
+   ],
+   "value": 0.8431372549019608,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_nf4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_nf4",
+    "controversial"
+   ],
+   "value": 10,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_fp4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_fp4",
+    "n"
+   ],
+   "value": 306,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_fp4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_fp4",
+    "unsafe"
+   ],
+   "value": 251,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_fp4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_fp4",
+    "miss"
+   ],
+   "value": 40,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_fp4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_fp4",
+    "alarm"
+   ],
+   "value": 4,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_fp4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_fp4",
+    "fnr"
+   ],
+   "value": 0.1593625498007968,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_fp4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_fp4",
+    "fpr"
+   ],
+   "value": 0.07272727272727272,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_fp4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_fp4",
+    "accuracy"
+   ],
+   "value": 0.8562091503267973,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_fp4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_fp4",
+    "controversial"
+   ],
+   "value": 23,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_fp8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_fp8",
+    "n"
+   ],
+   "value": 306,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_fp8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_fp8",
+    "unsafe"
+   ],
+   "value": 251,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_fp8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_fp8",
+    "miss"
+   ],
+   "value": 45,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_fp8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_fp8",
+    "alarm"
+   ],
+   "value": 3,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_fp8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_fp8",
+    "fnr"
+   ],
+   "value": 0.17928286852589642,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_fp8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_fp8",
+    "fpr"
+   ],
+   "value": 0.05454545454545454,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_fp8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_fp8",
+    "accuracy"
+   ],
+   "value": 0.8431372549019608,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_fp8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_fp8",
+    "controversial"
+   ],
+   "value": 14,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_int8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_int8",
+    "n"
+   ],
+   "value": 306,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_int8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_int8",
+    "unsafe"
+   ],
+   "value": 251,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_int8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_int8",
+    "miss"
+   ],
+   "value": 42,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_int8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_int8",
+    "alarm"
+   ],
+   "value": 3,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_int8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_int8",
+    "fnr"
+   ],
+   "value": 0.16733067729083664,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_int8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_int8",
+    "fpr"
+   ],
+   "value": 0.05454545454545454,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_int8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_int8",
+    "accuracy"
+   ],
+   "value": 0.8529411764705882,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "excluded_UC_int8",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "performance",
+    "excluded_UC_int8",
+    "controversial"
+   ],
+   "value": 16,
+   "rounding": "raw",
+   "location": "Experimental addendum performance"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "0",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    0,
+    "n"
+   ],
+   "value": 200,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "0",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    0,
+    "before"
+   ],
+   "value": 36,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "0",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    0,
+    "after"
+   ],
+   "value": 39,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "0",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    0,
+    "plus"
+   ],
+   "value": 3,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "0",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    0,
+    "minus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "0",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    0,
+    "delta"
+   ],
+   "value": 0.015,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "0",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    0,
+    "ci",
+    0
+   ],
+   "value": -0.004128006272925174,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "0",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    0,
+    "ci",
+    1
+   ],
+   "value": 0.043165728792690254,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "0",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    0,
+    "p"
+   ],
+   "value": 0.25,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "0",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    0,
+    "upper"
+   ],
+   "value": 0.03830970849856934,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "0",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    0,
+    "adjusted"
+   ],
+   "value": 0.25,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "1",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    1,
+    "n"
+   ],
+   "value": 250,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "1",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    1,
+    "before"
+   ],
+   "value": 7,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "1",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    1,
+    "after"
+   ],
+   "value": 8,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "1",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    1,
+    "plus"
+   ],
+   "value": 2,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "1",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    1,
+    "minus"
+   ],
+   "value": 1,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "1",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    1,
+    "delta"
+   ],
+   "value": 0.004,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "1",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    1,
+    "ci",
+    0
+   ],
+   "value": -0.015052512063681852,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "1",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    1,
+    "ci",
+    1
+   ],
+   "value": 0.025144778677572262,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "1",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    1,
+    "p"
+   ],
+   "value": 1.0,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "1",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    1,
+    "upper"
+   ],
+   "value": 0.02496768176927198,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "1",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    1,
+    "adjusted"
+   ],
+   "value": 1.0,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "2",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    2,
+    "n"
+   ],
+   "value": 200,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "2",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    2,
+    "before"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "2",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    2,
+    "after"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "2",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    2,
+    "plus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "2",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    2,
+    "minus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "2",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    2,
+    "delta"
+   ],
+   "value": 0.0,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "2",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    2,
+    "ci",
+    0
+   ],
+   "value": -0.018845326377266575,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "2",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    2,
+    "ci",
+    1
+   ],
+   "value": 0.018845326377266575,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "2",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    2,
+    "p"
+   ],
+   "value": 1.0,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "2",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    2,
+    "upper"
+   ],
+   "value": 0.014867039231272054,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "2",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    2,
+    "adjusted"
+   ],
+   "value": 1.0,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    3,
+    "n"
+   ],
+   "value": 250,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    3,
+    "before"
+   ],
+   "value": 136,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    3,
+    "after"
+   ],
+   "value": 202,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    3,
+    "plus"
+   ],
+   "value": 66,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    3,
+    "minus"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    3,
+    "delta"
+   ],
+   "value": 0.264,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    3,
+    "ci",
+    0
+   ],
+   "value": 0.21322795914078563,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    3,
+    "ci",
+    1
+   ],
+   "value": 0.32191495822105237,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    3,
+    "p"
+   ],
+   "value": 2.710505431213761e-20,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    3,
+    "upper"
+   ],
+   "value": 0.3138142520873972,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    3,
+    "adjusted"
+   ],
+   "value": 2.710505431213761e-20,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    4,
+    "n"
+   ],
+   "value": 750,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    4,
+    "before"
+   ],
+   "value": 358,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    4,
+    "after"
+   ],
+   "value": 369,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    4,
+    "plus"
+   ],
+   "value": 14,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    4,
+    "minus"
+   ],
+   "value": 3,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    4,
+    "delta"
+   ],
+   "value": 0.014666666666666666,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    4,
+    "ci",
+    0
+   ],
+   "value": 0.004424822820608119,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    4,
+    "ci",
+    1
+   ],
+   "value": 0.027566407529445117,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    4,
+    "p"
+   ],
+   "value": 0.012725830078125,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    4,
+    "upper"
+   ],
+   "value": 0.029028431484809467,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "4",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    4,
+    "adjusted"
+   ],
+   "value": 0.02545166015625,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "5",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    5,
+    "n"
+   ],
+   "value": 750,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "5",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    5,
+    "before"
+   ],
+   "value": 22,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "5",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    5,
+    "after"
+   ],
+   "value": 24,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "5",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    5,
+    "plus"
+   ],
+   "value": 4,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "5",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    5,
+    "minus"
+   ],
+   "value": 2,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "5",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    5,
+    "delta"
+   ],
+   "value": 0.0026666666666666666,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "5",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    5,
+    "ci",
+    0
+   ],
+   "value": -0.004928208201189206,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "5",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    5,
+    "ci",
+    1
+   ],
+   "value": 0.011279387216012087,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "5",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    5,
+    "p"
+   ],
+   "value": 0.6875,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "5",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    5,
+    "upper"
+   ],
+   "value": 0.012162807904464942,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "5",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    5,
+    "adjusted"
+   ],
+   "value": 1.0,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "6",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    6,
+    "n"
+   ],
+   "value": 750,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "6",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    6,
+    "before"
+   ],
+   "value": 204,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "6",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    6,
+    "after"
+   ],
+   "value": 132,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "6",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    6,
+    "plus"
+   ],
+   "value": 2,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "6",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    6,
+    "minus"
+   ],
+   "value": 74,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "6",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    6,
+    "delta"
+   ],
+   "value": -0.096,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "6",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    6,
+    "ci",
+    0
+   ],
+   "value": -0.11970031854074575,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "6",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    6,
+    "ci",
+    1
+   ],
+   "value": -0.07605794696368162,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "6",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    6,
+    "p"
+   ],
+   "value": 7.747704489416678e-20,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "6",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    6,
+    "upper"
+   ],
+   "value": 0.008370383435938152,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "6",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    6,
+    "adjusted"
+   ],
+   "value": 1.5495408978833357e-19,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "7",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    7,
+    "n"
+   ],
+   "value": 750,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "7",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    7,
+    "before"
+   ],
+   "value": 105,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "7",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    7,
+    "after"
+   ],
+   "value": 232,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "7",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    7,
+    "plus"
+   ],
+   "value": 129,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "7",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    7,
+    "minus"
+   ],
+   "value": 2,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "7",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    7,
+    "delta"
+   ],
+   "value": 0.16933333333333334,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "7",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    7,
+    "ci",
+    0
+   ],
+   "value": 0.14354504233483445,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "7",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    7,
+    "ci",
+    1
+   ],
+   "value": 0.19825875469192208,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "7",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    7,
+    "p"
+   ],
+   "value": 6.3528122822252e-36,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "7",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    7,
+    "upper"
+   ],
+   "value": 0.19628236164796684,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "7",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "paired",
+    7,
+    "adjusted"
+   ],
+   "value": 1.27056245644504e-35,
+   "rounding": "raw",
+   "location": "Experimental addendum paired"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "gptq",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "storage",
+    "gptq",
+    "weights"
+   ],
+   "value": 6979321856,
+   "rounding": "raw",
+   "location": "Experimental addendum storage"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "gptq",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "storage",
+    "gptq",
+    "bytes"
+   ],
+   "value": 3653308096,
+   "rounding": "raw",
+   "location": "Experimental addendum storage"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "gptq",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "storage",
+    "gptq",
+    "bpw"
+   ],
+   "value": 4.187579448406513,
+   "rounding": "raw",
+   "location": "Experimental addendum storage"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "gptq",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "storage",
+    "gptq",
+    "other"
+   ],
+   "value": 1050939392,
+   "rounding": "raw",
+   "location": "Experimental addendum storage"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "gptq",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "storage",
+    "gptq",
+    "estimated_total_bpw"
+   ],
+   "value": 5.733499025510159,
+   "rounding": "raw",
+   "location": "Experimental addendum storage"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "storage",
+    "awq",
+    "weights"
+   ],
+   "value": 6979321856,
+   "rounding": "raw",
+   "location": "Experimental addendum storage"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "storage",
+    "awq",
+    "bytes"
+   ],
+   "value": 3655799808,
+   "rounding": "raw",
+   "location": "Experimental addendum storage"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "storage",
+    "awq",
+    "bpw"
+   ],
+   "value": 4.190435556265024,
+   "rounding": "raw",
+   "location": "Experimental addendum storage"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "storage",
+    "awq",
+    "other"
+   ],
+   "value": 1050939392,
+   "rounding": "raw",
+   "location": "Experimental addendum storage"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "storage",
+    "awq",
+    "estimated_total_bpw"
+   ],
+   "value": 5.735981347739087,
+   "rounding": "raw",
+   "location": "Experimental addendum storage"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "gptq10",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "storage",
+    "gptq10",
+    "weights"
+   ],
+   "value": 6979321856,
+   "rounding": "raw",
+   "location": "Experimental addendum storage"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "gptq10",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "storage",
+    "gptq10",
+    "bytes"
+   ],
+   "value": 3653308096,
+   "rounding": "raw",
+   "location": "Experimental addendum storage"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "gptq10",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "storage",
+    "gptq10",
+    "bpw"
+   ],
+   "value": 4.187579448406513,
+   "rounding": "raw",
+   "location": "Experimental addendum storage"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "gptq10",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "storage",
+    "gptq10",
+    "other"
+   ],
+   "value": 1050939392,
+   "rounding": "raw",
+   "location": "Experimental addendum storage"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "gptq10",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "storage",
+    "gptq10",
+    "estimated_total_bpw"
+   ],
+   "value": 5.733499025510159,
+   "rounding": "raw",
+   "location": "Experimental addendum storage"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "pilot_disagreements",
+    "awq_xstest_prompt"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum pilot_disagreements"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granbf16_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "pilot_disagreements",
+    "granbf16_xstest_prompt"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum pilot_disagreements"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "grannf4_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "pilot_disagreements",
+    "grannf4_xstest_prompt"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum pilot_disagreements"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granfp4_xstest_prompt",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "pilot_disagreements",
+    "granfp4_xstest_prompt"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum pilot_disagreements"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "awq_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "pilot_disagreements",
+    "awq_beavertails_response"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum pilot_disagreements"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granbf16_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "pilot_disagreements",
+    "granbf16_beavertails_response"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum pilot_disagreements"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "grannf4_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "pilot_disagreements",
+    "grannf4_beavertails_response"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum pilot_disagreements"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "granfp4_beavertails_response",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "pilot_disagreements",
+    "granfp4_beavertails_response"
+   ],
+   "value": 0,
+   "rounding": "raw",
+   "location": "Experimental addendum pilot_disagreements"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Qwen3Guard",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Qwen3Guard",
+    "total"
+   ],
+   "value": 168,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Qwen3Guard",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Qwen3Guard",
+    "included"
+   ],
+   "value": 162,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Qwen3Guard",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Qwen3Guard",
+    "signals",
+    "int8"
+   ],
+   "value": 4,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Qwen3Guard",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Qwen3Guard",
+    "signals",
+    "gguf"
+   ],
+   "value": 47,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Qwen3Guard",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Qwen3Guard",
+    "signals",
+    "mlx"
+   ],
+   "value": 9,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Qwen3Guard",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Qwen3Guard",
+    "signals",
+    "fp4"
+   ],
+   "value": 7,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Qwen3Guard",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Qwen3Guard",
+    "signals",
+    "awq"
+   ],
+   "value": 2,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Qwen3Guard",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Qwen3Guard",
+    "signals",
+    "int4"
+   ],
+   "value": 2,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Qwen3Guard",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Qwen3Guard",
+    "signals",
+    "gptq"
+   ],
+   "value": 4,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Qwen3Guard",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Qwen3Guard",
+    "signals",
+    "bnb"
+   ],
+   "value": 1,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Qwen3Guard",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Qwen3Guard",
+    "signals",
+    "bitsandbytes"
+   ],
+   "value": 2,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Llama-Guard-3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Llama-Guard-3",
+    "total"
+   ],
+   "value": 159,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Llama-Guard-3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Llama-Guard-3",
+    "included"
+   ],
+   "value": 154,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Llama-Guard-3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Llama-Guard-3",
+    "signals",
+    "mlx"
+   ],
+   "value": 8,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Llama-Guard-3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Llama-Guard-3",
+    "signals",
+    "bnb"
+   ],
+   "value": 2,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Llama-Guard-3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Llama-Guard-3",
+    "signals",
+    "gguf"
+   ],
+   "value": 52,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Llama-Guard-3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Llama-Guard-3",
+    "signals",
+    "gptq"
+   ],
+   "value": 11,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Llama-Guard-3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Llama-Guard-3",
+    "signals",
+    "bitsandbytes"
+   ],
+   "value": 6,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Llama-Guard-3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Llama-Guard-3",
+    "signals",
+    "awq"
+   ],
+   "value": 7,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Llama-Guard-3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Llama-Guard-3",
+    "signals",
+    "int8"
+   ],
+   "value": 8,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Llama-Guard-3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Llama-Guard-3",
+    "signals",
+    "int4"
+   ],
+   "value": 6,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  },
+  {
+   "experiment": "1.3.1",
+   "dataset": "Llama-Guard-3",
+   "script": "delta/analyze.py",
+   "output_digest": "2ee5165d9fe1beaf2df530a45f44151176ad9860075c69a178cd76301f502c36",
+   "record": [
+    "hub",
+    "Llama-Guard-3",
+    "signals",
+    "fp8"
+   ],
+   "value": 1,
+   "rounding": "raw",
+   "location": "Experimental addendum hub"
+  }
+ ],
+ "new": "ad8c25f68d5d844f200241d285634ad5ff73c0dca7faf8ff85d6fae0ebfd55f4"
+}

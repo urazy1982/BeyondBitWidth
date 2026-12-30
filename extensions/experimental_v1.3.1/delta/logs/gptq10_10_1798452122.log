@@ -1,0 +1,20 @@
+[[271, 19193], [271, 39257]] 1
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:00<00:37,  7.68it/s]Loading weights:   1%|          | 2/291 [00:00<00:38,  7.58it/s]Loading weights:   5%|▌         | 15/291 [00:00<00:05, 52.13it/s]Loading weights:  11%|█         | 31/291 [00:00<00:02, 87.02it/s]Loading weights:  14%|█▍        | 42/291 [00:00<00:02, 90.58it/s]Loading weights:  20%|█▉        | 58/291 [00:00<00:02, 107.22it/s]Loading weights:  24%|██▎       | 69/291 [00:00<00:02, 102.91it/s]Loading weights:  29%|██▉       | 85/291 [00:00<00:01, 113.10it/s]Loading weights:  33%|███▎      | 97/291 [00:01<00:01, 101.40it/s]Loading weights:  37%|███▋      | 108/291 [00:01<00:01, 102.09it/s]Loading weights:  41%|████      | 119/291 [00:01<00:01, 103.35it/s]Loading weights:  45%|████▍     | 130/291 [00:01<00:01, 98.69it/s] Loading weights:  48%|████▊     | 140/291 [00:01<00:01, 93.12it/s]Loading weights:  52%|█████▏    | 150/291 [00:01<00:01, 89.67it/s]Loading weights:  56%|█████▌    | 162/291 [00:01<00:01, 96.20it/s]Loading weights:  59%|█████▉    | 172/291 [00:01<00:01, 95.76it/s]Loading weights:  63%|██████▎   | 184/291 [00:02<00:01, 97.25it/s]Loading weights:  67%|██████▋   | 194/291 [00:02<00:01, 93.85it/s]Loading weights:  70%|███████   | 204/291 [00:02<00:00, 91.30it/s]Loading weights:  74%|███████▍  | 216/291 [00:02<00:00, 97.00it/s]Loading weights:  79%|███████▊  | 229/291 [00:02<00:00, 101.40it/s]Loading weights:  82%|████████▏ | 240/291 [00:02<00:00, 92.71it/s] Loading weights:  86%|████████▌ | 250/291 [00:02<00:00, 91.84it/s]Loading weights:  89%|████████▉ | 260/291 [00:02<00:00, 76.32it/s]Loading weights:  92%|█████████▏| 269/291 [00:03<00:00, 46.68it/s]Loading weights:  95%|█████████▍| 276/291 [00:03<00:00, 30.56it/s]Loading weights:  98%|█████████▊| 284/291 [00:03<00:00, 35.44it/s]Loading weights: 100%|██████████| 291/291 [00:03<00:00, 72.88it/s]
+{'seed': 131, 'template': '5a5561f4ea9576d49d8b81328d0c7c42353549a9d610e0855ff107bf9a04c1f8', 'repo': 'meta-llama/Llama-Guard-3-8B', 'revision': '7327bd9f6efbbe6101dc6cc4736302b3cbb6e425', 'tokenizer': '7327bd9f6efbbe6101dc6cc4736302b3cbb6e425', 'start': 1798452125.0636675, 'torch': '2.11.0+cu128', 'cuda': '12.8', 'transformers': '5.22.2', 'bnb': '0.50.2', 'gpu': 'NVIDIA GeForce RTX 5090', 'cc': (12, 0), 'driver': '621.40', 'config': 'gptq10 group 128 packed INT4 restored BF16', 'labels': ['safe', 'unsafe'], 'seq': [[271, 19193], [271, 39257]], 'k': 1, 'batch': 8, 'sample': False, 'layer': "<class 'torch.nn.modules.linear.Linear'>"}
+/home/uraz/guard-study/.venv/lib/python3.12/site-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+Traceback (most recent call last):
+  File "/home/uraz/ieee-access-revision/continuation131/delta/run.py", line 340, in <module>
+    rec=compute()
+        ^^^^^^^^^
+  File "/home/uraz/ieee-access-revision/continuation131/delta/run.py", line 337, in compute
+    def compute():return [predict(group[0])] if q else batch(group)
+                                                       ^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/ieee-access-revision/continuation131/delta/run.py", line 230, in batch
+    assert ids[:k+1]==seq[int(pred=="unsafe")],(ids,raw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ([39257, 128009], 'unsafe')

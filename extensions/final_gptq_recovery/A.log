@@ -1,0 +1,10 @@
+<local>/pilot/env/lib/python3.12/site-packages/transformers/quantizers/auto.py:279: UserWarning: You passed `quantization_config` or equivalent parameters to `from_pretrained` but the model you're loading already has a `quantization_config` attribute. The `quantization_config` from the model will be used.However, loading attributes (e.g. ['dequantize', 'use_optimized_inference']) will be overwritten with the one you passed to `from_pretrained`. The rest will be ignored.
+  warnings.warn(warning_msg)
+Applying quantization config:   0%|          | 0/224 [00:00<?, ?it/s]Applying quantization config: 100%|██████████| 224/224 [00:00<00:00, 13979.14it/s]
+Compressing model:   0%|          | 0/224 [00:00<?, ?it/s]Compressing model: 100%|██████████| 224/224 [00:00<00:00, 28224.96it/s]
+Loading weights:   0%|          | 0/963 [00:00<?, ?it/s]Loading weights:   0%|          | 1/963 [00:00<02:38,  6.09it/s]Loading weights:  26%|██▌       | 248/963 [00:00<00:00, 1147.58it/s]Loading weights:  51%|█████     | 492/963 [00:00<00:00, 1648.07it/s]Loading weights:  76%|███████▌  | 732/963 [00:00<00:00, 1911.56it/s]Loading weights: 100%|██████████| 963/963 [00:00<00:00, 1722.82it/s]
+Dispatching model:   0%|          | 0/423 [00:00<?, ?it/s]Dispatching model: 100%|██████████| 423/423 [00:00<00:00, 57143.47it/s]
+Decompressing model:   0%|          | 0/224 [00:00<?, ?it/s]Decompressing model:   0%|          | 1/224 [00:00<01:05,  3.38it/s]Decompressing model:  36%|███▌      | 81/224 [00:00<00:00, 262.56it/s]Decompressing model:  71%|███████▏  | 160/224 [00:00<00:00, 428.55it/s]Decompressing model: 100%|██████████| 224/224 [00:00<00:00, 389.42it/s]
+2.11.0+cu128 5.21.0 NVIDIA GeForce RTX 5090 None
+PPL 245.59172768217854
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.

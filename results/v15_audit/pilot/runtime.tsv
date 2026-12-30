@@ -1,0 +1,10 @@
+1798480141 gptq calibrate start
+1798480153 gptq calibrate exit 1 size 147814738
+1798480162 gptq calibrate start
+1798480204 gptq calibrate exit 0 size 5893543263
+1798480206 awq calibrate start
+1798480267 awq calibrate exit 0 size 11639063123
+1798480267 gptq pilot start
+1798480299 gptq pilot exit 0 size 11642112848
+1798480299 awq pilot start
+1798480329 awq pilot exit 0 size 11642116945

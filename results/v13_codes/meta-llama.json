@@ -1,0 +1,1 @@
+{"repo": "meta-llama/Llama-Guard-3-8B", "revision": "7327bd9f6efbbe6101dc6cc4736302b3cbb6e425", "start": 1798372167.8219984, "end": 1798372171.4140635, "peak": 653270016, "torch": "2.11.0+cu128", "cuda": "12.8", "bnb": "0.50.2", "transformers": "5.22.2", "gpu": "NVIDIA GeForce RTX 5090", "cc": [12, 0], "driver": "621.40", "block": 64, "nested": false, "dtype": "bf16"}

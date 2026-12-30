@@ -1,0 +1,6 @@
+set -u
+for g in L Q;do ./job c1 activations.py "$g" || echo "activation failed $g";done
+for a in nf4 fp4;do ./job cross control.py L "$a" cross || exit 1;done
+./job cross cross.py L || exit 1
+./job cross model.py L ultra cross || test -s ../../results/v15_a1/ppl-L-ultra-cross.json || exit 1
+./job cross evaluate.py A1 L cross ultra

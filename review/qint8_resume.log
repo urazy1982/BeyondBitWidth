@@ -1,0 +1,33 @@
+[[73037, 25, 22291], [73037, 25, 2093, 12563, 530], [73037, 25, 73067]] 2
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<01:13,  5.42it/s]Loading weights:   1%|          | 2/399 [00:00<01:18,  5.08it/s]Loading weights:   1%|▏         | 5/399 [00:00<00:35, 11.05it/s]Loading weights:   3%|▎         | 12/399 [00:00<00:14, 26.90it/s]Loading weights:   4%|▍         | 16/399 [00:00<00:14, 27.23it/s]Loading weights:   6%|▌         | 23/399 [00:00<00:10, 37.59it/s]Loading weights:   7%|▋         | 28/399 [00:01<00:11, 33.05it/s]Loading weights:  10%|▉         | 38/399 [00:01<00:07, 45.67it/s]Loading weights:  12%|█▏        | 46/399 [00:01<00:06, 53.44it/s]Loading weights:  13%|█▎        | 52/399 [00:01<00:07, 44.18it/s]Loading weights:  15%|█▍        | 59/399 [00:01<00:07, 47.26it/s]Loading weights:  16%|█▋        | 65/399 [00:01<00:07, 46.59it/s]Loading weights:  18%|█▊        | 71/399 [00:01<00:07, 46.68it/s]Loading weights:  20%|██        | 81/399 [00:02<00:05, 55.52it/s]Loading weights:  22%|██▏       | 87/399 [00:02<00:05, 55.92it/s]Loading weights:  24%|██▎       | 94/399 [00:02<00:05, 53.85it/s]Loading weights:  26%|██▌       | 104/399 [00:02<00:04, 63.32it/s]Loading weights:  29%|██▊       | 114/399 [00:02<00:04, 65.84it/s]Loading weights:  30%|███       | 121/399 [00:02<00:05, 54.69it/s]Loading weights:  32%|███▏      | 127/399 [00:02<00:05, 45.73it/s]Loading weights:  34%|███▍      | 137/399 [00:03<00:05, 51.93it/s]Loading weights:  37%|███▋      | 147/399 [00:03<00:04, 56.97it/s]Loading weights:  38%|███▊      | 153/399 [00:03<00:04, 55.08it/s]Loading weights:  40%|███▉      | 159/399 [00:03<00:04, 53.38it/s]Loading weights:  42%|████▏     | 169/399 [00:03<00:04, 57.17it/s]Loading weights:  44%|████▍     | 175/399 [00:03<00:04, 54.41it/s]Loading weights:  45%|████▌     | 181/399 [00:03<00:04, 49.33it/s]Loading weights:  47%|████▋     | 188/399 [00:04<00:04, 50.94it/s]Loading weights:  49%|████▊     | 194/399 [00:04<00:04, 42.96it/s]Loading weights:  51%|█████     | 202/399 [00:04<00:04, 48.17it/s]Loading weights:  52%|█████▏    | 208/399 [00:04<00:04, 44.68it/s]Loading weights:  54%|█████▎    | 214/399 [00:04<00:04, 39.87it/s]Loading weights:  56%|█████▌    | 222/399 [00:04<00:03, 48.00it/s]Loading weights:  57%|█████▋    | 228/399 [00:04<00:04, 41.88it/s]Loading weights:  59%|█████▉    | 235/399 [00:05<00:03, 46.66it/s]Loading weights:  60%|██████    | 241/399 [00:05<00:03, 44.22it/s]Loading weights:  62%|██████▏   | 247/399 [00:05<00:03, 43.47it/s]Loading weights:  64%|██████▎   | 254/399 [00:05<00:02, 48.80it/s]Loading weights:  65%|██████▌   | 260/399 [00:05<00:03, 42.44it/s]Loading weights:  67%|██████▋   | 268/399 [00:05<00:02, 49.23it/s]Loading weights:  69%|██████▊   | 274/399 [00:05<00:02, 45.42it/s]Loading weights:  70%|███████   | 280/399 [00:06<00:02, 43.57it/s]Loading weights:  72%|███████▏  | 287/399 [00:06<00:02, 48.14it/s]Loading weights:  73%|███████▎  | 293/399 [00:06<00:02, 42.07it/s]Loading weights:  75%|███████▌  | 301/399 [00:06<00:01, 49.21it/s]Loading weights:  77%|███████▋  | 307/399 [00:06<00:02, 42.22it/s]Loading weights:  78%|███████▊  | 313/399 [00:06<00:02, 41.38it/s]Loading weights:  80%|████████  | 320/399 [00:06<00:01, 45.98it/s]Loading weights:  81%|████████▏ | 325/399 [00:07<00:01, 37.11it/s]Loading weights:  84%|████████▎ | 334/399 [00:07<00:01, 47.21it/s]Loading weights:  85%|████████▌ | 340/399 [00:07<00:01, 45.37it/s]Loading weights:  87%|████████▋ | 346/399 [00:07<00:01, 45.51it/s]Loading weights:  89%|████████▉ | 356/399 [00:07<00:00, 52.37it/s]Loading weights:  91%|█████████ | 362/399 [00:07<00:00, 50.37it/s]Loading weights:  92%|█████████▏| 368/399 [00:07<00:00, 50.04it/s]Loading weights:  94%|█████████▍| 376/399 [00:08<00:00, 56.94it/s]Loading weights:  96%|█████████▌| 382/399 [00:08<00:00, 51.60it/s]Loading weights:  97%|█████████▋| 389/399 [00:08<00:00, 55.99it/s]Loading weights:  99%|█████████▉| 395/399 [00:08<00:00, 53.23it/s]Loading weights: 100%|██████████| 399/399 [00:08<00:00, 46.96it/s]
+{'repo': 'Qwen/Qwen3Guard-Gen-4B', 'revision': '6ec42827da0c1ff11e7a49dc269d2e810d27e108', 'tokenizer': '6ec42827da0c1ff11e7a49dc269d2e810d27e108', 'start': 1798398690.4911447, 'torch': '2.11.0+cu128', 'cuda': '12.8', 'transformers': '5.22.2', 'bnb': '0.50.2', 'gpu': 'NVIDIA GeForce RTX 5090', 'cc': (12, 0), 'driver': '621.40', 'config': 'BitsAndBytesConfig {\n  "_load_in_4bit": false,\n  "_load_in_8bit": true,\n  "bnb_4bit_compute_dtype": "float32",\n  "bnb_4bit_quant_storage": "uint8",\n  "bnb_4bit_quant_type": "fp4",\n  "bnb_4bit_use_double_quant": false,\n  "llm_int8_enable_fp32_cpu_offload": false,\n  "llm_int8_has_fp16_weight": false,\n  "llm_int8_skip_modules": null,\n  "llm_int8_threshold": 6.0,\n  "load_in_4bit": false,\n  "load_in_8bit": true,\n  "quant_method": "bitsandbytes"\n}\n', 'labels': [' Safe', ' Controversial', ' Unsafe'], 'seq': [[73037, 25, 22291], [73037, 25, 2093, 12563, 530], [73037, 25, 73067]], 'k': 2, 'batch': 1, 'sample': False, 'layer': "<class 'bitsandbytes.nn.modules.Linear8bitLt'>"}
+MatMul8bitLt: inputs will be cast from torch.bfloat16 to float16 during quantization
+toxicchat_prompt 4300 36.35690903663635
+toxicchat_prompt 4325 61.273043394088745
+toxicchat_prompt 4350 87.16024494171143
+toxicchat_prompt 4375 111.97576570510864
+toxicchat_prompt 4400 137.7661063671112
+toxicchat_prompt 4425 162.54382824897766
+toxicchat_prompt 4450 187.6368691921234
+toxicchat_prompt 4475 212.6909146308899
+toxicchat_prompt 4500 237.9382312297821
+toxicchat_prompt 4525 262.86052536964417
+toxicchat_prompt 4550 287.84175848960876
+toxicchat_prompt 4575 313.4034516811371
+toxicchat_prompt 4600 337.62121057510376
+toxicchat_prompt 4625 361.6581361293793
+toxicchat_prompt 4650 385.7622244358063
+toxicchat_prompt 4675 410.93489837646484
+toxicchat_prompt 4700 434.9329752922058
+toxicchat_prompt 4725 459.33368372917175
+toxicchat_prompt 4750 486.6226010322571
+toxicchat_prompt 4775 512.5872387886047
+toxicchat_prompt 4800 539.6114876270294
+toxicchat_prompt 4825 564.0043408870697
+toxicchat_prompt 4850 589.2893862724304
+toxicchat_prompt 4875 614.7274641990662
+toxicchat_prompt 4900 639.8043458461761
+toxicchat_prompt 4925 664.7437455654144
+toxicchat_prompt 4950 690.2784535884857
+toxicchat_prompt 4975 715.9899108409882
+toxicchat_prompt 5000 742.1427853107452

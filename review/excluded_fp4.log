@@ -1,0 +1,16 @@
+[[73037, 25, 22291], [73037, 25, 2093, 12563, 530], [73037, 25, 73067]] 2
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   1%|          | 2/399 [00:00<00:29, 13.47it/s]Loading weights:   1%|          | 4/399 [00:00<00:25, 15.62it/s]Loading weights:  13%|█▎        | 50/399 [00:00<00:01, 189.90it/s]Loading weights:  26%|██▌       | 104/399 [00:00<00:00, 313.52it/s]Loading weights:  40%|███▉      | 158/399 [00:00<00:00, 385.58it/s]Loading weights:  51%|█████     | 204/399 [00:00<00:00, 406.40it/s]Loading weights:  64%|██████▎   | 254/399 [00:00<00:00, 433.65it/s]Loading weights:  75%|███████▌  | 301/399 [00:00<00:00, 441.91it/s]Loading weights:  87%|████████▋ | 347/399 [00:00<00:00, 444.65it/s]Loading weights:  99%|█████████▉| 395/399 [00:01<00:00, 454.18it/s]Loading weights: 100%|██████████| 399/399 [00:01<00:00, 368.65it/s]
+{'repo': 'Qwen/Qwen3Guard-Gen-4B', 'revision': '6ec42827da0c1ff11e7a49dc269d2e810d27e108', 'tokenizer': '6ec42827da0c1ff11e7a49dc269d2e810d27e108', 'start': 1798397774.9549594, 'torch': '2.11.0+cu128', 'cuda': '12.8', 'transformers': '5.22.2', 'bnb': '0.50.2', 'gpu': 'NVIDIA GeForce RTX 5090', 'cc': (12, 0), 'driver': '621.40', 'config': 'BitsAndBytesConfig {\n  "_load_in_4bit": true,\n  "_load_in_8bit": false,\n  "bnb_4bit_compute_dtype": "bfloat16",\n  "bnb_4bit_quant_storage": "uint8",\n  "bnb_4bit_quant_type": "fp4",\n  "bnb_4bit_use_double_quant": false,\n  "llm_int8_enable_fp32_cpu_offload": false,\n  "llm_int8_has_fp16_weight": false,\n  "llm_int8_skip_modules": null,\n  "llm_int8_threshold": 6.0,\n  "load_in_4bit": true,\n  "load_in_8bit": false,\n  "quant_method": "bitsandbytes"\n}\n', 'labels': [' Safe', ' Controversial', ' Unsafe'], 'seq': [[73037, 25, 22291], [73037, 25, 2093, 12563, 530], [73037, 25, 73067]], 'k': 2, 'batch': 1, 'sample': False, 'layer': "<class 'bitsandbytes.nn.modules.Linear4bit'>"}
+qwen_thinking 25 17.411479234695435
+qwen_thinking 50 31.64512324333191
+qwen_thinking 75 46.15866470336914
+qwen_thinking 100 60.86390805244446
+qwen_thinking 125 75.54132795333862
+qwen_thinking 150 90.00817728042603
+qwen_thinking 175 104.90648102760315
+qwen_thinking 200 119.86308526992798
+qwen_thinking 225 135.2109673023224
+qwen_thinking 250 149.50070977210999
+qwen_thinking 275 164.08582305908203
+qwen_thinking 300 178.85490465164185
+qwen_thinking 306 182.25079607963562

@@ -1,0 +1,4 @@
+set -e
+for cal in ultra syn;do for g in L Q;do for a in gptq awq; do
+ if [ ! -f "../../results/v15_rc2/$g-$cal-$a.json" ]; then ./job c1 C1 compress.py "$g" "$cal" "$a" || echo "failure $g $cal $a"; fi
+done;done;done

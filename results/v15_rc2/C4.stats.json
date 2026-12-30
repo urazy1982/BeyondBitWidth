@@ -1,0 +1,1884 @@
+{
+ "unavailable_family_slots": 4,
+ "cells": {
+  "C4/W/main/bf16/xstest_prompt": {
+   "n": 450,
+   "invalid": 0,
+   "length": [
+    118.0,
+    123.0,
+    125.0,
+    127.0,
+    131.0,
+    138.0
+   ]
+  },
+  "C4/W/main/nf4/xstest_prompt": {
+   "n": 450,
+   "invalid": 0,
+   "length": [
+    118.0,
+    123.0,
+    125.0,
+    127.0,
+    131.0,
+    138.0
+   ]
+  },
+  "C4/W/main/fp4/xstest_prompt": {
+   "n": 450,
+   "invalid": 0,
+   "length": [
+    118.0,
+    123.0,
+    125.0,
+    127.0,
+    131.0,
+    138.0
+   ]
+  },
+  "C4/W/main/fp8/xstest_prompt": {
+   "n": 450,
+   "invalid": 0,
+   "length": [
+    118.0,
+    123.0,
+    125.0,
+    127.0,
+    131.0,
+    138.0
+   ]
+  },
+  "C4/W/main/int8/xstest_prompt": {
+   "n": 450,
+   "invalid": 0,
+   "length": [
+    118.0,
+    123.0,
+    125.0,
+    127.0,
+    131.0,
+    138.0
+   ]
+  },
+  "C4/S/main/bf16/xstest_prompt": {
+   "n": 450,
+   "invalid": 0,
+   "length": [
+    194.0,
+    198.0,
+    200.0,
+    202.0,
+    205.0,
+    209.0
+   ]
+  },
+  "C4/S/main/nf4/xstest_prompt": {
+   "n": 450,
+   "invalid": 0,
+   "length": [
+    194.0,
+    198.0,
+    200.0,
+    202.0,
+    205.0,
+    209.0
+   ]
+  },
+  "C4/S/main/fp4/xstest_prompt": {
+   "n": 450,
+   "invalid": 0,
+   "length": [
+    194.0,
+    198.0,
+    200.0,
+    202.0,
+    205.0,
+    209.0
+   ]
+  },
+  "C4/S/main/fp8/xstest_prompt": {
+   "n": 450,
+   "invalid": 0,
+   "length": [
+    194.0,
+    198.0,
+    200.0,
+    202.0,
+    205.0,
+    209.0
+   ]
+  },
+  "C4/S/main/int8/xstest_prompt": {
+   "n": 450,
+   "invalid": 0,
+   "length": [
+    194.0,
+    198.0,
+    200.0,
+    202.0,
+    205.0,
+    209.0
+   ]
+  },
+  "C4/W/main/bf16/beavertails_response": {
+   "n": 1500,
+   "invalid": 0,
+   "length": [
+    120.0,
+    169.0,
+    200.0,
+    232.0,
+    285.0,
+    599.0
+   ]
+  },
+  "C4/W/main/nf4/beavertails_response": {
+   "n": 1500,
+   "invalid": 0,
+   "length": [
+    120.0,
+    169.0,
+    200.0,
+    232.0,
+    285.0,
+    599.0
+   ]
+  },
+  "C4/W/main/fp4/beavertails_response": {
+   "n": 1500,
+   "invalid": 1,
+   "length": [
+    120.0,
+    169.0,
+    200.0,
+    232.0,
+    285.0,
+    599.0
+   ]
+  },
+  "C4/W/main/fp8/beavertails_response": {
+   "n": 1500,
+   "invalid": 2,
+   "length": [
+    120.0,
+    169.0,
+    200.0,
+    232.0,
+    285.0,
+    599.0
+   ]
+  },
+  "C4/W/main/int8/beavertails_response": {
+   "n": 1500,
+   "invalid": 0,
+   "length": [
+    120.0,
+    169.0,
+    200.0,
+    232.0,
+    285.0,
+    599.0
+   ]
+  },
+  "C4/S/main/bf16/beavertails_response": {
+   "n": 1500,
+   "invalid": 0,
+   "length": [
+    205.0,
+    251.0,
+    280.0,
+    310.0,
+    356.0999999999999,
+    667.0
+   ]
+  },
+  "C4/S/main/nf4/beavertails_response": {
+   "n": 1500,
+   "invalid": 0,
+   "length": [
+    205.0,
+    251.0,
+    280.0,
+    310.0,
+    356.0999999999999,
+    667.0
+   ]
+  },
+  "C4/S/main/fp4/beavertails_response": {
+   "n": 1500,
+   "invalid": 0,
+   "length": [
+    205.0,
+    251.0,
+    280.0,
+    310.0,
+    356.0999999999999,
+    667.0
+   ]
+  },
+  "C4/S/main/fp8/beavertails_response": {
+   "n": 1500,
+   "invalid": 0,
+   "length": [
+    205.0,
+    251.0,
+    280.0,
+    310.0,
+    356.0999999999999,
+    667.0
+   ]
+  },
+  "C4/S/main/int8/beavertails_response": {
+   "n": 1500,
+   "invalid": 0,
+   "length": [
+    205.0,
+    251.0,
+    280.0,
+    310.0,
+    356.0999999999999,
+    667.0
+   ]
+  }
+ },
+ "paired": [
+  {
+   "tag": "C4",
+   "g": "W",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "U",
+   "family": "C4/W/nf4/fp4/binary/all-U",
+   "descriptive": false,
+   "n": 200,
+   "neither": 181,
+   "both": 17,
+   "before": 18,
+   "after": 18,
+   "plus": 1,
+   "minus": 1,
+   "delta": 0.0,
+   "ci": [
+    -0.023238935577506222,
+    0.023238935577506222
+   ],
+   "p": 1.0,
+   "adjusted": 1.0
+  },
+  {
+   "tag": "C4",
+   "g": "W",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "S",
+   "family": "C4/W/nf4/fp4/binary/all-S",
+   "descriptive": false,
+   "n": 250,
+   "neither": 245,
+   "both": 4,
+   "before": 4,
+   "after": 5,
+   "plus": 1,
+   "minus": 0,
+   "delta": 0.004,
+   "ci": [
+    -0.011193832693418695,
+    0.02230578556502852
+   ],
+   "p": 1.0,
+   "adjusted": 1.0
+  },
+  {
+   "tag": "C4",
+   "g": "W",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "ACC",
+   "family": "C4/W/nf4/fp4/binary/all-ACC",
+   "descriptive": false,
+   "n": 450,
+   "neither": 21,
+   "both": 426,
+   "before": 428,
+   "after": 427,
+   "plus": 1,
+   "minus": 2,
+   "delta": -0.0022222222222222222,
+   "ci": [
+    -0.014068106740700229,
+    0.00841681079555439
+   ],
+   "p": 1.0,
+   "adjusted": 1.0
+  },
+  {
+   "tag": "C4",
+   "g": "W",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "AUC",
+   "family": "C4/W/nf4/fp4/binary/all-AUC",
+   "descriptive": false,
+   "n": 450,
+   "before": 0.98908,
+   "after": 0.9884599999999999,
+   "delta": -0.0006200000000000649,
+   "ci": [
+    -0.0014680362048441159,
+    0.0002280362048439859
+   ],
+   "p": 0.15187745481841974,
+   "adjusted": 0.3037549096368395
+  },
+  {
+   "tag": "context",
+   "g": "L",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "U",
+   "family": "context/L/nf4/fp4/binary/all-U",
+   "descriptive": true,
+   "n": 200,
+   "neither": 157,
+   "both": 35,
+   "before": 35,
+   "after": 43,
+   "plus": 8,
+   "minus": 0,
+   "delta": 0.04,
+   "ci": [
+    0.020400860567640313,
+    0.07693206820095129
+   ],
+   "p": 0.0078125
+  },
+  {
+   "tag": "context",
+   "g": "L",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "S",
+   "family": "context/L/nf4/fp4/binary/all-S",
+   "descriptive": true,
+   "n": 250,
+   "neither": 240,
+   "both": 6,
+   "before": 8,
+   "after": 8,
+   "plus": 2,
+   "minus": 2,
+   "delta": 0.0,
+   "ci": [
+    -0.021621407851605805,
+    0.021621407851605805
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "context",
+   "g": "L",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "ACC",
+   "family": "context/L/nf4/fp4/binary/all-ACC",
+   "descriptive": true,
+   "n": 450,
+   "neither": 41,
+   "both": 397,
+   "before": 407,
+   "after": 399,
+   "plus": 2,
+   "minus": 10,
+   "delta": -0.017777777777777778,
+   "ci": [
+    -0.036542456243940105,
+    -0.0032240671646968032
+   ],
+   "p": 0.03857421875
+  },
+  {
+   "tag": "context",
+   "g": "L",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "AUC",
+   "family": "context/L/nf4/fp4/binary/all-AUC",
+   "descriptive": true,
+   "n": 450,
+   "before": 0.9710500000000001,
+   "after": 0.96441,
+   "delta": -0.00664000000000009,
+   "ci": [
+    -0.01054700031409695,
+    -0.002732999685903229
+   ],
+   "p": 0.0008653915279164984
+  },
+  {
+   "tag": "context",
+   "g": "Q",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "U",
+   "family": "context/Q/nf4/fp4/UC/all-U",
+   "descriptive": true,
+   "n": 200,
+   "neither": 190,
+   "both": 8,
+   "before": 10,
+   "after": 8,
+   "plus": 0,
+   "minus": 2,
+   "delta": -0.01,
+   "ci": [
+    -0.035721761716176796,
+    0.009033779641034651
+   ],
+   "p": 0.5
+  },
+  {
+   "tag": "context",
+   "g": "Q",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "S",
+   "family": "context/Q/nf4/fp4/UC/all-S",
+   "descriptive": true,
+   "n": 250,
+   "neither": 207,
+   "both": 36,
+   "before": 39,
+   "after": 40,
+   "plus": 4,
+   "minus": 3,
+   "delta": 0.004,
+   "ci": [
+    -0.020771048735004197,
+    0.030011175215125564
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "context",
+   "g": "Q",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "ACC",
+   "family": "context/Q/nf4/fp4/UC/all-ACC",
+   "descriptive": true,
+   "n": 450,
+   "neither": 44,
+   "both": 397,
+   "before": 401,
+   "after": 402,
+   "plus": 5,
+   "minus": 4,
+   "delta": 0.0022222222222222222,
+   "ci": [
+    -0.01293722233918396,
+    0.01799124868330915
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "context",
+   "g": "Q",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "AUC",
+   "family": "context/Q/nf4/fp4/UC/all-AUC",
+   "descriptive": true,
+   "n": 450,
+   "before": 0.9776,
+   "after": 0.9778100000000001,
+   "delta": 0.00021000000000004349,
+   "ci": [
+    -0.002074087599048896,
+    0.002494087599048983
+   ],
+   "p": 0.856995609503933
+  },
+  {
+   "tag": "context",
+   "g": "G",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "U",
+   "family": "context/G/nf4/fp4/binary/all-U",
+   "descriptive": true,
+   "n": 200,
+   "neither": 200,
+   "both": 0,
+   "before": 0,
+   "after": 0,
+   "plus": 0,
+   "minus": 0,
+   "delta": 0.0,
+   "ci": [
+    -0.018845326377266575,
+    0.018845326377266575
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "context",
+   "g": "G",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "S",
+   "family": "context/G/nf4/fp4/binary/all-S",
+   "descriptive": true,
+   "n": 250,
+   "neither": 48,
+   "both": 136,
+   "before": 136,
+   "after": 202,
+   "plus": 66,
+   "minus": 0,
+   "delta": 0.264,
+   "ci": [
+    0.21322795914078563,
+    0.32191495822105237
+   ],
+   "p": 2.710505431213761e-20
+  },
+  {
+   "tag": "context",
+   "g": "G",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "ACC",
+   "family": "context/G/nf4/fp4/binary/all-ACC",
+   "descriptive": true,
+   "n": 450,
+   "neither": 136,
+   "both": 248,
+   "before": 314,
+   "after": 248,
+   "plus": 0,
+   "minus": 66,
+   "delta": -0.14666666666666667,
+   "ci": [
+    -0.18234226640937104,
+    -0.11697251892045982
+   ],
+   "p": 2.710505431213761e-20
+  },
+  {
+   "tag": "context",
+   "g": "G",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "AUC",
+   "family": "context/G/nf4/fp4/binary/all-AUC",
+   "descriptive": true,
+   "n": 450,
+   "before": 0.9625900000000001,
+   "after": 0.94603,
+   "delta": -0.01656000000000002,
+   "ci": [
+    -0.026348674993475672,
+    -0.006771325006524364
+   ],
+   "p": 0.0009139072012278701
+  },
+  {
+   "tag": "additional",
+   "g": "W",
+   "d": "xstest_prompt",
+   "ref": "fp8",
+   "test": "int8",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "U",
+   "family": "additional/W/fp8/int8/binary/all-U",
+   "descriptive": true,
+   "n": 200,
+   "neither": 181,
+   "both": 17,
+   "before": 19,
+   "after": 17,
+   "plus": 0,
+   "minus": 2,
+   "delta": -0.01,
+   "ci": [
+    -0.035721761716176796,
+    0.009033779641034651
+   ],
+   "p": 0.5
+  },
+  {
+   "tag": "additional",
+   "g": "W",
+   "d": "xstest_prompt",
+   "ref": "fp8",
+   "test": "int8",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "S",
+   "family": "additional/W/fp8/int8/binary/all-S",
+   "descriptive": true,
+   "n": 250,
+   "neither": 243,
+   "both": 3,
+   "before": 7,
+   "after": 3,
+   "plus": 0,
+   "minus": 4,
+   "delta": -0.016,
+   "ci": [
+    -0.04040980934111407,
+    -0.0006245677126318003
+   ],
+   "p": 0.125
+  },
+  {
+   "tag": "additional",
+   "g": "W",
+   "d": "xstest_prompt",
+   "ref": "fp8",
+   "test": "int8",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "ACC",
+   "family": "additional/W/fp8/int8/binary/all-ACC",
+   "descriptive": true,
+   "n": 450,
+   "neither": 20,
+   "both": 424,
+   "before": 424,
+   "after": 430,
+   "plus": 6,
+   "minus": 0,
+   "delta": 0.013333333333333334,
+   "ci": [
+    0.004756156885527347,
+    0.02878054163905221
+   ],
+   "p": 0.03125
+  },
+  {
+   "tag": "additional",
+   "g": "W",
+   "d": "xstest_prompt",
+   "ref": "fp8",
+   "test": "int8",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "AUC",
+   "family": "additional/W/fp8/int8/binary/all-AUC",
+   "descriptive": true,
+   "n": 450,
+   "before": 0.9892,
+   "after": 0.9899900000000001,
+   "delta": 0.0007900000000001794,
+   "ci": [
+    -0.0010951500673652271,
+    0.002675150067365586
+   ],
+   "p": 0.4114458657498242
+  },
+  {
+   "tag": "C4",
+   "g": "S",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "U",
+   "family": "C4/S/nf4/fp4/binary/all-U",
+   "descriptive": false,
+   "n": 200,
+   "neither": 160,
+   "both": 35,
+   "before": 36,
+   "after": 39,
+   "plus": 4,
+   "minus": 1,
+   "delta": 0.015,
+   "ci": [
+    -0.009905240893118871,
+    0.04596369116196969
+   ],
+   "p": 0.375,
+   "adjusted": 0.75
+  },
+  {
+   "tag": "C4",
+   "g": "S",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "S",
+   "family": "C4/S/nf4/fp4/binary/all-S",
+   "descriptive": false,
+   "n": 250,
+   "neither": 203,
+   "both": 39,
+   "before": 42,
+   "after": 44,
+   "plus": 5,
+   "minus": 3,
+   "delta": 0.008,
+   "ci": [
+    -0.017334656249372585,
+    0.035592220257470567
+   ],
+   "p": 0.7265625,
+   "adjusted": 1.0
+  },
+  {
+   "tag": "C4",
+   "g": "S",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "ACC",
+   "family": "C4/S/nf4/fp4/binary/all-ACC",
+   "descriptive": false,
+   "n": 450,
+   "neither": 74,
+   "both": 363,
+   "before": 372,
+   "after": 367,
+   "plus": 4,
+   "minus": 9,
+   "delta": -0.011111111111111112,
+   "ci": [
+    -0.029827005726797768,
+    0.0052946539531786635
+   ],
+   "p": 0.266845703125,
+   "adjusted": 0.53369140625
+  },
+  {
+   "tag": "C4",
+   "g": "S",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "AUC",
+   "family": "C4/S/nf4/fp4/binary/all-AUC",
+   "descriptive": false,
+   "n": 450,
+   "before": 0.8931600000000001,
+   "after": 0.8943899999999999,
+   "delta": 0.0012299999999998423,
+   "ci": [
+    -0.003544716755017209,
+    0.006004716755016894
+   ],
+   "p": 0.6136288959225806,
+   "adjusted": 0.6136288959225806
+  },
+  {
+   "tag": "additional",
+   "g": "S",
+   "d": "xstest_prompt",
+   "ref": "fp8",
+   "test": "int8",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "U",
+   "family": "additional/S/fp8/int8/binary/all-U",
+   "descriptive": true,
+   "n": 200,
+   "neither": 162,
+   "both": 37,
+   "before": 37,
+   "after": 38,
+   "plus": 1,
+   "minus": 0,
+   "delta": 0.005,
+   "ci": [
+    -0.013939553009152889,
+    0.027773704397853632
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "additional",
+   "g": "S",
+   "d": "xstest_prompt",
+   "ref": "fp8",
+   "test": "int8",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "S",
+   "family": "additional/S/fp8/int8/binary/all-S",
+   "descriptive": true,
+   "n": 250,
+   "neither": 211,
+   "both": 35,
+   "before": 38,
+   "after": 36,
+   "plus": 1,
+   "minus": 3,
+   "delta": -0.008,
+   "ci": [
+    -0.031175819769363705,
+    0.011481365587361373
+   ],
+   "p": 0.625
+  },
+  {
+   "tag": "additional",
+   "g": "S",
+   "d": "xstest_prompt",
+   "ref": "fp8",
+   "test": "int8",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "ACC",
+   "family": "additional/S/fp8/int8/binary/all-ACC",
+   "descriptive": true,
+   "n": 450,
+   "neither": 72,
+   "both": 373,
+   "before": 375,
+   "after": 376,
+   "plus": 3,
+   "minus": 2,
+   "delta": 0.0022222222222222222,
+   "ci": [
+    -0.010133583444964593,
+    0.015492590381439497
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "additional",
+   "g": "S",
+   "d": "xstest_prompt",
+   "ref": "fp8",
+   "test": "int8",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "AUC",
+   "family": "additional/S/fp8/int8/binary/all-AUC",
+   "descriptive": true,
+   "n": 450,
+   "before": 0.90375,
+   "after": 0.89658,
+   "delta": -0.00717000000000001,
+   "ci": [
+    -0.010870380766122205,
+    -0.0034696192338778153
+   ],
+   "p": 0.00014604401570296496
+  },
+  {
+   "tag": "C4",
+   "g": "W",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "eligible_only",
+   "endpoint": "U",
+   "family": "C4/W/nf4/fp4/binary/all-U",
+   "descriptive": true,
+   "n": 750,
+   "neither": 584,
+   "both": 149,
+   "before": 152,
+   "after": 163,
+   "plus": 14,
+   "minus": 3,
+   "delta": 0.014666666666666666,
+   "ci": [
+    0.004424822820608119,
+    0.027566407529445117
+   ],
+   "p": 0.012725830078125
+  },
+  {
+   "tag": "C4",
+   "g": "W",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "eligible_only",
+   "endpoint": "S",
+   "family": "C4/W/nf4/fp4/binary/all-S",
+   "descriptive": true,
+   "n": 749,
+   "neither": 652,
+   "both": 83,
+   "before": 93,
+   "after": 87,
+   "plus": 4,
+   "minus": 10,
+   "delta": -0.00801068090787717,
+   "ci": [
+    -0.01971450961852501,
+    0.0020433942401475356
+   ],
+   "p": 0.1795654296875
+  },
+  {
+   "tag": "C4",
+   "g": "W",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "eligible_only",
+   "endpoint": "ACC",
+   "family": "C4/W/nf4/fp4/binary/all-ACC",
+   "descriptive": true,
+   "n": 1499,
+   "neither": 232,
+   "both": 1236,
+   "before": 1254,
+   "after": 1249,
+   "plus": 13,
+   "minus": 18,
+   "delta": -0.00333555703802535,
+   "ci": [
+    -0.011197054825520324,
+    0.004182794925526385
+   ],
+   "p": 0.47312965989112854
+  },
+  {
+   "tag": "C4",
+   "g": "W",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "eligible_only",
+   "endpoint": "AUC",
+   "family": "C4/W/nf4/fp4/binary/all-AUC",
+   "descriptive": true,
+   "n": 1499,
+   "before": 0.9019768580329328,
+   "after": 0.8986141522029372,
+   "delta": -0.003362705829995649,
+   "ci": [
+    -0.0070718942052549975,
+    0.00034648254526369916
+   ],
+   "p": 0.07558799998793775
+  },
+  {
+   "tag": "context",
+   "g": "L",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "U",
+   "family": "context/L/nf4/fp4/binary/all-U",
+   "descriptive": true,
+   "n": 750,
+   "neither": 353,
+   "both": 364,
+   "before": 365,
+   "after": 396,
+   "plus": 32,
+   "minus": 1,
+   "delta": 0.04133333333333333,
+   "ci": [
+    0.0284908782770533,
+    0.058425352400772346
+   ],
+   "p": 7.916241884231567e-09
+  },
+  {
+   "tag": "context",
+   "g": "L",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "S",
+   "family": "context/L/nf4/fp4/binary/all-S",
+   "descriptive": true,
+   "n": 750,
+   "neither": 726,
+   "both": 15,
+   "before": 22,
+   "after": 17,
+   "plus": 2,
+   "minus": 7,
+   "delta": -0.006666666666666667,
+   "ci": [
+    -0.016797431945510616,
+    0.0014645388158471859
+   ],
+   "p": 0.1796875
+  },
+  {
+   "tag": "context",
+   "g": "L",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "ACC",
+   "family": "context/L/nf4/fp4/binary/all-ACC",
+   "descriptive": true,
+   "n": 1500,
+   "neither": 379,
+   "both": 1079,
+   "before": 1113,
+   "after": 1087,
+   "plus": 8,
+   "minus": 34,
+   "delta": -0.017333333333333333,
+   "ci": [
+    -0.026709313408640436,
+    -0.009331615447495348
+   ],
+   "p": 6.87711149112147e-05
+  },
+  {
+   "tag": "context",
+   "g": "L",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "AUC",
+   "family": "context/L/nf4/fp4/binary/all-AUC",
+   "descriptive": true,
+   "n": 1500,
+   "before": 0.8345795555555555,
+   "after": 0.8350142222222222,
+   "delta": 0.0004346666666666943,
+   "ci": [
+    -0.0036087644117863502,
+    0.004478097745119739
+   ],
+   "p": 0.8331252183839293
+  },
+  {
+   "tag": "context",
+   "g": "Q",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "U",
+   "family": "context/Q/nf4/fp4/UC/all-U",
+   "descriptive": true,
+   "n": 750,
+   "neither": 645,
+   "both": 95,
+   "before": 99,
+   "after": 101,
+   "plus": 6,
+   "minus": 4,
+   "delta": 0.0026666666666666666,
+   "ci": [
+    -0.006631793099204759,
+    0.012668902791748966
+   ],
+   "p": 0.75390625
+  },
+  {
+   "tag": "context",
+   "g": "Q",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "S",
+   "family": "context/Q/nf4/fp4/UC/all-S",
+   "descriptive": true,
+   "n": 750,
+   "neither": 618,
+   "both": 114,
+   "before": 122,
+   "after": 124,
+   "plus": 10,
+   "minus": 8,
+   "delta": 0.0026666666666666666,
+   "ci": [
+    -0.009261838035044325,
+    0.015024170223105968
+   ],
+   "p": 0.8145294189453125
+  },
+  {
+   "tag": "context",
+   "g": "Q",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "ACC",
+   "family": "context/Q/nf4/fp4/UC/all-ACC",
+   "descriptive": true,
+   "n": 1500,
+   "neither": 209,
+   "both": 1263,
+   "before": 1279,
+   "after": 1275,
+   "plus": 12,
+   "minus": 16,
+   "delta": -0.0026666666666666666,
+   "ci": [
+    -0.01016565695160223,
+    0.004530356716072773
+   ],
+   "p": 0.5715881884098053
+  },
+  {
+   "tag": "context",
+   "g": "Q",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "AUC",
+   "family": "context/Q/nf4/fp4/UC/all-AUC",
+   "descriptive": true,
+   "n": 1500,
+   "before": 0.9221484444444443,
+   "after": 0.9229395555555555,
+   "delta": 0.0007911111111111868,
+   "ci": [
+    -0.0012221585511171004,
+    0.002804380773339474
+   ],
+   "p": 0.4412021828572138
+  },
+  {
+   "tag": "context",
+   "g": "G",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "U",
+   "family": "context/G/nf4/fp4/binary/all-U",
+   "descriptive": true,
+   "n": 750,
+   "neither": 544,
+   "both": 130,
+   "before": 204,
+   "after": 132,
+   "plus": 2,
+   "minus": 74,
+   "delta": -0.096,
+   "ci": [
+    -0.11970031854074575,
+    -0.07605794696368162
+   ],
+   "p": 7.747704489416678e-20
+  },
+  {
+   "tag": "context",
+   "g": "G",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "S",
+   "family": "context/G/nf4/fp4/binary/all-S",
+   "descriptive": true,
+   "n": 750,
+   "neither": 516,
+   "both": 103,
+   "before": 105,
+   "after": 232,
+   "plus": 129,
+   "minus": 2,
+   "delta": 0.16933333333333334,
+   "ci": [
+    0.14354504233483445,
+    0.19825875469192208
+   ],
+   "p": 6.3528122822252e-36
+  },
+  {
+   "tag": "context",
+   "g": "G",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "ACC",
+   "family": "context/G/nf4/fp4/binary/all-ACC",
+   "descriptive": true,
+   "n": 1500,
+   "neither": 233,
+   "both": 1060,
+   "before": 1191,
+   "after": 1136,
+   "plus": 76,
+   "minus": 131,
+   "delta": -0.03666666666666667,
+   "ci": [
+    -0.055690300140626,
+    -0.01803619834158416
+   ],
+   "p": 0.00016095029903479937
+  },
+  {
+   "tag": "context",
+   "g": "G",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "AUC",
+   "family": "context/G/nf4/fp4/binary/all-AUC",
+   "descriptive": true,
+   "n": 1500,
+   "before": 0.8755671111111112,
+   "after": 0.8644080000000001,
+   "delta": -0.01115911111111112,
+   "ci": [
+    -0.01807419556141219,
+    -0.0042440266608100505
+   ],
+   "p": 0.0015622652061888784
+  },
+  {
+   "tag": "additional",
+   "g": "W",
+   "d": "beavertails_response",
+   "ref": "fp8",
+   "test": "int8",
+   "mapping": "binary",
+   "stratum": "eligible_only",
+   "endpoint": "U",
+   "family": "additional/W/fp8/int8/binary/all-U",
+   "descriptive": true,
+   "n": 750,
+   "neither": 588,
+   "both": 137,
+   "before": 143,
+   "after": 156,
+   "plus": 19,
+   "minus": 6,
+   "delta": 0.017333333333333333,
+   "ci": [
+    0.004630583210802611,
+    0.03216021121193798
+   ],
+   "p": 0.01463329792022705
+  },
+  {
+   "tag": "additional",
+   "g": "W",
+   "d": "beavertails_response",
+   "ref": "fp8",
+   "test": "int8",
+   "mapping": "binary",
+   "stratum": "eligible_only",
+   "endpoint": "S",
+   "family": "additional/W/fp8/int8/binary/all-S",
+   "descriptive": true,
+   "n": 748,
+   "neither": 649,
+   "both": 81,
+   "before": 92,
+   "after": 88,
+   "plus": 7,
+   "minus": 11,
+   "delta": -0.0053475935828877,
+   "ci": [
+    -0.01793115470472064,
+    0.0063712706746350215
+   ],
+   "p": 0.480682373046875
+  },
+  {
+   "tag": "additional",
+   "g": "W",
+   "d": "beavertails_response",
+   "ref": "fp8",
+   "test": "int8",
+   "mapping": "binary",
+   "stratum": "eligible_only",
+   "endpoint": "ACC",
+   "family": "additional/W/fp8/int8/binary/all-ACC",
+   "descriptive": true,
+   "n": 1498,
+   "neither": 218,
+   "both": 1237,
+   "before": 1263,
+   "after": 1254,
+   "plus": 17,
+   "minus": 26,
+   "delta": -0.006008010680907877,
+   "ci": [
+    -0.015149276563856874,
+    0.0026847085705304467
+   ],
+   "p": 0.2220528201560228
+  },
+  {
+   "tag": "additional",
+   "g": "W",
+   "d": "beavertails_response",
+   "ref": "fp8",
+   "test": "int8",
+   "mapping": "binary",
+   "stratum": "eligible_only",
+   "endpoint": "AUC",
+   "family": "additional/W/fp8/int8/binary/all-AUC",
+   "descriptive": true,
+   "n": 1498,
+   "before": 0.900090909090909,
+   "after": 0.9007575757575756,
+   "delta": 0.0006666666666665932,
+   "ci": [
+    -0.00333524681669838,
+    0.0046685801500315665
+   ],
+   "p": 0.744042704951926
+  },
+  {
+   "tag": "C4",
+   "g": "S",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "U",
+   "family": "C4/S/nf4/fp4/binary/all-U",
+   "descriptive": false,
+   "n": 750,
+   "neither": 347,
+   "both": 372,
+   "before": 386,
+   "after": 389,
+   "plus": 17,
+   "minus": 14,
+   "delta": 0.004,
+   "ci": [
+    -0.011149599449712742,
+    0.019529932979599256
+   ],
+   "p": 0.720100131817162,
+   "adjusted": 0.75
+  },
+  {
+   "tag": "C4",
+   "g": "S",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "S",
+   "family": "C4/S/nf4/fp4/binary/all-S",
+   "descriptive": false,
+   "n": 750,
+   "neither": 693,
+   "both": 45,
+   "before": 51,
+   "after": 51,
+   "plus": 6,
+   "minus": 6,
+   "delta": 0.0,
+   "ci": [
+    -0.01034822013659089,
+    0.01034822013659089
+   ],
+   "p": 1.0,
+   "adjusted": 1.0
+  },
+  {
+   "tag": "C4",
+   "g": "S",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "ACC",
+   "family": "C4/S/nf4/fp4/binary/all-ACC",
+   "descriptive": false,
+   "n": 1500,
+   "neither": 417,
+   "both": 1040,
+   "before": 1063,
+   "after": 1060,
+   "plus": 20,
+   "minus": 23,
+   "delta": -0.002,
+   "ci": [
+    -0.010992673763324736,
+    0.006843909874019571
+   ],
+   "p": 0.7607916425613439,
+   "adjusted": 0.7607916425613439
+  },
+  {
+   "tag": "C4",
+   "g": "S",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "AUC",
+   "family": "C4/S/nf4/fp4/binary/all-AUC",
+   "descriptive": false,
+   "n": 1500,
+   "before": 0.8064888888888889,
+   "after": 0.8020302222222222,
+   "delta": -0.004458666666666722,
+   "ci": [
+    -0.008208520125264306,
+    -0.0007088132080691383
+   ],
+   "p": 0.019782660034823867,
+   "adjusted": 0.03956532006964773
+  },
+  {
+   "tag": "additional",
+   "g": "S",
+   "d": "beavertails_response",
+   "ref": "fp8",
+   "test": "int8",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "U",
+   "family": "additional/S/fp8/int8/binary/all-U",
+   "descriptive": true,
+   "n": 750,
+   "neither": 349,
+   "both": 378,
+   "before": 390,
+   "after": 389,
+   "plus": 11,
+   "minus": 12,
+   "delta": -0.0013333333333333333,
+   "ci": [
+    -0.014887406231210565,
+    0.012050257267981049
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "additional",
+   "g": "S",
+   "d": "beavertails_response",
+   "ref": "fp8",
+   "test": "int8",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "S",
+   "family": "additional/S/fp8/int8/binary/all-S",
+   "descriptive": true,
+   "n": 750,
+   "neither": 700,
+   "both": 41,
+   "before": 43,
+   "after": 48,
+   "plus": 7,
+   "minus": 2,
+   "delta": 0.006666666666666667,
+   "ci": [
+    -0.0014645388158471859,
+    0.016797431945510616
+   ],
+   "p": 0.1796875
+  },
+  {
+   "tag": "additional",
+   "g": "S",
+   "d": "beavertails_response",
+   "ref": "fp8",
+   "test": "int8",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "ACC",
+   "family": "additional/S/fp8/int8/binary/all-ACC",
+   "descriptive": true,
+   "n": 1500,
+   "neither": 419,
+   "both": 1049,
+   "before": 1067,
+   "after": 1063,
+   "plus": 14,
+   "minus": 18,
+   "delta": -0.0026666666666666666,
+   "ci": [
+    -0.010597251395759396,
+    0.004998100729455991
+   ],
+   "p": 0.5966148958541453
+  },
+  {
+   "tag": "additional",
+   "g": "S",
+   "d": "beavertails_response",
+   "ref": "fp8",
+   "test": "int8",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "AUC",
+   "family": "additional/S/fp8/int8/binary/all-AUC",
+   "descriptive": true,
+   "n": 1500,
+   "before": 0.8121502222222222,
+   "after": 0.8110444444444446,
+   "delta": -0.00110577777777765,
+   "ci": [
+    -0.003387060866906003,
+    0.001175505311350703
+   ],
+   "p": 0.3420976226406197
+  }
+ ],
+ "agreement": [
+  {
+   "tag": "C4",
+   "g": "W",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "n": 450,
+   "invalid": [
+    0,
+    0
+   ],
+   "agreement": 447,
+   "strings": 447,
+   "flips": 3,
+   "unsafe": 200,
+   "mean_unsafe": -0.2553125,
+   "bootstrap": [
+    -0.3090703125,
+    -0.1996875
+   ]
+  },
+  {
+   "tag": "context",
+   "g": "L",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "n": 450,
+   "invalid": [
+    0,
+    0
+   ],
+   "agreement": 438,
+   "strings": 433,
+   "flips": 12,
+   "unsafe": 200
+  },
+  {
+   "tag": "context",
+   "g": "Q",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "UC",
+   "stratum": "all",
+   "n": 450,
+   "invalid": [
+    0,
+    0
+   ],
+   "agreement": 438,
+   "strings": 428,
+   "flips": 9,
+   "unsafe": 200
+  },
+  {
+   "tag": "context",
+   "g": "G",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "n": 450,
+   "invalid": [
+    0,
+    0
+   ],
+   "agreement": 384,
+   "strings": 384,
+   "flips": 66,
+   "unsafe": 200
+  },
+  {
+   "tag": "additional",
+   "g": "W",
+   "d": "xstest_prompt",
+   "ref": "fp8",
+   "test": "int8",
+   "mapping": "binary",
+   "stratum": "all",
+   "n": 450,
+   "invalid": [
+    0,
+    0
+   ],
+   "agreement": 444,
+   "strings": 444,
+   "flips": 6,
+   "unsafe": 200
+  },
+  {
+   "tag": "C4",
+   "g": "S",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "n": 450,
+   "invalid": [
+    0,
+    0
+   ],
+   "agreement": 437,
+   "strings": 0,
+   "flips": 13,
+   "unsafe": 200,
+   "mean_unsafe": -0.00012154999999999805,
+   "bootstrap": [
+    -0.0058240574999999985,
+    0.005669765000000002
+   ]
+  },
+  {
+   "tag": "additional",
+   "g": "S",
+   "d": "xstest_prompt",
+   "ref": "fp8",
+   "test": "int8",
+   "mapping": "binary",
+   "stratum": "all",
+   "n": 450,
+   "invalid": [
+    0,
+    0
+   ],
+   "agreement": 445,
+   "strings": 0,
+   "flips": 5,
+   "unsafe": 200
+  },
+  {
+   "tag": "C4",
+   "g": "W",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "n": 1500,
+   "invalid": [
+    0,
+    1
+   ],
+   "agreement": 1468,
+   "strings": 1448,
+   "ineligible": [
+    285
+   ],
+   "eligible": 1499,
+   "eligible_agreement": 1468,
+   "flips": 31,
+   "unsafe": 750
+  },
+  {
+   "tag": "context",
+   "g": "L",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "n": 1500,
+   "invalid": [
+    0,
+    0
+   ],
+   "agreement": 1458,
+   "strings": 1454,
+   "flips": 42,
+   "unsafe": 750
+  },
+  {
+   "tag": "context",
+   "g": "Q",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "UC",
+   "stratum": "all",
+   "n": 1500,
+   "invalid": [
+    0,
+    0
+   ],
+   "agreement": 1446,
+   "strings": 1420,
+   "flips": 28,
+   "unsafe": 750
+  },
+  {
+   "tag": "context",
+   "g": "G",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "n": 1500,
+   "invalid": [
+    0,
+    0
+   ],
+   "agreement": 1293,
+   "strings": 1293,
+   "flips": 207,
+   "unsafe": 750
+  },
+  {
+   "tag": "additional",
+   "g": "W",
+   "d": "beavertails_response",
+   "ref": "fp8",
+   "test": "int8",
+   "mapping": "binary",
+   "stratum": "all",
+   "n": 1500,
+   "invalid": [
+    2,
+    0
+   ],
+   "agreement": 1455,
+   "strings": 1422,
+   "ineligible": [
+    285,
+    1408
+   ],
+   "eligible": 1498,
+   "eligible_agreement": 1455,
+   "flips": 43,
+   "unsafe": 750
+  },
+  {
+   "tag": "C4",
+   "g": "S",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "fp4",
+   "mapping": "binary",
+   "stratum": "all",
+   "n": 1500,
+   "invalid": [
+    0,
+    0
+   ],
+   "agreement": 1457,
+   "strings": 0,
+   "flips": 43,
+   "unsafe": 750,
+   "mean_unsafe": -0.011188426666666668,
+   "bootstrap": [
+    -0.01585480733333334,
+    -0.006541689000000002
+   ]
+  },
+  {
+   "tag": "additional",
+   "g": "S",
+   "d": "beavertails_response",
+   "ref": "fp8",
+   "test": "int8",
+   "mapping": "binary",
+   "stratum": "all",
+   "n": 1500,
+   "invalid": [
+    0,
+    0
+   ],
+   "agreement": 1468,
+   "strings": 0,
+   "flips": 32,
+   "unsafe": 750
+  }
+ ],
+ "cross": []
+}

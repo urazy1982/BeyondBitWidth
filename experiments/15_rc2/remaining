@@ -1,0 +1,8 @@
+set -u
+cd "$(dirname "$0")"
+r="$(realpath ../../../run2)"
+while tmux has-session -t science 2>/dev/null;do sleep 30;done
+echo "$(date -Is) Additional arms" >>"$r/logs/queue"
+bash crossqueue >>"$r/logs/queue" 2>&1;echo "$(date -Is) cross implementation exit $?" >>"$r/logs/queue"
+bash queue C1V C4 SB SD C2
+echo "$(date -Is) check all earlier stages before C6" >>"$r/logs/queue"

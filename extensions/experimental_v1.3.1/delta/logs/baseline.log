@@ -1,0 +1,57 @@
+== 1/6 Checksums
+PASS  all files match SHA256SUMS.txt
+== 2/6 Primary results (51,970 predictions)
+PASS  verify_main.py (identical to reference output)
+== 3/6 Repeatability controls (13,944 predictions)
+PASS  verify_repeat.py (identical to reference output)
+PASS  verify_llama_reload.py (identical to reference output)
+== 4/6 Paper statistics and tables (requires scipy)
+PASS  analysis/output/stats.json (identical to reference output)
+PASS  analysis/output/hazard.json (identical to reference output)
+PASS  analysis/output/tab_operating_points.tex (identical to reference output)
+PASS  analysis/output/tab_equal_bit.tex (identical to reference output)
+PASS  analysis/output/tab_bf16_ref.tex (identical to reference output)
+PASS  analysis/output/tab_hazard.tex (identical to reference output)
+== 5/6 Extended analyses for RQ5-RQ6 (requires scipy)
+PASS  analysis/output/extra.json (identical to reference output)
+PASS  analysis/output/tabx_tier.tex (identical to reference output)
+PASS  analysis/output/tabx_mechanism.tex (identical to reference output)
+PASS  analysis/output/tabx_xstest_types.tex (identical to reference output)
+== 6/6 Supplementary material tables (requires scipy)
+PASS  analysis/output/supp.json (identical to reference output)
+PASS  analysis/output/nf4_fp4_flips.csv (identical to reference output)
+PASS  analysis/output/supp_ops.tex (identical to reference output)
+PASS  analysis/output/supp_contrasts_qwen.tex (identical to reference output)
+PASS  analysis/output/supp_contrasts_llama.tex (identical to reference output)
+PASS  analysis/output/supp_tiers.tex (identical to reference output)
+PASS  analysis/output/supp_tier_strict.tex (identical to reference output)
+PASS  analysis/output/supp_think.tex (identical to reference output)
+PASS  analysis/output/supp_codebook.tex (identical to reference output)
+PASS  analysis/output/supp_power.tex (identical to reference output)
+legacy tables verified
+PASS qwen_thinking: 46 inputs, 14 historical flips; 92 exact record matches
+PASS toxicchat_prompt: 113 inputs, 81 historical flips; 226 exact record matches
+PASS xstest_prompt: 41 inputs, 9 historical flips; 82 exact record matches
+PASS beavertails_response: 80 inputs, 48 historical flips; 160 exact record matches
+PASS pinned Qwen replay: 280 inputs, 152/152 historical flips, 128 controls, 560/560 exact predictions and raw outputs
+LIMITATION: sampled replay supports recovered snapshot but does not prove historical checkpoint identity
+legacy replay verified
+
+Paired statistics, independent profile fit, Holm, bootstrap, ROC, pairing and decision checks passed
+Parsed archived greedy strings, scores, token layouts, shared masks and profiler evidence verified
+verified analysis/v13/audit.json
+verified analysis/v13/length.json
+verified analysis/v13/scores.json
+verified analysis/v13/raw.json
+verified analysis/v13/extended.json
+verified analysis/v13/weights.json
+verified analysis/v13/qwen.json
+verified analysis/v13/sensitivity.json
+verified analysis/v13/gguf.json
+verified analysis/v13/summary.json
+verified analysis/v13/details.json
+verified analysis/v13/tiers.json
+verified analysis/v13/power.json
+9635 numeric source fields
+ALL CHECKS PASSED
+FULL CPU RELEASE VERIFICATION PASS

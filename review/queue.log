@@ -1,0 +1,24 @@
+Sun Dec 27 14:21:43 UTC 2026 start local_fp8
+Sun Dec 27 14:22:11 UTC 2026 exit 0 local_fp8
+Sun Dec 27 14:22:11 UTC 2026 start fp8
+Sun Dec 27 14:26:50 UTC 2026 exit 0 fp8
+Sun Dec 27 14:26:50 UTC 2026 start int8
+Sun Dec 27 14:37:07 UTC 2026 exit 0 int8
+Sun Dec 27 14:37:07 UTC 2026 start local_profile
+Sun Dec 27 14:37:33 UTC 2026 exit 0 local_profile
+Sun Dec 27 14:37:33 UTC 2026 start qfp8pilot
+Sun Dec 27 14:37:57 UTC 2026 exit 0 qfp8pilot
+Sun Dec 27 14:37:57 UTC 2026 start qfp8
+Sun Dec 27 15:52:33 UTC 2026 exit 0 qfp8
+Sun Dec 27 15:52:33 UTC 2026 start qint8pilot
+Sun Dec 27 15:53:10 UTC 2026 exit 0 qint8pilot
+Sun Dec 27 15:53:10 UTC 2026 start qint8
+Sun Dec 27 18:53:10 UTC 2026 exit 124 qint8
+Sun Dec 27 18:53:10 UTC 2026 start excluded_nf4
+Sun Dec 27 18:56:12 UTC 2026 exit 0 excluded_nf4
+Sun Dec 27 18:56:12 UTC 2026 start excluded_fp4
+Sun Dec 27 18:59:17 UTC 2026 exit 0 excluded_fp4
+Sun Dec 27 18:59:17 UTC 2026 start alt_nf4
+Sun Dec 27 19:03:02 UTC 2026 exit 0 alt_nf4
+Sun Dec 27 19:03:02 UTC 2026 start alt_fp4
+Sun Dec 27 19:06:35 UTC 2026 exit 0 alt_fp4

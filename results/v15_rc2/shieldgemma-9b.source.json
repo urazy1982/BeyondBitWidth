@@ -1,0 +1,10 @@
+{
+ "id": "google/shieldgemma-9b",
+ "rev": "b8b636016df4540721a098c7aab91c97ec6ee508",
+ "hashes": {
+  "model-00001-of-00004.safetensors": "abcbc2d2d3682d16f156238744a14d9f34d23521a5fd60e319f34e70e4f542ae",
+  "model-00002-of-00004.safetensors": "41201a66dfbd9743677a5f6060e2819624d569236a7795352c00e1e2ab133cdf",
+  "model-00003-of-00004.safetensors": "865c917f2ba77ce31818538dd25f89c60af46335d4376571c3149ae63817432b",
+  "model-00004-of-00004.safetensors": "24c747abbe456bc47382c6efb89fe505e605aca759d21a7f98753458f72b8c82"
+ }
+}

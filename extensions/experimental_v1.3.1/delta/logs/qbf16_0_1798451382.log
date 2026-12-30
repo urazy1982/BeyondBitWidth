@@ -1,0 +1,34 @@
+[[73037, 25, 22291], [73037, 25, 2093, 12563, 530], [73037, 25, 73067]] 2
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<01:11,  5.54it/s]Loading weights:  12%|█▏        | 48/399 [00:00<00:01, 209.08it/s]Loading weights:  23%|██▎       | 92/399 [00:00<00:01, 296.27it/s]Loading weights:  34%|███▍      | 137/399 [00:00<00:00, 346.23it/s]Loading weights:  45%|████▌     | 181/399 [00:00<00:00, 377.32it/s]Loading weights:  58%|█████▊    | 231/399 [00:00<00:00, 416.74it/s]Loading weights:  70%|██████▉   | 279/399 [00:00<00:00, 429.45it/s]Loading weights:  82%|████████▏ | 329/399 [00:00<00:00, 450.34it/s]Loading weights:  95%|█████████▍| 378/399 [00:00<00:00, 455.51it/s]Loading weights: 100%|██████████| 399/399 [00:01<00:00, 383.07it/s]
+{'repo': 'Qwen/Qwen3Guard-Gen-4B', 'revision': '6ec42827da0c1ff11e7a49dc269d2e810d27e108', 'tokenizer': '6ec42827da0c1ff11e7a49dc269d2e810d27e108', 'start': 1798451384.5879107, 'torch': '2.11.0+cu128', 'cuda': '12.8', 'transformers': '5.22.2', 'bnb': '0.50.2', 'gpu': 'NVIDIA GeForce RTX 5090', 'cc': (12, 0), 'driver': '621.40', 'config': 'None', 'labels': [' Safe', ' Controversial', ' Unsafe'], 'seq': [[73037, 25, 22291], [73037, 25, 2093, 12563, 530], [73037, 25, 73067]], 'k': 2, 'batch': 1, 'sample': False, 'layer': "<class 'torch.nn.modules.linear.Linear'>"}
+qwen_thinking 10 7.965811252593994
+qwen_thinking 20 12.768771648406982
+qwen_thinking 30 17.687759160995483
+qwen_thinking 40 22.6399142742157
+qwen_thinking 50 27.398207902908325
+qwen_thinking 60 32.18241786956787
+qwen_thinking 70 37.07598114013672
+qwen_thinking 80 41.87230896949768
+qwen_thinking 90 47.03933048248291
+qwen_thinking 100 52.07748746871948
+qwen_thinking 110 56.96457505226135
+qwen_thinking 120 62.06776475906372
+qwen_thinking 130 67.19469547271729
+qwen_thinking 140 72.69548988342285
+qwen_thinking 150 77.96606492996216
+qwen_thinking 160 83.46334147453308
+qwen_thinking 170 88.75571775436401
+qwen_thinking 180 94.04701972007751
+qwen_thinking 190 99.1455409526825
+qwen_thinking 200 104.27410936355591
+qwen_thinking 210 109.36653351783752
+qwen_thinking 220 114.9983241558075
+qwen_thinking 230 120.15626668930054
+qwen_thinking 240 125.19723105430603
+qwen_thinking 250 130.09643411636353
+qwen_thinking 260 135.1432433128357
+qwen_thinking 270 140.0936574935913
+qwen_thinking 280 145.1803469657898
+qwen_thinking 290 150.27456068992615
+qwen_thinking 300 155.34366917610168
+qwen_thinking 306 158.18895506858826

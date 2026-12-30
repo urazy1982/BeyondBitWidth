@@ -1,0 +1,286 @@
+{
+ "attempts": [
+  {
+   "start": 1798481791,
+   "env": "c1",
+   "experiment": "C1",
+   "command": "./job c1 C1 control.py L nf4 c1",
+   "end": 1798481806,
+   "seconds": 15,
+   "status": 1,
+   "log": "logs/20261228-211630-C1-c1-L_nf4_c1",
+   "log_sha256": "9dc964a97c778279dfb003ee1199c1cdab913a41e1b2054244bd5cd18376d1da",
+   "reason": "Missing re import in control script. Repaired and control passed"
+  },
+  {
+   "start": 1798482219,
+   "env": "c1",
+   "experiment": "C1",
+   "command": "./job c1 C1 compress.py L ultra awq",
+   "end": 1798482299,
+   "seconds": 80,
+   "status": 143,
+   "log": "logs/20261228-212339-C1-c1-L_ultra_awq",
+   "log_sha256": "3480a98aa2ed1ec57edcb187137eedb82ad2e95ee88f8f4e390d4d2d56e7b63d",
+   "reason": "AWQ memory saturation, stopped. CPU staging retry"
+  },
+  {
+   "start": 1798482311,
+   "env": "c1",
+   "experiment": "C1",
+   "command": "./job c1 C1 compress.py L ultra awq",
+   "end": 1798482502,
+   "seconds": 191,
+   "status": 143,
+   "log": "logs/20261228-212511-C1-c1-L_ultra_awq",
+   "log_sha256": "5340ad3437943f2806045ffdbe15de584c2c7d5edd29b4b966d2b5448d17f1df",
+   "reason": "AWQ allocator saturation, stopped. CPU staging with cache release passed"
+  },
+  {
+   "start": 1798482659,
+   "env": "c1",
+   "experiment": "C1",
+   "command": "./job c1 C1 model.py L ultra gptq",
+   "end": 1798482678,
+   "seconds": 19,
+   "status": 1,
+   "log": "logs/20261228-213059-C1-c1-L_ultra_gptq",
+   "log_sha256": "10a59ff8f1d19802e95485d780fa3417bb3a5afaca85aa659956ef69a9a62256",
+   "reason": "UltraChat Llama GPTQ exceeded the 15% gate. Quarantined"
+  },
+  {
+   "start": 1798484773,
+   "env": "c1",
+   "experiment": "C1",
+   "command": "./job c1 C1 model.py L syn gptq",
+   "end": 1798484790,
+   "seconds": 17,
+   "status": 1,
+   "log": "logs/20261228-220613-C1-c1-L_syn_gptq",
+   "log_sha256": "03ed747dfd8e7c441128b9dc254161ee98a7815d3dca33d4bdc3f15ef5a13b8f",
+   "reason": "Synthetic Llama GPTQ exceeded the 15% gate. Quarantined"
+  },
+  {
+   "start": 1798484960,
+   "env": "c1",
+   "experiment": "C1",
+   "command": "./job c1 C1 windowaudit.py ref-bf16",
+   "end": 1798484966,
+   "seconds": 6,
+   "status": 1,
+   "log": "logs/20261228-220919-C1-c1-ref-bf16",
+   "log_sha256": "22180e373597ef08f518a822247c0b639e307cb9646f7cf36d491d9d5cfefd8d",
+   "reason": "Local cache object name was not Hub SHA. Compare source bytes against pinned Hub digests. Passed"
+  },
+  {
+   "start": 1798488871,
+   "env": "c1",
+   "experiment": "C1",
+   "command": "./job c1 C1 bounded.py historical",
+   "end": 1798488948,
+   "seconds": 77,
+   "status": 1,
+   "log": "logs/20261228-231430-C1-c1-historical",
+   "log_sha256": "03734fc47acf47162797625da82cdb79565c0e04dd872dc0b94144574c5717c8",
+   "reason": "Layer selector assertion before measuring third arm. Resumed layer 1 only from original weights"
+  },
+  {
+   "start": 1798503561,
+   "env": "cross",
+   "experiment": "C1",
+   "command": "./job cross C1 model.py Q ultra cross",
+   "end": 1798503571,
+   "seconds": 10,
+   "status": 1,
+   "log": "logs/20261229-031920-C1-cross-Q_ultra_cross",
+   "log_sha256": "854176586d5fc3221bd751aebfa1eaf58db18d0d99941b5553c24f0ede8fffa6",
+   "reason": "Automatic Marlin extension CUDA_HOME unset. Use GPTQ_TORCH expansion"
+  },
+  {
+   "start": 1798504126,
+   "env": "cross",
+   "experiment": "C1",
+   "command": "./job cross C1 model.py Q ultra cross",
+   "end": 1798504137,
+   "seconds": 11,
+   "status": 1,
+   "log": "logs/20261229-032846-C1-cross-Q_ultra_cross",
+   "log_sha256": "69eafe97eec77171478bebce29509e8079712b2843a956020a4cbcc8071671c1",
+   "reason": "Projection suffix mismatch. Select packed qweight modules and check count"
+  },
+  {
+   "start": 1798504137,
+   "env": "cross",
+   "experiment": "C1",
+   "command": "./job cross C1 model.py L ultra cross",
+   "end": 1798504150,
+   "seconds": 13,
+   "status": 1,
+   "log": "logs/20261229-032857-C1-cross-L_ultra_cross",
+   "log_sha256": "4838bde10d0009571057652002c38c16dd0bb794228cd770fc23ed3e9d423740",
+   "reason": "Projection suffix mismatch. Select packed qweight modules and check count"
+  },
+  {
+   "start": 1798510987,
+   "env": "cross",
+   "experiment": "C1",
+   "command": "./job cross C1 model.py L ultra cross",
+   "end": 1798511010,
+   "seconds": 23,
+   "status": 1,
+   "log": "logs/20261229-052306-C1-cross-L_ultra_cross",
+   "log_sha256": "34ffdd4bf2db9f14935e5a92bd7eeb6a968602b10ee7f84ad8a19f4243d323f4",
+   "reason": "Separate Llama GPTQModel PPL exceeded gate. No benchmark"
+  },
+  {
+   "start": 1798524269,
+   "env": "stack",
+   "experiment": "C5",
+   "command": "./job stack C5 evaluate.py SB L nf4 stack",
+   "end": 1798524290,
+   "seconds": 21,
+   "status": 1,
+   "log": "logs/20261229-090429-C5-stack-SB_L_nf4_stack",
+   "log_sha256": "7fb22e9a04d30f8f4546ffdcdeb780cd219015bad11777c8906d91f8746abd82",
+   "reason": "Optional rotary kernel unavailable offline. Disable automatic hub kernels"
+  },
+  {
+   "start": 1798524290,
+   "env": "bnb",
+   "experiment": "C5",
+   "command": "./job bnb C5 evaluate.py bridge L nested engine",
+   "end": 1798524297,
+   "seconds": 7,
+   "status": 1,
+   "log": "logs/20261229-090450-C5-bnb-bridge_L_nested_engine",
+   "log_sha256": "18735b09c4516cda98000b92d51dd3f5f5513ce34a205f5614c920f9690c5d61",
+   "reason": "Accelerate missing. Installed 1.15.0 in bnb environment"
+  },
+  {
+   "start": 1798527057,
+   "env": "bnb",
+   "experiment": "C5",
+   "command": "./job bnb C5 serving.py SD L nf4",
+   "end": 1798527080,
+   "seconds": 23,
+   "status": 1,
+   "log": "logs/20261229-095056-C5-bnb-SD_L_nf4",
+   "log_sha256": "2fd95ba8ed62136d586f9f8c9553a3ffaa66b72cfc73ca51931718e38b59986b",
+   "reason": "UVA unavailable on WSL. Switch to v1 runner"
+  },
+  {
+   "start": 1798527104,
+   "env": "bnb",
+   "experiment": "C5",
+   "command": "./job bnb C5 serving.py SD L nf4",
+   "end": 1798527138,
+   "seconds": 34,
+   "status": 1,
+   "log": "logs/20261229-095143-C5-bnb-SD_L_nf4",
+   "log_sha256": "bda4dda10c745025a8c4d378835603ae325eab828495355616b3790fcaebd4b3",
+   "reason": "FlashInfer nvcc not found. Existing private compiler path and Triton attention"
+  },
+  {
+   "start": 1798527154,
+   "env": "bnb",
+   "experiment": "C5",
+   "command": "./job bnb C5 serving.py SD L nf4",
+   "end": 1798527174,
+   "seconds": 20,
+   "status": 1,
+   "log": "logs/20261229-095233-C5-bnb-SD_L_nf4",
+   "log_sha256": "e5cf4bdcf6ea326e2daf60ef862e1390ece12b83dd27da89857148b237e0d5da",
+   "reason": "FlashInfer sampling architecture check. Use native sampler on v1, passed"
+  },
+  {
+   "command": "bash compile",
+   "log": "logs/buildgg",
+   "log_sha256": "b916f1ed6fd7ae9bff01196a23a157734dcb85186b20064d42c56b295e9ced7a",
+   "status": 1,
+   "reason": "Linker library path. Added local lib64 mapping"
+  },
+  {
+   "command": "bash compile",
+   "log": "logs/buildgg2",
+   "log_sha256": "40043cebc1bced08b94d0d3353b9bbdde8305ef6654703c8842b90bbcb46bd8a",
+   "status": 1,
+   "reason": "Missing nvml.h. Added private development headers"
+  },
+  {
+   "command": "bash gptsetup",
+   "log": "logs/gptsetup",
+   "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 1,
+   "reason": "Blocked on failed stack installation. Third setup passed"
+  },
+  {
+   "command": "bash gptsetup2",
+   "log": "logs/gptsetup2",
+   "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 1,
+   "reason": "Blocked on failed stack installation. Third setup passed"
+  },
+  {
+   "command": "bash retry bnb",
+   "log": "logs/retry-bnb",
+   "log_sha256": "a6cdd504a4bac5bd5b71b143859381d9301f4165f4a7582288b94a7b51bb2eac",
+   "status": 1,
+   "reason": "Package index returned no candidates. Retry with restored network passed"
+  },
+  {
+   "command": "bash retry engine",
+   "log": "logs/retry-engine",
+   "log_sha256": "cc6b40756704aa961afc31b66dc3f5bad1e68305fa56270e75d8df9caa3afb60",
+   "status": 1,
+   "reason": "Package index returned no candidates. Retry with restored network passed"
+  },
+  {
+   "command": "bash retry stack",
+   "log": "logs/retry-stack",
+   "log_sha256": "885250967f452c0648a1c275e375e7c073d62e34d60139f74d23f3dffa3b452f",
+   "status": 1,
+   "reason": "Package index returned no candidates. Retry with restored network passed"
+  },
+  {
+   "command": "bash setup bnb",
+   "log": "logs/setup-bnb",
+   "log_sha256": "73823c5334f7d30934bdab5ddeaabb164d07709da3554ffc156d582778810d04",
+   "status": 2,
+   "reason": "Package download timed out. Third attempt passed"
+  },
+  {
+   "command": "bash setup engine",
+   "log": "logs/setup-engine",
+   "log_sha256": "b0330b51061c5bdd5962fbedad9fe686aa3d958719bf67bba2381a57f0ab6047",
+   "status": 2,
+   "reason": "Package download timed out. Third attempt passed"
+  },
+  {
+   "command": "bash setup stack",
+   "log": "logs/setup-stack",
+   "log_sha256": "9db5389d3f9455d7225983f8bb2c3a20029dee9388b6cb536e8fa1f26b1a01d6",
+   "status": 2,
+   "reason": "Package download timed out. Third attempt passed"
+  },
+  {
+   "command": "bash checkpoint C1M",
+   "log": "logs/queue",
+   "reason": "Initial CPU verification lacked C1M Qwen predictions after backend startup errors. Replayed after recovery. Outer shell reported last echo status."
+  }
+ ],
+ "excluded": [
+  "S-E second driver not authorized",
+  "S-D in-flight FP4 unavailable in pinned loader",
+  "Full Llama GPTQ arms above gate"
+ ],
+ "logs": "Raw logs are private. Paths relative to the research run root.",
+ "A1": {
+  "failed_jobs": 0,
+  "attempts": "results/v15_a1/ledger.json",
+  "notes": [
+   "GPTQModel block update JIT reported fallback. The maintained library completed via fallback.",
+   "Preliminary packaging before secondary completion failed on unavailable handoff and secondary files. Final verification requires both.",
+   "rc2 failed arms remain excluded. Amended arms have separate results."
+  ]
+ }
+}

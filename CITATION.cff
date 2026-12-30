@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the software version and the associated article when available."
+title: "Beyond Bit-Width reproducibility audit"
+type: software
+version: "1.5.0"
+date-released: "2026-12-29"
+authors:
+  - family-names: Yavanoğlu
+    given-names: Uraz
+repository-code: "https://github.com/urazy1982/BeyondBitWidth"

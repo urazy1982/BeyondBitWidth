@@ -1,0 +1,226 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:00<03:53,  1.24it/s]Loading weights:   2%|▏         | 6/291 [00:00<00:34,  8.37it/s]Loading weights:   5%|▍         | 14/291 [00:01<00:13, 20.09it/s]Loading weights:   7%|▋         | 20/291 [00:01<00:10, 26.79it/s]Loading weights:   9%|▉         | 26/291 [00:01<00:07, 33.48it/s]Loading weights:  11%|█▏        | 33/291 [00:01<00:06, 37.87it/s]Loading weights:  14%|█▍        | 41/291 [00:01<00:05, 43.21it/s]Loading weights:  17%|█▋        | 50/291 [00:01<00:04, 52.71it/s]Loading weights:  20%|█▉        | 57/291 [00:01<00:04, 53.85it/s]Loading weights:  22%|██▏       | 64/291 [00:01<00:04, 56.40it/s]Loading weights:  24%|██▍       | 71/291 [00:02<00:03, 57.43it/s]Loading weights:  27%|██▋       | 78/291 [00:02<00:04, 52.67it/s]Loading weights:  30%|██▉       | 86/291 [00:02<00:03, 58.47it/s]Loading weights:  32%|███▏      | 94/291 [00:02<00:03, 62.68it/s]Loading weights:  35%|███▍      | 101/291 [00:02<00:03, 61.02it/s]Loading weights:  37%|███▋      | 108/291 [00:02<00:03, 58.74it/s]Loading weights:  40%|███▉      | 115/291 [00:02<00:03, 53.71it/s]Loading weights:  42%|████▏     | 123/291 [00:02<00:03, 52.82it/s]Loading weights:  45%|████▌     | 131/291 [00:03<00:02, 53.59it/s]Loading weights:  48%|████▊     | 140/291 [00:03<00:02, 60.25it/s]Loading weights:  51%|█████     | 148/291 [00:03<00:02, 64.16it/s]Loading weights:  53%|█████▎    | 155/291 [00:03<00:02, 60.90it/s]Loading weights:  56%|█████▌    | 162/291 [00:03<00:02, 58.80it/s]Loading weights:  58%|█████▊    | 168/291 [00:03<00:02, 53.54it/s]Loading weights:  60%|█████▉    | 174/291 [00:03<00:02, 52.59it/s]Loading weights:  62%|██████▏   | 181/291 [00:03<00:02, 54.56it/s]Loading weights:  65%|██████▌   | 190/291 [00:04<00:01, 61.01it/s]Loading weights:  68%|██████▊   | 197/291 [00:04<00:01, 59.34it/s]Loading weights:  70%|███████   | 204/291 [00:04<00:01, 56.86it/s]Loading weights:  73%|███████▎  | 212/291 [00:04<00:01, 60.61it/s]Loading weights:  75%|███████▌  | 219/291 [00:04<00:01, 59.86it/s]Loading weights:  78%|███████▊  | 226/291 [00:04<00:01, 53.44it/s]Loading weights:  81%|████████  | 235/291 [00:04<00:00, 59.73it/s]Loading weights:  83%|████████▎ | 242/291 [00:04<00:00, 56.22it/s]Loading weights:  85%|████████▌ | 248/291 [00:05<00:00, 57.05it/s]Loading weights:  88%|████████▊ | 255/291 [00:05<00:00, 58.93it/s]Loading weights:  90%|████████▉ | 261/291 [00:05<00:00, 53.07it/s]Loading weights:  92%|█████████▏| 267/291 [00:05<00:00, 45.53it/s]Loading weights:  95%|█████████▍| 275/291 [00:05<00:00, 50.89it/s]Loading weights:  97%|█████████▋| 281/291 [00:05<00:00, 49.57it/s]Loading weights:  99%|█████████▊| 287/291 [00:05<00:00, 51.46it/s]Loading weights: 100%|██████████| 291/291 [00:05<00:00, 49.32it/s]
+activations 18.549479722976685
+model.layers.0.self_attn.q_proj 26.00400161743164 16518693888
+model.layers.0.self_attn.k_proj 26.384666442871094 16518693888
+model.layers.0.self_attn.v_proj 26.78593349456787 16518693888
+model.layers.0.self_attn.o_proj 27.173913717269897 16520889856
+model.layers.0.mlp.gate_proj 27.605291604995728 16695248384
+model.layers.0.mlp.up_proj 28.027349948883057 16717202944
+model.layers.0.mlp.down_proj 29.507715940475464 19843799040
+model.layers.1.self_attn.q_proj 29.87750744819641 19843799040
+model.layers.1.self_attn.k_proj 30.23166584968567 19843799040
+model.layers.1.self_attn.v_proj 30.58788752555847 19843799040
+model.layers.1.self_attn.o_proj 30.98141598701477 19843799040
+model.layers.1.mlp.gate_proj 31.385435819625854 19843799040
+model.layers.1.mlp.up_proj 31.795533418655396 19843799040
+model.layers.1.mlp.down_proj 33.24966835975647 19843799040
+model.layers.2.self_attn.q_proj 33.61957859992981 19843799040
+model.layers.2.self_attn.k_proj 33.9783034324646 19843799040
+model.layers.2.self_attn.v_proj 34.35724687576294 19843799040
+model.layers.2.self_attn.o_proj 34.72424125671387 19843799040
+model.layers.2.mlp.gate_proj 35.122644662857056 19843799040
+model.layers.2.mlp.up_proj 35.53241181373596 19843799040
+model.layers.2.mlp.down_proj 37.000237703323364 19843799040
+model.layers.3.self_attn.q_proj 37.37101125717163 19843799040
+model.layers.3.self_attn.k_proj 37.728859186172485 19843799040
+model.layers.3.self_attn.v_proj 38.09796619415283 19843799040
+model.layers.3.self_attn.o_proj 38.45918130874634 19843799040
+model.layers.3.mlp.gate_proj 38.85240364074707 19843799040
+model.layers.3.mlp.up_proj 39.243974447250366 19843799040
+model.layers.3.mlp.down_proj 40.6784303188324 19843799040
+model.layers.4.self_attn.q_proj 41.04565930366516 19843799040
+model.layers.4.self_attn.k_proj 41.401763677597046 19843799040
+model.layers.4.self_attn.v_proj 41.763142347335815 19843799040
+model.layers.4.self_attn.o_proj 42.12861251831055 19843799040
+model.layers.4.mlp.gate_proj 42.51610732078552 19843799040
+model.layers.4.mlp.up_proj 42.90984773635864 19843799040
+model.layers.4.mlp.down_proj 44.459755420684814 19843799040
+model.layers.5.self_attn.q_proj 44.90381407737732 19843799040
+model.layers.5.self_attn.k_proj 45.26268815994263 19843799040
+model.layers.5.self_attn.v_proj 45.634297609329224 19843799040
+model.layers.5.self_attn.o_proj 46.00983452796936 19843799040
+model.layers.5.mlp.gate_proj 46.4345064163208 19843799040
+model.layers.5.mlp.up_proj 46.832382917404175 19843799040
+model.layers.5.mlp.down_proj 48.326454401016235 19843799040
+model.layers.6.self_attn.q_proj 48.700515031814575 19843799040
+model.layers.6.self_attn.k_proj 49.07831907272339 19843799040
+model.layers.6.self_attn.v_proj 49.429200649261475 19843799040
+model.layers.6.self_attn.o_proj 49.79288578033447 19843799040
+model.layers.6.mlp.gate_proj 50.18784427642822 19843799040
+model.layers.6.mlp.up_proj 50.57813215255737 19843799040
+model.layers.6.mlp.down_proj 52.03774547576904 19843799040
+model.layers.7.self_attn.q_proj 52.41771864891052 19843799040
+model.layers.7.self_attn.k_proj 52.77989625930786 19843799040
+model.layers.7.self_attn.v_proj 53.134116649627686 19843799040
+model.layers.7.self_attn.o_proj 53.49767208099365 19843799040
+model.layers.7.mlp.gate_proj 53.88500905036926 19843799040
+model.layers.7.mlp.up_proj 54.27314567565918 19843799040
+model.layers.7.mlp.down_proj 55.76858639717102 19843799040
+model.layers.8.self_attn.q_proj 56.134732484817505 19843799040
+model.layers.8.self_attn.k_proj 56.49183964729309 19843799040
+model.layers.8.self_attn.v_proj 56.850908041000366 19843799040
+model.layers.8.self_attn.o_proj 57.2181978225708 19843799040
+model.layers.8.mlp.gate_proj 57.6129424571991 19843799040
+model.layers.8.mlp.up_proj 58.00184345245361 19843799040
+model.layers.8.mlp.down_proj 59.46043562889099 19843799040
+model.layers.9.self_attn.q_proj 59.82225823402405 19843799040
+model.layers.9.self_attn.k_proj 60.172831535339355 19843799040
+model.layers.9.self_attn.v_proj 60.53023362159729 19843799040
+model.layers.9.self_attn.o_proj 60.89059090614319 19843799040
+model.layers.9.mlp.gate_proj 61.279008865356445 19843799040
+model.layers.9.mlp.up_proj 61.668115854263306 19843799040
+model.layers.9.mlp.down_proj 63.10800361633301 19843799040
+model.layers.10.self_attn.q_proj 63.46600341796875 19843799040
+model.layers.10.self_attn.k_proj 63.82251286506653 19843799040
+model.layers.10.self_attn.v_proj 64.17875862121582 19843799040
+model.layers.10.self_attn.o_proj 64.53996109962463 19843799040
+model.layers.10.mlp.gate_proj 64.9383180141449 19843799040
+model.layers.10.mlp.up_proj 65.33703136444092 19843799040
+model.layers.10.mlp.down_proj 66.7893636226654 19843799040
+model.layers.11.self_attn.q_proj 67.16577792167664 19843799040
+model.layers.11.self_attn.k_proj 67.52628660202026 19843799040
+model.layers.11.self_attn.v_proj 67.8790328502655 19843799040
+model.layers.11.self_attn.o_proj 68.24662113189697 19843799040
+model.layers.11.mlp.gate_proj 68.64968419075012 19843799040
+model.layers.11.mlp.up_proj 69.05407524108887 19843799040
+model.layers.11.mlp.down_proj 70.46851181983948 19843799040
+model.layers.12.self_attn.q_proj 70.82867479324341 19843799040
+model.layers.12.self_attn.k_proj 71.18399739265442 19843799040
+model.layers.12.self_attn.v_proj 71.53412890434265 19843799040
+model.layers.12.self_attn.o_proj 71.88358402252197 19843799040
+model.layers.12.mlp.gate_proj 72.26954913139343 19843799040
+model.layers.12.mlp.up_proj 72.66683101654053 19843799040
+model.layers.12.mlp.down_proj 74.0736722946167 19843799040
+model.layers.13.self_attn.q_proj 74.42412734031677 19843799040
+model.layers.13.self_attn.k_proj 74.77110838890076 19843799040
+model.layers.13.self_attn.v_proj 75.11402940750122 19843799040
+model.layers.13.self_attn.o_proj 75.46445894241333 19843799040
+model.layers.13.mlp.gate_proj 75.84715414047241 19843799040
+model.layers.13.mlp.up_proj 76.23465657234192 19843799040
+model.layers.13.mlp.down_proj 77.65684247016907 19843799040
+model.layers.14.self_attn.q_proj 78.02688980102539 19843799040
+model.layers.14.self_attn.k_proj 78.37847352027893 19843799040
+model.layers.14.self_attn.v_proj 78.72461271286011 19843799040
+model.layers.14.self_attn.o_proj 79.08638548851013 19843799040
+model.layers.14.mlp.gate_proj 79.4693353176117 19843799040
+model.layers.14.mlp.up_proj 79.87011313438416 19843799040
+model.layers.14.mlp.down_proj 81.29790902137756 19843799040
+model.layers.15.self_attn.q_proj 81.64999532699585 19843799040
+model.layers.15.self_attn.k_proj 82.01231575012207 19843799040
+model.layers.15.self_attn.v_proj 82.36943817138672 19843799040
+model.layers.15.self_attn.o_proj 82.76815342903137 19843799040
+model.layers.15.mlp.gate_proj 83.16004610061646 19843799040
+model.layers.15.mlp.up_proj 83.54605269432068 19843799040
+model.layers.15.mlp.down_proj 84.9727394580841 19843799040
+model.layers.16.self_attn.q_proj 85.34739875793457 19843799040
+model.layers.16.self_attn.k_proj 85.69371223449707 19843799040
+model.layers.16.self_attn.v_proj 86.03826856613159 19843799040
+model.layers.16.self_attn.o_proj 86.40423250198364 19843799040
+model.layers.16.mlp.gate_proj 86.80463457107544 19843799040
+model.layers.16.mlp.up_proj 87.35073113441467 19843799040
+model.layers.16.mlp.down_proj 88.77190709114075 19843799040
+model.layers.17.self_attn.q_proj 89.13024520874023 19843799040
+model.layers.17.self_attn.k_proj 89.4848792552948 19843799040
+model.layers.17.self_attn.v_proj 89.838063955307 19843799040
+model.layers.17.self_attn.o_proj 90.19580388069153 19843799040
+model.layers.17.mlp.gate_proj 90.57861638069153 19843799040
+model.layers.17.mlp.up_proj 90.96176791191101 19843799040
+model.layers.17.mlp.down_proj 92.39310836791992 19843799040
+model.layers.18.self_attn.q_proj 92.75305986404419 19843799040
+model.layers.18.self_attn.k_proj 93.10912609100342 19843799040
+model.layers.18.self_attn.v_proj 93.45527267456055 19843799040
+model.layers.18.self_attn.o_proj 93.81326651573181 19843799040
+model.layers.18.mlp.gate_proj 94.200119972229 19843799040
+model.layers.18.mlp.up_proj 94.58633947372437 19843799040
+model.layers.18.mlp.down_proj 95.9991991519928 19843799040
+model.layers.19.self_attn.q_proj 96.35838842391968 19843799040
+model.layers.19.self_attn.k_proj 96.70639252662659 19843799040
+model.layers.19.self_attn.v_proj 97.07108211517334 19843799040
+model.layers.19.self_attn.o_proj 97.42406582832336 19843799040
+model.layers.19.mlp.gate_proj 97.81126618385315 19843799040
+model.layers.19.mlp.up_proj 98.20604014396667 19843799040
+model.layers.19.mlp.down_proj 99.61154246330261 19843799040
+model.layers.20.self_attn.q_proj 99.97350263595581 19843799040
+model.layers.20.self_attn.k_proj 100.32312059402466 19843799040
+model.layers.20.self_attn.v_proj 100.66999554634094 19843799040
+model.layers.20.self_attn.o_proj 101.04807114601135 19843799040
+model.layers.20.mlp.gate_proj 101.43151926994324 19843799040
+model.layers.20.mlp.up_proj 101.81922054290771 19843799040
+model.layers.20.mlp.down_proj 103.2455186843872 19843799040
+model.layers.21.self_attn.q_proj 103.60278391838074 19843799040
+model.layers.21.self_attn.k_proj 103.95623564720154 19843799040
+model.layers.21.self_attn.v_proj 104.30433869361877 19843799040
+model.layers.21.self_attn.o_proj 104.66020059585571 19843799040
+model.layers.21.mlp.gate_proj 105.04126524925232 19843799040
+model.layers.21.mlp.up_proj 105.42026948928833 19843799040
+model.layers.21.mlp.down_proj 106.81764364242554 19843799040
+model.layers.22.self_attn.q_proj 107.16766858100891 19843799040
+model.layers.22.self_attn.k_proj 107.51628065109253 19843799040
+model.layers.22.self_attn.v_proj 107.91588973999023 19843799040
+model.layers.22.self_attn.o_proj 108.27388167381287 19843799040
+model.layers.22.mlp.gate_proj 108.65969848632812 19843799040
+model.layers.22.mlp.up_proj 109.03786563873291 19843799040
+model.layers.22.mlp.down_proj 110.43964624404907 19843799040
+model.layers.23.self_attn.q_proj 110.79651474952698 19843799040
+model.layers.23.self_attn.k_proj 111.14322662353516 19843799040
+model.layers.23.self_attn.v_proj 111.49329924583435 19843799040
+model.layers.23.self_attn.o_proj 111.86436533927917 19843799040
+model.layers.23.mlp.gate_proj 112.24326229095459 19843799040
+model.layers.23.mlp.up_proj 112.62153887748718 19843799040
+model.layers.23.mlp.down_proj 114.02497267723083 19843799040
+model.layers.24.self_attn.q_proj 114.38790106773376 19843799040
+model.layers.24.self_attn.k_proj 114.75406861305237 19843799040
+model.layers.24.self_attn.v_proj 115.11854410171509 19843799040
+model.layers.24.self_attn.o_proj 115.47703266143799 19843799040
+model.layers.24.mlp.gate_proj 115.87605094909668 19843799040
+model.layers.24.mlp.up_proj 116.2563807964325 19843799040
+model.layers.24.mlp.down_proj 117.6611430644989 19843799040
+model.layers.25.self_attn.q_proj 118.02092170715332 19843799040
+model.layers.25.self_attn.k_proj 118.37002062797546 19843799040
+model.layers.25.self_attn.v_proj 118.71570658683777 19843799040
+model.layers.25.self_attn.o_proj 119.07663536071777 19843799040
+model.layers.25.mlp.gate_proj 119.45522594451904 19843799040
+model.layers.25.mlp.up_proj 119.84314131736755 19843799040
+model.layers.25.mlp.down_proj 121.25497579574585 19843799040
+model.layers.26.self_attn.q_proj 121.60542702674866 19843799040
+model.layers.26.self_attn.k_proj 121.9633777141571 19843799040
+model.layers.26.self_attn.v_proj 122.31010556221008 19843799040
+model.layers.26.self_attn.o_proj 122.65998721122742 19843799040
+model.layers.26.mlp.gate_proj 123.03944730758667 19843799040
+model.layers.26.mlp.up_proj 123.42548751831055 19843799040
+model.layers.26.mlp.down_proj 124.84188270568848 19843799040
+model.layers.27.self_attn.q_proj 125.21210765838623 19843799040
+model.layers.27.self_attn.k_proj 125.55805850028992 19843799040
+model.layers.27.self_attn.v_proj 125.91525292396545 19843799040
+model.layers.27.self_attn.o_proj 126.29246377944946 19843799040
+model.layers.27.mlp.gate_proj 126.67575716972351 19843799040
+model.layers.27.mlp.up_proj 127.06820058822632 19843799040
+model.layers.27.mlp.down_proj 128.53788805007935 19843799040
+model.layers.28.self_attn.q_proj 128.89863348007202 19843799040
+model.layers.28.self_attn.k_proj 129.25068616867065 19843799040
+model.layers.28.self_attn.v_proj 129.61752367019653 19843799040
+model.layers.28.self_attn.o_proj 129.9938840866089 19843799040
+model.layers.28.mlp.gate_proj 130.38866758346558 19843799040
+model.layers.28.mlp.up_proj 130.7707257270813 19843799040
+model.layers.28.mlp.down_proj 132.25204157829285 19843799040
+model.layers.29.self_attn.q_proj 132.61811566352844 19843799040
+model.layers.29.self_attn.k_proj 132.97629141807556 19843799040
+model.layers.29.self_attn.v_proj 133.33742952346802 19843799040
+model.layers.29.self_attn.o_proj 133.70245838165283 19843799040
+model.layers.29.mlp.gate_proj 134.09415888786316 19843799040
+model.layers.29.mlp.up_proj 134.49257636070251 19843799040
+model.layers.29.mlp.down_proj 135.93682861328125 19843799040
+model.layers.30.self_attn.q_proj 136.29744338989258 19843799040
+model.layers.30.self_attn.k_proj 136.6602385044098 19843799040
+model.layers.30.self_attn.v_proj 137.03338527679443 19843799040
+model.layers.30.self_attn.o_proj 137.3894238471985 19843799040
+model.layers.30.mlp.gate_proj 137.77355337142944 19843799040
+model.layers.30.mlp.up_proj 138.16400051116943 19843799040
+model.layers.30.mlp.down_proj 139.57868194580078 19843799040
+model.layers.31.self_attn.q_proj 139.94172596931458 19843799040
+model.layers.31.self_attn.k_proj 140.30832695960999 19843799040
+model.layers.31.self_attn.v_proj 140.68146228790283 19843799040
+model.layers.31.self_attn.o_proj 141.0379183292389 19843799040
+model.layers.31.mlp.gate_proj 141.42374324798584 19843799040
+model.layers.31.mlp.up_proj 141.8149139881134 19843799040
+model.layers.31.mlp.down_proj 143.24358558654785 19843799040

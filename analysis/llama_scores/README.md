@@ -1,0 +1,1 @@
+Run python analysis/v13/scores.py from the repository root. The shared functions in analysis/v13 also serve the Qwen and extended-precision analyses. The margin is the unsafe minus safe log label likelihood. Llama uses a common prefix, so label-conditional unsafe probability equals the logistic of this margin. Qwen normalizes over all three completed label sequences.

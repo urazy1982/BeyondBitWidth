@@ -1,0 +1,3 @@
+Human ratings, adjudication and linkage excluded. Titan X remains independent. No author declarations, distribution clearance, proofs or submission. WildGuard (automatic gate) and ShieldGemma 2B (manual gate) returned HTTP 401 GatedRepoError during Hub authorization checks. No terms accepted. Granite Guardian 3.1 2B ungated Apache 2.0 substituted. Hub visibility is not deployment share.
+
+The 1% GPTQ and exploratory 10% recipes both failed pilot eligibility. No full GPTQ arm or matched AWQ versus GPTQ inference. The BF16 comparison changes batch size and has exploratory status. The stored AWQ format is unpacked for evaluation. Fused execution, calibration robustness, peer review of Huq and production usage shares are unverified.

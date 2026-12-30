@@ -1,0 +1,5 @@
+set -u
+for g in L Q;do
+ while ! test -s "../../results/v15_a1/ppl-$g-ultra-gptq.json";do tmux has-session -t '=a1' 2>/dev/null || break;sleep 5;done
+ if test -s "../../results/v15_a1/ppl-$g-ultra-gptq.json";then ./job c1 evaluate.py A1 "$g" gptq ultra || echo "failed $g";fi
+done

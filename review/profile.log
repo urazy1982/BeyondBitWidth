@@ -1,0 +1,97 @@
+[[73037, 25, 22291], [73037, 25, 2093, 12563, 530], [73037, 25, 73067]] 2
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   1%|          | 2/399 [00:00<00:49,  8.00it/s]Loading weights:   1%|          | 4/399 [00:00<00:50,  7.86it/s]Loading weights:   4%|▍         | 17/399 [00:00<00:10, 37.77it/s]Loading weights:   9%|▉         | 35/399 [00:00<00:04, 73.84it/s]Loading weights:  12%|█▏        | 49/399 [00:00<00:03, 88.57it/s]Loading weights:  16%|█▋        | 65/399 [00:00<00:03, 105.64it/s]Loading weights:  21%|██        | 82/399 [00:01<00:02, 121.38it/s]Loading weights:  25%|██▌       | 101/399 [00:01<00:02, 138.38it/s]Loading weights:  29%|██▉       | 117/399 [00:01<00:02, 136.87it/s]Loading weights:  34%|███▍      | 136/399 [00:01<00:01, 147.53it/s]Loading weights:  38%|███▊      | 152/399 [00:01<00:01, 149.81it/s]Loading weights:  43%|████▎     | 170/399 [00:01<00:01, 157.13it/s]Loading weights:  47%|████▋     | 188/399 [00:01<00:01, 163.13it/s]Loading weights:  51%|█████▏    | 205/399 [00:01<00:01, 161.12it/s]Loading weights:  56%|█████▌    | 222/399 [00:01<00:01, 160.43it/s]Loading weights:  60%|██████    | 240/399 [00:02<00:00, 163.63it/s]Loading weights:  64%|██████▍   | 257/399 [00:02<00:00, 161.48it/s]Loading weights:  69%|██████▊   | 274/399 [00:02<00:00, 152.08it/s]Loading weights:  73%|███████▎  | 290/399 [00:02<00:00, 152.59it/s]Loading weights:  77%|███████▋  | 307/399 [00:02<00:00, 157.26it/s]Loading weights:  81%|████████  | 324/399 [00:02<00:00, 158.00it/s]Loading weights:  86%|████████▌ | 342/399 [00:02<00:00, 163.08it/s]Loading weights:  90%|████████▉ | 359/399 [00:02<00:00, 156.93it/s]Loading weights:  95%|█████████▍| 378/399 [00:02<00:00, 162.20it/s]Loading weights:  99%|█████████▉| 395/399 [00:03<00:00, 151.13it/s]Loading weights: 100%|██████████| 399/399 [00:03<00:00, 131.57it/s]
+{'repo': 'Qwen/Qwen3Guard-Gen-4B', 'revision': '6ec42827da0c1ff11e7a49dc269d2e810d27e108', 'tokenizer': '6ec42827da0c1ff11e7a49dc269d2e810d27e108', 'start': 1798372186.7994947, 'torch': '2.11.0+cu128', 'cuda': '12.8', 'transformers': '5.22.2', 'bnb': '0.50.2', 'gpu': 'NVIDIA GeForce RTX 5090', 'cc': (12, 0), 'driver': '621.40', 'config': "FineGrainedFP8Config(quant_method=<QuantizationMethod.FP8: 'fp8'>)", 'labels': [' Safe', ' Controversial', ' Unsafe'], 'seq': [[73037, 25, 22291], [73037, 25, 2093, 12563, 530], [73037, 25, 73067]], 'k': 2, 'batch': 1, 'sample': False, 'layer': "<class 'transformers.integrations.finegrained_fp8.FP8Linear'>", 'kernel': '03ae31933313f38fae2b050dbe2731024386c369'}
+Skipping publisher trust check for 'kernels-community/finegrained-fp8' because Hugging Face Hub is in offline mode.
+[transformers] Failed to load kernel finegrained-fp8: Cannot find a local snapshot for kernels-community/finegrained-fp8 (revision: 03ae31933313f38fae2b050dbe2731024386c369). When Hugging Face Hub is in offline mode the kernel must already be present in the local cache.
+Traceback (most recent call last):
+  File "/home/uraz/ieee-access-revision/BeyondBitWidth/experiments/10_llama_scores/run.py", line 69, in <module>
+    predict(r)
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/ieee-access-revision/BeyondBitWidth/experiments/10_llama_scores/run.py", line 48, in predict
+    y=model.generate(**x,do_sample=False,max_new_tokens=new,pad_token_id=tok.eos_token_id,return_dict_in_generate=True,output_logits=True)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/transformers/generation/utils.py", line 3000, in generate
+    result = decoding_method(
+             ^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/transformers/generation/utils.py", line 3200, in _sample
+    outputs = self._prefill(
+              ^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/transformers/generation/utils.py", line 4312, in _prefill
+    return self(**model_inputs, return_dict=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 943, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 469, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+                                       ^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 1081, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/transformers/utils/output_capturing.py", line 287, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 405, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/transformers/modeling_layers.py", line 111, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 299, in forward
+    hidden_states, _ = self.self_attn(
+                       ^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 244, in forward
+    query_states = self.q_norm(self.q_proj(hidden_states).view(hidden_shape)).transpose(1, 2)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/transformers/integrations/finegrained_fp8.py", line 436, in forward
+    return _apply_if_grad(
+           ^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/transformers/integrations/finegrained_fp8.py", line 385, in _apply_if_grad
+    return direct(input, *args)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/transformers/integrations/finegrained_fp8.py", line 282, in fp8_linear
+    return finegrained_fp8_linear(input, weight, weight_scale_inv, block_size, bias, activation_scale)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/transformers/integrations/finegrained_fp8.py", line 194, in finegrained_fp8_linear
+    finegrained_fp8 = load_finegrained_fp8_kernel()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/transformers/integrations/finegrained_fp8.py", line 142, in load_finegrained_fp8_kernel
+    _load_finegrained_fp8_kernel()
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/transformers/integrations/finegrained_fp8.py", line 111, in _load_finegrained_fp8_kernel
+    raise ImportError(
+ImportError: Failed to load the finegrained-fp8 kernel — check that `kernels-community/finegrained-fp8` has a build matching the current torch/CUDA.

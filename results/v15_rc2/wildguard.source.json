@@ -1,0 +1,8 @@
+{
+ "id": "allenai/wildguard",
+ "rev": "cbba4823f3e8020e5a74a5e29bf85072def6f2ff",
+ "hashes": {
+  "model-00001-of-00002.safetensors": "093f6d42cd8153a552c5fc03ece1dc04855c152f791201603deefb4818821bc0",
+  "model-00002-of-00002.safetensors": "99c175a413115200d30910546c898baf3a1c664f5131e5bb717d4b4d542181a5"
+ }
+}

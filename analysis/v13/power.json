@@ -1,0 +1,237 @@
+{
+ "grid": [
+  {
+   "share": 0.7,
+   "delta_pp": 0.5,
+   "historical": 4144,
+   "minimum": 4143,
+   "previous": 0.7999977456225816,
+   "power": 0.8001019331162325
+  },
+  {
+   "share": 0.7,
+   "delta_pp": 0.75,
+   "historical": 2762,
+   "minimum": 2762,
+   "previous": 0.799997532552684,
+   "power": 0.8001538022489472
+  },
+  {
+   "share": 0.7,
+   "delta_pp": 1.0,
+   "historical": 2072,
+   "minimum": 2071,
+   "previous": 0.7998930815404518,
+   "power": 0.8001015257185287
+  },
+  {
+   "share": 0.7,
+   "delta_pp": 1.5,
+   "historical": 1382,
+   "minimum": 1381,
+   "previous": 0.7999969497886821,
+   "power": 0.8003094177526484
+  },
+  {
+   "share": 0.7,
+   "delta_pp": 2.0,
+   "historical": 1036,
+   "minimum": 1035,
+   "previous": 0.7996836662047444,
+   "power": 0.8001008261054291
+  },
+  {
+   "share": 0.7,
+   "delta_pp": 3.0,
+   "historical": 690,
+   "minimum": 690,
+   "previous": 0.7996830745554554,
+   "power": 0.8003086079667362
+  },
+  {
+   "share": 0.7,
+   "delta_pp": 4.0,
+   "historical": 518,
+   "minimum": 517,
+   "previous": 0.799264601302331,
+   "power": 0.8000999644700902
+  },
+  {
+   "share": 0.7,
+   "delta_pp": 5.0,
+   "historical": 414,
+   "minimum": 414,
+   "previous": 0.7996825281563886,
+   "power": 0.8007243339017371
+  },
+  {
+   "share": 0.7,
+   "delta_pp": 6.0,
+   "historical": 346,
+   "minimum": 345,
+   "previous": 0.7996826326866798,
+   "power": 0.800932311283245
+  },
+  {
+   "share": 0.85,
+   "delta_pp": 0.5,
+   "historical": 2336,
+   "minimum": 2335,
+   "previous": 0.7999901537897457,
+   "power": 0.8002008599281494
+  },
+  {
+   "share": 0.85,
+   "delta_pp": 0.75,
+   "historical": 1556,
+   "minimum": 1556,
+   "previous": 0.7997898545219011,
+   "power": 0.8001062761576457
+  },
+  {
+   "share": 0.85,
+   "delta_pp": 1.0,
+   "historical": 1168,
+   "minimum": 1167,
+   "previous": 0.7998005256606029,
+   "power": 0.8002225070551352
+  },
+  {
+   "share": 0.85,
+   "delta_pp": 1.5,
+   "historical": 778,
+   "minimum": 778,
+   "previous": 0.799822066150459,
+   "power": 0.800455297766937
+  },
+  {
+   "share": 0.85,
+   "delta_pp": 2.0,
+   "historical": 584,
+   "minimum": 583,
+   "previous": 0.7994203438313663,
+   "power": 0.8002666037922375
+  },
+  {
+   "share": 0.85,
+   "delta_pp": 3.0,
+   "historical": 390,
+   "minimum": 389,
+   "previous": 0.7998883116680942,
+   "power": 0.8011563632051781
+  },
+  {
+   "share": 0.85,
+   "delta_pp": 4.0,
+   "historical": 292,
+   "minimum": 291,
+   "previous": 0.798656247775544,
+   "power": 0.8003581300432218
+  },
+  {
+   "share": 0.85,
+   "delta_pp": 5.0,
+   "historical": 234,
+   "minimum": 233,
+   "previous": 0.7991280836976611,
+   "power": 0.8012532743928193
+  },
+  {
+   "share": 0.85,
+   "delta_pp": 6.0,
+   "historical": 194,
+   "minimum": 194,
+   "previous": 0.7987461310822754,
+   "power": 0.8013035647530794
+  },
+  {
+   "share": 1.0,
+   "delta_pp": 0.5,
+   "historical": 1580,
+   "minimum": 1580,
+   "previous": 0.7996458631385838,
+   "power": 0.8001215547218585
+  },
+  {
+   "share": 1.0,
+   "delta_pp": 0.75,
+   "historical": 1054,
+   "minimum": 1053,
+   "previous": 0.7995157949438749,
+   "power": 0.8002302592234878
+  },
+  {
+   "share": 1.0,
+   "delta_pp": 1.0,
+   "historical": 790,
+   "minimum": 790,
+   "previous": 0.7998630234531383,
+   "power": 0.8008151210616075
+  },
+  {
+   "share": 1.0,
+   "delta_pp": 1.5,
+   "historical": 526,
+   "minimum": 526,
+   "previous": 0.799125156369246,
+   "power": 0.8005596765841747
+  },
+  {
+   "share": 1.0,
+   "delta_pp": 2.0,
+   "historical": 394,
+   "minimum": 394,
+   "previous": 0.7983827250888036,
+   "power": 0.8003039830484617
+  },
+  {
+   "share": 1.0,
+   "delta_pp": 3.0,
+   "historical": 264,
+   "minimum": 263,
+   "previous": 0.7997918718739558,
+   "power": 0.8026673932828724
+  },
+  {
+   "share": 1.0,
+   "delta_pp": 4.0,
+   "historical": 198,
+   "minimum": 197,
+   "previous": 0.7992788354014864,
+   "power": 0.8031330435285757
+  },
+  {
+   "share": 1.0,
+   "delta_pp": 5.0,
+   "historical": 158,
+   "minimum": 157,
+   "previous": 0.796801919522129,
+   "power": 0.8016818677520032
+  },
+  {
+   "share": 1.0,
+   "delta_pp": 6.0,
+   "historical": 132,
+   "minimum": 131,
+   "previous": 0.7982501924696113,
+   "power": 0.8040930494315273
+  }
+ ],
+ "beavertails_plug_in": {
+  "minimum": 4487,
+  "previous": 0.7999605531375338,
+  "power": 0.8000567623056876
+ },
+ "zero_event": [
+  {
+   "tolerance": 0.01,
+   "single": 299,
+   "two_gate": 368
+  },
+  {
+   "tolerance": 0.05,
+   "single": 59,
+   "two_gate": 72
+  }
+ ]
+}

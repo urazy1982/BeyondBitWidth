@@ -1,0 +1,182 @@
+{
+ "attempts": [
+  {
+   "start": 1798543508,
+   "environment": "c1",
+   "command": "./job c1 control.py L nf4 c1",
+   "end": 1798543529,
+   "seconds": 21,
+   "exit": 0,
+   "log": "logs/20261229-142508-c1-control.py_L_nf4_c1",
+   "sha": "d347bf43dafa06a582f0e8214156b283983d2c87864f5063ac45e3611cc4e6b6"
+  },
+  {
+   "start": 1798543530,
+   "environment": "c1",
+   "command": "./job c1 control.py L fp4 c1",
+   "end": 1798543545,
+   "seconds": 15,
+   "exit": 0,
+   "log": "logs/20261229-142530-c1-control.py_L_fp4_c1",
+   "sha": "5efe2b1a079a490276b54ce64482799342811013cfecbf133ea4688adb52b0d3"
+  },
+  {
+   "start": 1798543545,
+   "environment": "c1",
+   "command": "./job c1 control.py Q nf4 c1",
+   "end": 1798543570,
+   "seconds": 25,
+   "exit": 0,
+   "log": "logs/20261229-142545-c1-control.py_Q_nf4_c1",
+   "sha": "7afc7b7498997f5301ab29a36b2b9e22c707248aede12563db1b18556a721f18"
+  },
+  {
+   "start": 1798543570,
+   "environment": "c1",
+   "command": "./job c1 activations.py L",
+   "end": 1798543606,
+   "seconds": 36,
+   "exit": 0,
+   "log": "logs/20261229-142610-c1-activations.py_L",
+   "sha": "34bf76096e5994a63fbd6668708971e6641c0243fb06cf0a2a2069b3993f777a"
+  },
+  {
+   "start": 1798543607,
+   "environment": "c1",
+   "command": "./job c1 control.py Q fp4 c1",
+   "end": 1798543631,
+   "seconds": 24,
+   "exit": 0,
+   "log": "logs/20261229-142647-c1-control.py_Q_fp4_c1",
+   "sha": "953e410315c34b06667c0c20fec33e6a6d576ec7c2fb39b139aa6ad5e1fd87c6"
+  },
+  {
+   "start": 1798543631,
+   "environment": "c1",
+   "command": "./job c1 activations.py Q",
+   "end": 1798543659,
+   "seconds": 28,
+   "exit": 0,
+   "log": "logs/20261229-142711-c1-activations.py_Q",
+   "sha": "26069c1921d5d9ac20c91d7009504c05294e6a6ec25ec3b72d820b27c549fcf9"
+  },
+  {
+   "start": 1798543659,
+   "environment": "c1",
+   "command": "./job c1 compress.py L ultra gptq",
+   "end": 1798543891,
+   "seconds": 232,
+   "exit": 0,
+   "log": "logs/20261229-142739-c1-compress.py_L_ultra_gptq",
+   "sha": "c488c9dbdc0ad45212a9e192b61ce701398695665d86c595efbd1b0a828a9717"
+  },
+  {
+   "start": 1798543891,
+   "environment": "cross",
+   "command": "./job cross control.py L nf4 cross",
+   "end": 1798543909,
+   "seconds": 18,
+   "exit": 0,
+   "log": "logs/20261229-143131-cross-control.py_L_nf4_cross",
+   "sha": "15a368d6918f3c1ef51efe977b96fd7bb85d18eb51dcba43de4dd161b445d79e"
+  },
+  {
+   "start": 1798543910,
+   "environment": "c1",
+   "command": "./job c1 model.py L ultra gptq",
+   "end": 1798543928,
+   "seconds": 18,
+   "exit": 0,
+   "log": "logs/20261229-143150-c1-model.py_L_ultra_gptq",
+   "sha": "a73a7b3ab3b8c2349c6c3bad68aa0a6c96b4eac729d2d9b9c1a877604efb80fe"
+  },
+  {
+   "start": 1798543928,
+   "environment": "cross",
+   "command": "./job cross control.py L fp4 cross",
+   "end": 1798543940,
+   "seconds": 12,
+   "exit": 0,
+   "log": "logs/20261229-143208-cross-control.py_L_fp4_cross",
+   "sha": "5e7c233345e2c55d87b5686e74c46ea2ea1c561374c3376c3429396e1aa00554"
+  },
+  {
+   "start": 1798543941,
+   "environment": "c1",
+   "command": "./job c1 evaluate.py A1 L gptq ultra",
+   "end": 1798544155,
+   "seconds": 214,
+   "exit": 0,
+   "log": "logs/20261229-143221-c1-evaluate.py_A1_L_gptq_ultra",
+   "sha": "949abbd14d33ed849f2bf73adb0c27627b3fd4c889d9412bb0a00ae324971915"
+  },
+  {
+   "start": 1798544155,
+   "environment": "c1",
+   "command": "./job c1 compress.py Q ultra gptq",
+   "end": 1798544302,
+   "seconds": 147,
+   "exit": 0,
+   "log": "logs/20261229-143555-c1-compress.py_Q_ultra_gptq",
+   "sha": "328f9490e30d1d000cb77844275a907b4b65d45f1a475071ff9349b7bd7f6522"
+  },
+  {
+   "start": 1798544302,
+   "environment": "cross",
+   "command": "./job cross cross.py L",
+   "end": 1798544880,
+   "seconds": 578,
+   "exit": 0,
+   "log": "logs/20261229-143822-cross-cross.py_L",
+   "sha": "e4b3a4f9163875e51d9fa4faf237a00c8b86c4cd9d62f7165a3b784ebfbc3327"
+  },
+  {
+   "start": 1798544880,
+   "environment": "c1",
+   "command": "./job c1 model.py Q ultra gptq",
+   "end": 1798544895,
+   "seconds": 15,
+   "exit": 0,
+   "log": "logs/20261229-144800-c1-model.py_Q_ultra_gptq",
+   "sha": "d36c1b799d1be8dd58cf21314987b8011017e11d44ce12b9fb987a698d42c5e5"
+  },
+  {
+   "start": 1798544896,
+   "environment": "cross",
+   "command": "./job cross model.py L ultra cross",
+   "end": 1798544917,
+   "seconds": 21,
+   "exit": 0,
+   "log": "logs/20261229-144816-cross-model.py_L_ultra_cross",
+   "sha": "6121da4ab24af6ff8ea62f57b5071680a27f7b5b2a0f0f83ff405fdf0b1ce78b"
+  },
+  {
+   "start": 1798544917,
+   "environment": "c1",
+   "command": "./job c1 evaluate.py A1 Q gptq ultra",
+   "end": 1798547881,
+   "seconds": 2964,
+   "exit": 0,
+   "log": "logs/20261229-144837-c1-evaluate.py_A1_Q_gptq_ultra",
+   "sha": "7a144dba8b6e6298c171425815e768e1563ca37ad204f59e01b4de91f6af9c2f"
+  },
+  {
+   "start": 1798547881,
+   "environment": "cross",
+   "command": "./job cross evaluate.py A1 L cross ultra",
+   "end": 1798548078,
+   "seconds": 197,
+   "exit": 0,
+   "log": "logs/20261229-153801-cross-evaluate.py_A1_L_cross_ultra",
+   "sha": "8aad561db00655839b71dcab1f4b940edf8760ca7586bc0cc8a435e857c17930"
+  }
+ ],
+ "seconds": 4565,
+ "peak_bytes": 15152949412,
+ "plan_commit": "5dfafe0de84318e3a5086de6478170adcf1b4c61",
+ "source_files": {
+  "llmcompressor/modifiers/gptq/helpers.py": "94638d226e9814c49e0cd534224ae76e542c29c8a24b8a6489eb03803233e4d1",
+  "llmcompressor/modifiers/gptq/gptq_quantize.py": "e341704c425c56149ab7c1b23b41ca3bc5650a82a48d0a61dbfa8c7a73b21192",
+  "compressed_tensors/quantization/quant_args.py": "223bd00a467824ec4bcbc7e14dd4d4449d79db661e85a538b5f8ff614a0c611a"
+ }
+}

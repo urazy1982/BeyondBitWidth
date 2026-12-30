@@ -1,0 +1,6 @@
+set -eu
+cd "$(dirname "$0")/../.."
+export OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 CUDA_VISIBLE_DEVICES=""
+py=${CPU_PY:-python3}
+"$py" experiments/15_rc2/analyse.py "$1"
+"$py" experiments/15_rc2/checkpoint.py "$1"

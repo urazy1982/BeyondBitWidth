@@ -1,0 +1,18 @@
+<local>/pilot/env/lib/python3.12/site-packages/transformers/quantizers/auto.py:279: UserWarning: You passed `quantization_config` or equivalent parameters to `from_pretrained` but the model you're loading already has a `quantization_config` attribute. The `quantization_config` from the model will be used.However, loading attributes (e.g. ['dequantize', 'use_optimized_inference']) will be overwritten with the one you passed to `from_pretrained`. The rest will be ignored.
+  warnings.warn(warning_msg)
+Applying quantization config:   0%|          | 0/224 [00:00<?, ?it/s]Applying quantization config: 100%|██████████| 224/224 [00:00<00:00, 14807.55it/s]
+Compressing model:   0%|          | 0/224 [00:00<?, ?it/s]Compressing model: 100%|██████████| 224/224 [00:00<00:00, 27621.69it/s]
+Loading weights:   0%|          | 0/963 [00:00<?, ?it/s]Loading weights:   0%|          | 1/963 [00:00<02:44,  5.83it/s]Loading weights:  24%|██▍       | 231/963 [00:00<00:00, 1047.81it/s]Loading weights:  50%|████▉     | 480/963 [00:00<00:00, 1598.86it/s]Loading weights:  75%|███████▌  | 724/963 [00:00<00:00, 1899.19it/s]Loading weights: 100%|██████████| 963/963 [00:00<00:00, 1701.58it/s]
+Dispatching model:   0%|          | 0/423 [00:00<?, ?it/s]Dispatching model: 100%|██████████| 423/423 [00:00<00:00, 62335.42it/s]
+Decompressing model:   0%|          | 0/224 [00:00<?, ?it/s]Decompressing model:   0%|          | 1/224 [00:00<00:41,  5.32it/s]Decompressing model:  38%|███▊      | 84/224 [00:00<00:00, 357.91it/s]Decompressing model:  81%|████████  | 181/224 [00:00<00:00, 585.66it/s]Decompressing model: 100%|██████████| 224/224 [00:00<00:00, 498.33it/s]
+Traceback (most recent call last):
+  File "<local>/recovery_final/experiments/final_gptq_recovery/phase.py", line 90, in <module>
+    try:main()
+        ^^^^^^
+  File "<local>/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<local>/recovery_final/experiments/final_gptq_recovery/phase.py", line 48, in main
+    with safe_open(root/idx[k],framework='pt') as f:v.copy_(f.get_tensor(k))
+                        ~~~^^^
+KeyError: 'model.layers.1.self_attn.q_proj.weight_scale'

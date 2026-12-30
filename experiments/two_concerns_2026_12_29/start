@@ -1,0 +1,12 @@
+set -eu
+exec 9>lock
+flock -n 9
+test ! -f start.time
+test "$(nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits|head -1)" -lt 3000
+sha256sum -c before.sha256
+date +%s >start.time
+export END=$(($(cat start.time)+6300))
+rc=0
+timeout -s KILL "$((END-$(date +%s)))" "$GPU" -u "$E/intervene.py" >inference.log 2>&1 || rc=$?
+date +%s >end.time
+echo "$rc" >exit.status

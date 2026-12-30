@@ -1,0 +1,7 @@
+# Beyond Bit-Width · FP4 serving extension
+
+Run `bash VERIFY.sh` from a fresh extraction with Python 3.12, SciPy 1.18.1 and NumPy 2.5.5. No GPUs, network, model, tokenizer or benchmark text are required. Verification checks SHA-256, pilot gating, phase metadata, output hashes, parsed verdicts, unique matching, counts, endpoints, agreement, overlap, tests and the generated report. The frozen plan is the portion before the freeze receipt. Its committed hash and timestamp are in PLAN.md and REPORT.md. The appended receipt changes the packaged file's hash.
+
+Each format's pilot JSONL contains the first 20 records for each task. Append the corresponding full0 file to its XSTest rows and full1 to its shared BeaverTails rows. reference.json contains the original record keys, gold outcomes, rendered and tokenized input hashes, historical verdicts and exact output hashes. id is a task-scoped SHA-256, y=1 means benchmark unsafe. ll holds generation scores. The CPU verifier checks correspondence to these frozen digests. It cannot regenerate inputs or rerun the GPU from hashes alone.
+
+The optional GPU sources document the local experiment. They require the private rc2 common.py via PYTHONPATH and its run2 directory via RC2, HF cache, original selections, TextGen v4.9 in tmp/tool and the isolated tmp/venv. They are not called by VERIFY.sh. prepare.py and setup_engine.py were used for CPU alignment before run.sh. The delivered archive excludes environments, model weights, benchmark text, prompts and token arrays. No reruns or releases are initiated by this package.

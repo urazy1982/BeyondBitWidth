@@ -1,0 +1,4 @@
+for g in L Q;do ./job c1 C1 model.py "$g" ref bf16;done
+for cal in ultra syn; do for g in L Q;do for a in gptq awq;do
+ if [ -f "../../results/v15_rc2/$g-$cal-$a.json" ] && [ ! -f "../../results/v15_rc2/ppl-$g-$cal-$a.json" ];then ./job c1 C1 model.py "$g" "$cal" "$a";fi
+done;done;done

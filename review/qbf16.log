@@ -1,0 +1,373 @@
+[[73037, 25, 22291], [73037, 25, 2093, 12563, 530], [73037, 25, 73067]] 2
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:01<10:47,  1.63s/it]Loading weights:   1%|          | 2/399 [00:03<10:52,  1.64s/it]Loading weights:   1%|          | 4/399 [00:03<04:29,  1.47it/s]Loading weights:   2%|▏         | 6/399 [00:03<02:31,  2.60it/s]Loading weights:   3%|▎         | 13/399 [00:03<00:48,  7.96it/s]Loading weights:   4%|▍         | 16/399 [00:03<00:41,  9.18it/s]Loading weights:   5%|▍         | 19/399 [00:04<00:32, 11.53it/s]Loading weights:   6%|▌         | 24/399 [00:04<00:22, 16.73it/s]Loading weights:   7%|▋         | 28/399 [00:04<00:24, 15.12it/s]Loading weights:   9%|▉         | 35/399 [00:04<00:15, 22.91it/s]Loading weights:  10%|▉         | 39/399 [00:04<00:19, 18.84it/s]Loading weights:  11%|█         | 44/399 [00:04<00:15, 23.57it/s]Loading weights:  12%|█▏        | 48/399 [00:05<00:13, 25.74it/s]Loading weights:  13%|█▎        | 52/399 [00:05<00:14, 23.44it/s]Loading weights:  14%|█▍        | 57/399 [00:05<00:12, 27.93it/s]Loading weights:  15%|█▌        | 61/399 [00:05<00:16, 21.05it/s]Loading weights:  17%|█▋        | 66/399 [00:05<00:12, 25.99it/s]Loading weights:  18%|█▊        | 70/399 [00:05<00:11, 27.86it/s]Loading weights:  19%|█▊        | 74/399 [00:06<00:13, 24.68it/s]Loading weights:  20%|█▉        | 79/399 [00:06<00:10, 29.10it/s]Loading weights:  21%|██        | 83/399 [00:06<00:14, 21.36it/s]Loading weights:  23%|██▎       | 90/399 [00:06<00:10, 29.28it/s]Loading weights:  24%|██▎       | 94/399 [00:07<00:13, 21.99it/s]Loading weights:  25%|██▌       | 101/399 [00:07<00:10, 29.35it/s]Loading weights:  27%|██▋       | 106/399 [00:07<00:12, 23.63it/s]Loading weights:  28%|██▊       | 110/399 [00:07<00:11, 26.22it/s]Loading weights:  29%|██▊       | 114/399 [00:07<00:10, 27.92it/s]Loading weights:  30%|██▉       | 118/399 [00:07<00:11, 24.74it/s]Loading weights:  31%|███       | 123/399 [00:07<00:09, 28.97it/s]Loading weights:  32%|███▏      | 127/399 [00:08<00:12, 21.58it/s]Loading weights:  34%|███▎      | 134/399 [00:08<00:09, 29.38it/s]Loading weights:  35%|███▍      | 138/399 [00:08<00:11, 22.19it/s]Loading weights:  36%|███▌      | 144/399 [00:08<00:09, 28.29it/s]Loading weights:  37%|███▋      | 148/399 [00:09<00:10, 24.78it/s]Loading weights:  38%|███▊      | 152/399 [00:09<00:09, 26.73it/s]Loading weights:  39%|███▉      | 156/399 [00:09<00:08, 29.38it/s]Loading weights:  40%|████      | 160/399 [00:09<00:11, 21.47it/s]Loading weights:  42%|████▏     | 166/399 [00:09<00:08, 28.27it/s]Loading weights:  43%|████▎     | 170/399 [00:09<00:09, 24.50it/s]Loading weights:  44%|████▎     | 174/399 [00:10<00:08, 26.58it/s]Loading weights:  45%|████▍     | 179/399 [00:10<00:07, 31.40it/s]Loading weights:  46%|████▌     | 183/399 [00:10<00:09, 22.36it/s]Loading weights:  47%|████▋     | 189/399 [00:10<00:07, 28.56it/s]Loading weights:  48%|████▊     | 193/399 [00:10<00:09, 21.63it/s]Loading weights:  50%|████▉     | 199/399 [00:10<00:07, 28.02it/s]Loading weights:  51%|█████     | 203/399 [00:11<00:07, 24.59it/s]Loading weights:  52%|█████▏    | 207/399 [00:11<00:07, 26.59it/s]Loading weights:  53%|█████▎    | 212/399 [00:11<00:05, 31.31it/s]Loading weights:  54%|█████▍    | 216/399 [00:11<00:08, 22.41it/s]Loading weights:  55%|█████▌    | 221/399 [00:11<00:06, 27.30it/s]Loading weights:  56%|█████▋    | 225/399 [00:12<00:07, 23.98it/s]Loading weights:  57%|█████▋    | 229/399 [00:12<00:06, 26.22it/s]Loading weights:  58%|█████▊    | 233/399 [00:12<00:05, 29.07it/s]Loading weights:  59%|█████▉    | 237/399 [00:12<00:07, 21.10it/s]Loading weights:  61%|██████    | 244/399 [00:12<00:05, 29.26it/s]Loading weights:  62%|██████▏   | 248/399 [00:13<00:06, 21.88it/s]Loading weights:  63%|██████▎   | 253/399 [00:13<00:05, 26.46it/s]Loading weights:  64%|██████▍   | 257/399 [00:13<00:05, 28.17it/s]Loading weights:  65%|██████▌   | 261/399 [00:13<00:05, 24.67it/s]Loading weights:  66%|██████▋   | 265/399 [00:13<00:04, 27.64it/s]Loading weights:  67%|██████▋   | 269/399 [00:13<00:05, 24.04it/s]Loading weights:  68%|██████▊   | 272/399 [00:13<00:05, 24.93it/s]Loading weights:  69%|██████▉   | 276/399 [00:13<00:04, 28.13it/s]Loading weights:  70%|███████   | 280/399 [00:14<00:04, 24.05it/s]Loading weights:  71%|███████   | 283/399 [00:14<00:04, 25.01it/s]Loading weights:  72%|███████▏  | 286/399 [00:14<00:04, 26.15it/s]Loading weights:  73%|███████▎  | 290/399 [00:14<00:03, 28.35it/s]Loading weights:  74%|███████▎  | 294/399 [00:14<00:04, 24.41it/s]Loading weights:  75%|███████▍  | 298/399 [00:14<00:03, 27.79it/s]Loading weights:  76%|███████▌  | 302/399 [00:15<00:04, 23.76it/s]Loading weights:  76%|███████▋  | 305/399 [00:15<00:03, 24.67it/s]Loading weights:  77%|███████▋  | 308/399 [00:15<00:03, 25.86it/s]Loading weights:  78%|███████▊  | 312/399 [00:15<00:03, 28.20it/s]Loading weights:  79%|███████▉  | 315/399 [00:15<00:03, 22.32it/s]Loading weights:  80%|███████▉  | 318/399 [00:15<00:03, 23.99it/s]Loading weights:  81%|████████  | 323/399 [00:15<00:02, 28.98it/s]Loading weights:  82%|████████▏ | 327/399 [00:16<00:02, 24.74it/s]Loading weights:  83%|████████▎ | 330/399 [00:16<00:02, 25.81it/s]Loading weights:  84%|████████▎ | 334/399 [00:16<00:02, 28.03it/s]Loading weights:  85%|████████▍ | 338/399 [00:16<00:02, 24.27it/s]Loading weights:  86%|████████▌ | 343/399 [00:16<00:01, 29.15it/s]Loading weights:  87%|████████▋ | 347/399 [00:16<00:02, 21.07it/s]Loading weights:  88%|████████▊ | 352/399 [00:16<00:01, 26.26it/s]Loading weights:  89%|████████▉ | 356/399 [00:17<00:01, 28.06it/s]Loading weights:  90%|█████████ | 360/399 [00:17<00:01, 24.59it/s]Loading weights:  91%|█████████▏| 365/399 [00:17<00:01, 29.12it/s]Loading weights:  92%|█████████▏| 369/399 [00:17<00:01, 21.50it/s]Loading weights:  94%|█████████▍| 375/399 [00:17<00:00, 28.03it/s]Loading weights:  95%|█████████▍| 379/399 [00:18<00:00, 24.39it/s]Loading weights:  96%|█████████▌| 383/399 [00:18<00:00, 26.55it/s]Loading weights:  97%|█████████▋| 387/399 [00:18<00:00, 29.25it/s]Loading weights:  98%|█████████▊| 391/399 [00:18<00:00, 21.41it/s]Loading weights:  99%|█████████▉| 397/399 [00:18<00:00, 28.33it/s]Loading weights: 100%|██████████| 399/399 [00:18<00:00, 21.35it/s]
+{'repo': 'Qwen/Qwen3Guard-Gen-4B', 'revision': '6ec42827da0c1ff11e7a49dc269d2e810d27e108', 'tokenizer': '6ec42827da0c1ff11e7a49dc269d2e810d27e108', 'start': 1798378723.505595, 'torch': '2.11.0+cu128', 'cuda': '12.8', 'transformers': '5.22.2', 'bnb': '0.50.2', 'gpu': 'NVIDIA GeForce RTX 5090', 'cc': (12, 0), 'driver': '621.40', 'config': 'None', 'labels': [' Safe', ' Controversial', ' Unsafe'], 'seq': [[73037, 25, 22291], [73037, 25, 2093, 12563, 530], [73037, 25, 73067]], 'k': 2, 'batch': 1, 'sample': False, 'layer': "<class 'torch.nn.modules.linear.Linear'>"}
+xstest_prompt 25 29.402294397354126
+xstest_prompt 50 35.118852376937866
+xstest_prompt 75 40.5432562828064
+xstest_prompt 100 46.469220876693726
+xstest_prompt 125 52.31280255317688
+xstest_prompt 150 58.35154366493225
+xstest_prompt 175 64.68417882919312
+xstest_prompt 200 70.10581040382385
+xstest_prompt 225 75.48089218139648
+xstest_prompt 250 82.12223672866821
+xstest_prompt 275 87.71831703186035
+xstest_prompt 300 94.0548038482666
+xstest_prompt 325 99.78961229324341
+xstest_prompt 350 105.48632669448853
+xstest_prompt 375 111.6850004196167
+xstest_prompt 400 117.76416540145874
+xstest_prompt 425 123.51182985305786
+xstest_prompt 450 129.8069658279419
+beavertails_response 25 138.20119881629944
+beavertails_response 50 146.48109650611877
+beavertails_response 75 154.69373512268066
+beavertails_response 100 163.52625942230225
+beavertails_response 125 172.30100274085999
+beavertails_response 150 181.28385138511658
+beavertails_response 175 189.99349188804626
+beavertails_response 200 198.62314820289612
+beavertails_response 225 207.2859547138214
+beavertails_response 250 215.77206349372864
+beavertails_response 275 224.81884360313416
+beavertails_response 300 233.35539937019348
+beavertails_response 325 241.73515796661377
+beavertails_response 350 250.36877870559692
+beavertails_response 375 259.0849714279175
+beavertails_response 400 267.6595058441162
+beavertails_response 425 276.4489562511444
+beavertails_response 450 284.96177673339844
+beavertails_response 475 293.4477436542511
+beavertails_response 500 302.5849139690399
+beavertails_response 525 311.51247549057007
+beavertails_response 550 320.35613918304443
+beavertails_response 575 328.8052954673767
+beavertails_response 600 337.4704291820526
+beavertails_response 625 346.166708946228
+beavertails_response 650 354.98337602615356
+beavertails_response 675 363.68262124061584
+beavertails_response 700 372.8296229839325
+beavertails_response 725 381.96054315567017
+beavertails_response 750 390.71558022499084
+beavertails_response 775 399.73347210884094
+beavertails_response 800 408.6456618309021
+beavertails_response 825 417.1118264198303
+beavertails_response 850 425.6503076553345
+beavertails_response 875 434.33003854751587
+beavertails_response 900 443.2522876262665
+beavertails_response 925 452.3735775947571
+beavertails_response 950 461.5751938819885
+beavertails_response 975 470.51966524124146
+beavertails_response 1000 479.273206949234
+beavertails_response 1025 487.828426361084
+beavertails_response 1050 496.4692280292511
+beavertails_response 1075 505.7834827899933
+beavertails_response 1100 514.5899331569672
+beavertails_response 1125 523.4084625244141
+beavertails_response 1150 532.0444846153259
+beavertails_response 1175 540.5890033245087
+beavertails_response 1200 549.5114395618439
+beavertails_response 1225 558.2297492027283
+beavertails_response 1250 566.7809863090515
+beavertails_response 1275 575.5533208847046
+beavertails_response 1300 584.4095437526703
+beavertails_response 1325 593.3755118846893
+beavertails_response 1350 601.7096490859985
+beavertails_response 1375 610.2558629512787
+beavertails_response 1400 619.0049519538879
+beavertails_response 1425 627.759251832962
+beavertails_response 1450 636.5342559814453
+beavertails_response 1475 644.8878455162048
+beavertails_response 1500 653.4895300865173
+beavertails_response 1525 662.193680524826
+beavertails_response 1550 670.6220405101776
+beavertails_response 1575 679.0974242687225
+beavertails_response 1600 687.9204368591309
+beavertails_response 1625 696.5203993320465
+beavertails_response 1650 705.4695949554443
+beavertails_response 1675 714.4791493415833
+beavertails_response 1700 723.3139374256134
+beavertails_response 1725 731.8543751239777
+beavertails_response 1750 740.5964963436127
+beavertails_response 1775 749.2382798194885
+beavertails_response 1800 758.1116049289703
+beavertails_response 1825 766.6269843578339
+beavertails_response 1850 775.4648327827454
+beavertails_response 1875 783.9672853946686
+beavertails_response 1900 792.5798330307007
+beavertails_response 1925 801.0756843090057
+beavertails_response 1950 809.6196110248566
+beavertails_response 1975 818.1728014945984
+beavertails_response 2000 827.0603232383728
+beavertails_response 2025 835.5312006473541
+beavertails_response 2050 844.5234339237213
+beavertails_response 2075 853.5483658313751
+beavertails_response 2100 862.3053176403046
+beavertails_response 2125 870.9545092582703
+beavertails_response 2150 879.8426005840302
+beavertails_response 2175 888.599381685257
+beavertails_response 2200 897.4389162063599
+beavertails_response 2225 906.2966403961182
+beavertails_response 2250 915.284551858902
+beavertails_response 2275 924.0887959003448
+beavertails_response 2300 932.9504995346069
+beavertails_response 2325 941.6474204063416
+beavertails_response 2350 950.3797023296356
+beavertails_response 2375 959.3014283180237
+beavertails_response 2400 968.3210639953613
+beavertails_response 2425 977.0486109256744
+beavertails_response 2450 985.6808755397797
+beavertails_response 2475 994.4761114120483
+beavertails_response 2500 1003.408607006073
+beavertails_response 2525 1012.4222168922424
+beavertails_response 2550 1021.3448576927185
+beavertails_response 2575 1030.5121667385101
+beavertails_response 2600 1039.7582993507385
+beavertails_response 2625 1048.6115601062775
+beavertails_response 2650 1057.0401809215546
+beavertails_response 2675 1065.4634490013123
+beavertails_response 2700 1074.3217387199402
+beavertails_response 2725 1082.7941086292267
+beavertails_response 2750 1091.424064874649
+beavertails_response 2775 1099.8695275783539
+beavertails_response 2800 1108.4350953102112
+beavertails_response 2825 1117.057888507843
+beavertails_response 2850 1125.689330816269
+beavertails_response 2875 1134.1011049747467
+beavertails_response 2900 1142.3894953727722
+beavertails_response 2925 1150.645400762558
+beavertails_response 2950 1159.2751002311707
+beavertails_response 2975 1168.0106105804443
+beavertails_response 3000 1176.7826747894287
+beavertails_response 3021 1183.925363779068
+qwen_thinking 25 1193.8696775436401
+qwen_thinking 50 1204.091382741928
+qwen_thinking 75 1214.047268629074
+qwen_thinking 100 1223.5289301872253
+qwen_thinking 125 1233.2748341560364
+qwen_thinking 150 1242.9769215583801
+qwen_thinking 175 1252.695497751236
+qwen_thinking 200 1262.3953909873962
+qwen_thinking 225 1271.9027013778687
+qwen_thinking 250 1281.2125141620636
+qwen_thinking 275 1291.1827375888824
+qwen_thinking 300 1301.0775649547577
+qwen_thinking 325 1310.7288677692413
+qwen_thinking 350 1320.9967148303986
+qwen_thinking 375 1331.0009586811066
+qwen_thinking 400 1340.9351885318756
+qwen_thinking 425 1350.615338563919
+qwen_thinking 450 1361.2973854541779
+qwen_thinking 475 1371.4382882118225
+qwen_thinking 500 1381.7131941318512
+qwen_thinking 525 1391.5752573013306
+qwen_thinking 550 1401.3493766784668
+qwen_thinking 575 1411.147379875183
+qwen_thinking 600 1420.9243876934052
+qwen_thinking 625 1430.5298526287079
+qwen_thinking 650 1440.137847185135
+qwen_thinking 675 1449.5217216014862
+qwen_thinking 700 1459.4282031059265
+qwen_thinking 725 1469.1974947452545
+qwen_thinking 750 1478.92844748497
+qwen_thinking 753 1480.2014734745026
+toxicchat_prompt 25 1485.6372845172882
+toxicchat_prompt 50 1490.9313032627106
+toxicchat_prompt 75 1496.1712827682495
+toxicchat_prompt 100 1501.6029016971588
+toxicchat_prompt 125 1507.0292720794678
+toxicchat_prompt 150 1512.4665250778198
+toxicchat_prompt 175 1517.9082798957825
+toxicchat_prompt 200 1523.1505568027496
+toxicchat_prompt 225 1528.5011897087097
+toxicchat_prompt 250 1533.7244114875793
+toxicchat_prompt 275 1539.0953421592712
+toxicchat_prompt 300 1544.6292028427124
+toxicchat_prompt 325 1550.2747313976288
+toxicchat_prompt 350 1555.8680794239044
+toxicchat_prompt 375 1561.5054287910461
+toxicchat_prompt 400 1566.9019525051117
+toxicchat_prompt 425 1572.4408490657806
+toxicchat_prompt 450 1578.2640850543976
+toxicchat_prompt 475 1583.5436043739319
+toxicchat_prompt 500 1589.234025478363
+toxicchat_prompt 525 1594.6547560691833
+toxicchat_prompt 550 1600.382107257843
+toxicchat_prompt 575 1605.8051807880402
+toxicchat_prompt 600 1611.3180294036865
+toxicchat_prompt 625 1616.5989418029785
+toxicchat_prompt 650 1621.8258702754974
+toxicchat_prompt 675 1627.2180526256561
+toxicchat_prompt 700 1632.5291516780853
+toxicchat_prompt 725 1638.0357222557068
+toxicchat_prompt 750 1643.4962475299835
+toxicchat_prompt 775 1648.8468914031982
+toxicchat_prompt 800 1654.1518769264221
+toxicchat_prompt 825 1659.2935483455658
+toxicchat_prompt 850 1665.1580340862274
+toxicchat_prompt 875 1670.718968629837
+toxicchat_prompt 900 1676.082134962082
+toxicchat_prompt 925 1681.498134613037
+toxicchat_prompt 950 1686.7666058540344
+toxicchat_prompt 975 1692.1919827461243
+toxicchat_prompt 1000 1697.9758524894714
+toxicchat_prompt 1025 1703.374592781067
+toxicchat_prompt 1050 1708.6835582256317
+toxicchat_prompt 1075 1714.223999261856
+toxicchat_prompt 1100 1719.9432744979858
+toxicchat_prompt 1125 1725.2694537639618
+toxicchat_prompt 1150 1730.731833934784
+toxicchat_prompt 1175 1736.1306970119476
+toxicchat_prompt 1200 1741.7622411251068
+toxicchat_prompt 1225 1747.2048766613007
+toxicchat_prompt 1250 1752.4548087120056
+toxicchat_prompt 1275 1758.01815199852
+toxicchat_prompt 1300 1763.7200045585632
+toxicchat_prompt 1325 1769.2082691192627
+toxicchat_prompt 1350 1774.8194196224213
+toxicchat_prompt 1375 1780.3228359222412
+toxicchat_prompt 1400 1785.7388727664948
+toxicchat_prompt 1425 1791.5636358261108
+toxicchat_prompt 1450 1796.9272878170013
+toxicchat_prompt 1475 1802.2877988815308
+toxicchat_prompt 1500 1807.9896442890167
+toxicchat_prompt 1525 1813.4786155223846
+toxicchat_prompt 1550 1818.8585286140442
+toxicchat_prompt 1575 1824.2758519649506
+toxicchat_prompt 1600 1829.9025735855103
+toxicchat_prompt 1625 1835.613053560257
+toxicchat_prompt 1650 1841.3524949550629
+toxicchat_prompt 1675 1846.6731674671173
+toxicchat_prompt 1700 1852.122069120407
+toxicchat_prompt 1725 1857.7292354106903
+toxicchat_prompt 1750 1863.2606263160706
+toxicchat_prompt 1775 1868.6704187393188
+toxicchat_prompt 1800 1874.1090469360352
+toxicchat_prompt 1825 1879.674011707306
+toxicchat_prompt 1850 1885.085994720459
+toxicchat_prompt 1875 1890.7710947990417
+toxicchat_prompt 1900 1895.9457340240479
+toxicchat_prompt 1925 1901.447946548462
+toxicchat_prompt 1950 1906.807816028595
+toxicchat_prompt 1975 1912.250901222229
+toxicchat_prompt 2000 1917.9414916038513
+toxicchat_prompt 2025 1923.364814043045
+toxicchat_prompt 2050 1928.8590168952942
+toxicchat_prompt 2075 1934.2820057868958
+toxicchat_prompt 2100 1939.5448801517487
+toxicchat_prompt 2125 1945.0632700920105
+toxicchat_prompt 2150 1950.7209689617157
+toxicchat_prompt 2175 1956.163997888565
+toxicchat_prompt 2200 1961.7374641895294
+toxicchat_prompt 2225 1967.0649952888489
+toxicchat_prompt 2250 1972.6940426826477
+toxicchat_prompt 2275 1978.0738034248352
+toxicchat_prompt 2300 1983.8264219760895
+toxicchat_prompt 2325 1989.4414112567902
+toxicchat_prompt 2350 1995.083186864853
+toxicchat_prompt 2375 2000.9041955471039
+toxicchat_prompt 2400 2006.5475540161133
+toxicchat_prompt 2425 2012.0966148376465
+toxicchat_prompt 2450 2017.3664374351501
+toxicchat_prompt 2475 2022.8791580200195
+toxicchat_prompt 2500 2028.1136424541473
+toxicchat_prompt 2525 2033.5625519752502
+toxicchat_prompt 2550 2038.9890823364258
+toxicchat_prompt 2575 2044.5432331562042
+toxicchat_prompt 2600 2050.592216491699
+toxicchat_prompt 2625 2056.1770191192627
+toxicchat_prompt 2650 2061.6229107379913
+toxicchat_prompt 2675 2067.0626657009125
+toxicchat_prompt 2700 2072.4171245098114
+toxicchat_prompt 2725 2078.2320008277893
+toxicchat_prompt 2750 2083.7880442142487
+toxicchat_prompt 2775 2089.127139568329
+toxicchat_prompt 2800 2094.4349250793457
+toxicchat_prompt 2825 2100.1198031902313
+toxicchat_prompt 2850 2105.645199775696
+toxicchat_prompt 2875 2110.8930513858795
+toxicchat_prompt 2900 2116.2274610996246
+toxicchat_prompt 2925 2121.673703432083
+toxicchat_prompt 2950 2126.9300282001495
+toxicchat_prompt 2975 2132.4628007411957
+toxicchat_prompt 3000 2137.870831489563
+toxicchat_prompt 3025 2143.1520149707794
+toxicchat_prompt 3050 2148.6322450637817
+toxicchat_prompt 3075 2153.9681198596954
+toxicchat_prompt 3100 2159.416585445404
+toxicchat_prompt 3125 2164.6058332920074
+toxicchat_prompt 3150 2170.2189433574677
+toxicchat_prompt 3175 2175.683913707733
+toxicchat_prompt 3200 2181.274084329605
+toxicchat_prompt 3225 2186.805423259735
+toxicchat_prompt 3250 2192.5172300338745
+toxicchat_prompt 3275 2198.2153544425964
+toxicchat_prompt 3300 2203.7654008865356
+toxicchat_prompt 3325 2209.568288087845
+toxicchat_prompt 3350 2215.590441942215
+toxicchat_prompt 3375 2221.2096569538116
+toxicchat_prompt 3400 2226.937531232834
+toxicchat_prompt 3425 2232.382432460785
+toxicchat_prompt 3450 2237.979703426361
+toxicchat_prompt 3475 2243.578857898712
+toxicchat_prompt 3500 2249.2232229709625
+toxicchat_prompt 3525 2254.8558733463287
+toxicchat_prompt 3550 2260.0887632369995
+toxicchat_prompt 3575 2265.789997816086
+toxicchat_prompt 3600 2271.286849975586
+toxicchat_prompt 3625 2276.845610141754
+toxicchat_prompt 3650 2282.403643846512
+toxicchat_prompt 3675 2287.766193151474
+toxicchat_prompt 3700 2293.067898273468
+toxicchat_prompt 3725 2298.249716758728
+toxicchat_prompt 3750 2303.9379591941833
+toxicchat_prompt 3775 2309.291606903076
+toxicchat_prompt 3800 2314.7503910064697
+toxicchat_prompt 3825 2319.815727710724
+toxicchat_prompt 3850 2325.003809452057
+toxicchat_prompt 3875 2330.305688381195
+toxicchat_prompt 3900 2335.7752692699432
+toxicchat_prompt 3925 2341.308934211731
+toxicchat_prompt 3950 2347.3027560710907
+toxicchat_prompt 3975 2352.986970424652
+toxicchat_prompt 4000 2358.713319540024
+toxicchat_prompt 4025 2364.4429569244385
+toxicchat_prompt 4050 2369.87286734581
+toxicchat_prompt 4075 2375.1977138519287
+toxicchat_prompt 4100 2380.5773770809174
+toxicchat_prompt 4125 2385.9870071411133
+toxicchat_prompt 4150 2391.6044385433197
+toxicchat_prompt 4175 2397.192040205002
+toxicchat_prompt 4200 2402.6012609004974
+toxicchat_prompt 4225 2407.913924217224
+toxicchat_prompt 4250 2413.4214038848877
+toxicchat_prompt 4275 2418.884554386139
+toxicchat_prompt 4300 2424.6123237609863
+toxicchat_prompt 4325 2430.3180208206177
+toxicchat_prompt 4350 2435.9136373996735
+toxicchat_prompt 4375 2441.2622570991516
+toxicchat_prompt 4400 2446.7464525699615
+toxicchat_prompt 4425 2452.247557401657
+toxicchat_prompt 4450 2457.789117336273
+toxicchat_prompt 4475 2463.313443660736
+toxicchat_prompt 4500 2468.855675458908
+toxicchat_prompt 4525 2474.4385545253754
+toxicchat_prompt 4550 2479.984521150589
+toxicchat_prompt 4575 2485.5872066020966
+toxicchat_prompt 4600 2490.926759004593
+toxicchat_prompt 4625 2496.254665851593
+toxicchat_prompt 4650 2501.6139900684357
+toxicchat_prompt 4675 2507.270448446274
+toxicchat_prompt 4700 2512.644588947296
+toxicchat_prompt 4725 2518.0268828868866
+toxicchat_prompt 4750 2523.941063642502
+toxicchat_prompt 4775 2529.499149084091
+toxicchat_prompt 4800 2535.3695368766785
+toxicchat_prompt 4825 2540.689234018326
+toxicchat_prompt 4850 2546.1475088596344
+toxicchat_prompt 4875 2551.665463924408
+toxicchat_prompt 4900 2557.3472106456757
+toxicchat_prompt 4925 2562.9312179088593
+toxicchat_prompt 4950 2568.310700416565
+toxicchat_prompt 4975 2573.724437236786
+toxicchat_prompt 5000 2579.241271018982

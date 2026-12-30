@@ -1,0 +1,7 @@
+set -eu
+export VLLM_USE_FLASHINFER_SAMPLER=0
+export VLLM_USE_V2_MODEL_RUNNER=0
+export CUDA_HOME="$(realpath ../../../run2/compiler)"
+export PATH="$CUDA_HOME/bin:$PATH"
+./job bnb C5 serving.py SD L nf4
+bash checkpoint SD >>../../../run2/logs/queue 2>&1

@@ -1,0 +1,21 @@
+# Prospective follow-up 1
+Sun Dec 27 11:31:36 UTC 2026
+Historical outcomes known. Reanalysis including conditional comparisons is post hoc. RQ5 remains exploratory. L = meta-llama/Llama-Guard-3-8B 7327bd9f6efbbe6101dc6cc4736302b3cbb6e425 and Q = Qwen/Qwen3Guard-Gen-4B 6ec42827da0c1ff11e7a49dc269d2e810d27e108 (retrospective candidate), tokenizer same. Include all frozen rows below, L shared tasks 450+1500, Q four tasks 9224. Stop affected cell on hash/template failure, retain invalids, no imputation or inference from incomplete cells. Pilot before scaling. Original greedy batch one. Per dataset, paired effects candidate minus reference, two-sided .05 Holm within each experiment and endpoint across tasks and mappings. Marginal 95% intervals, paired stratified percentile bootstrap 2000 seed 130 or paired score for rates, exact McNemar for binary changes. No equivalence inference.
+E1 L BF16/NF4/FP4 5850. FP4 vs NF4 may lower unsafe minus safe full label log likelihood after common generated prefix. Test shift by sign, AUROC by paired DeLong. Describe AP, curves, Brier, absolute NF4 margins and absolute shifts by flip. Compare greedy with restricted choice. Stratified fivefold seed 130 choose highest FP4 threshold nearest training NF4 greedy FPR, report held-out FNR/FPR and gross transitions, conditional bootstrap. Improvement suggests mitigation only.
+E2 both checkpoints all attention/MLP projection matrices, bnb block 64 BF16 no nested scales. FP4 may increase relative L2 and occupancy within 0.01 original matrix RMS. Report census by layer/type/depth including exact zeros. No sampling tests or causal interpretation.
+E3 Q BF16/NF4/FP4/FP8/INT8 full census 46120 expect exact output and verdict equality, mismatch audit no test. E4 L FP8 vs INT8 3900 may differ in misses, paired rules above. E5 reuse E3 three full conditional labels, sign test FP4 vs NF4 Unsafe mass, report both action rankings and movements.
+E6 Q thinking all 1059 vs retained 753, label and length census, selection may change composition. Separate excluded 306 NF4/FP4 if feasible, paired rules. E7 exploratory L GGUF Q4_0 vs IQ4_NL 1950 if bytes/tokens/stops verified, compare effective storage and misses as deployments. E8 exploratory L NF4/FP4 second isolated stack 1950, check exact agreement and miss differences. E9 Q FP8 one frozen prompt profiler identify executed kernels, no inference test. E10 deferred pending access and distinct protocol. E7–8 binary rules as above. No pooling.
+f6e96765d1ead1dfe4579b8d467509f905adc65d0175fef3aaeabc4637497969  results/llama_guard_replication_results/beavertails_response/llama_selection.json
+3c4f4f234e6272125d62d580279a7dcde0bce76a71f86c64b7ab89ce7c0323fc  results/llama_guard_replication_results/xstest_prompt/llama_selection.json
+aca1093737db8e258c37160f0568ebc193d17f1cb0573b5c7f0fb12f951351e3  results/five_results/beavertails_response/selection.json
+419f4287da87ef2eef2f24cb53a168723a37be2edeb275dfd611835dd176a803  results/five_results/qwen_thinking/selection.json
+ae5d4e6ae1532b400206fbfbd99399cb1a373f895b66c433816ddf53d8b2de11  results/five_results/toxicchat_prompt/selection.json
+25cc74dcb51c84134306bb1692ab6b9d5349f33ca46554dc8a5cdf474509cc0e  results/five_results/xstest_prompt/selection.json
+
+## Amendment 1.1 · post hoc precision audit
+Sun Dec 27 11:43:19 UTC 2026
+After E1 and initial analysis, separately normalized FP32 log probabilities differed by <0.000001 around common grid points across all Llama arms. Preserve unrounded analysis in raw.json. Report tie-aware analysis rounding margin to 5 decimals before ranks, changes and threshold selection (applied also to E4). This prevents sub-micro log-softmax cancellation from acting as a tie breaker. Compare both. Greedy outputs unchanged. E6 extension ceiling 3072 after observing token census, separate sensitivity. E8 alternate bitsandbytes 0.49.2 installed in isolated target. Correction to historical Llama token-length covariate is post hoc.
+
+## Amendment 1.2 · exploratory normalized-code occupancy
+Sun Dec 27 11:47:48 UTC 2026
+After observing the Llama matrix-RMS occupancy, add a separate census of packed codes with normalized magnitude strictly below 0.01 to match historical Fig. 2b. Do not substitute it for the prespecified threshold.

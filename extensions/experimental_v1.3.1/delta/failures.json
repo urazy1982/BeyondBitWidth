@@ -1,0 +1,4 @@
+[
+ {"recipe":"gptq","damping":0.01,"eligible":false,"case":"1","reason":"missing verdict","evidence":"S13"},
+ {"recipe":"gptq10","damping":0.10,"eligible":false,"case":"100","reason":"empty generation after separating optional prefix scoring","evidence":"128009"}
+]

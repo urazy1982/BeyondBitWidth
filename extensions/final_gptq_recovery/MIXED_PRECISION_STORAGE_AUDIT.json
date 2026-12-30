@@ -1,0 +1,45 @@
+{
+  "BF": {
+    "packed": 0,
+    "bf16": 224,
+    "projected_bpw": 16,
+    "projected_bytes": 13958643712,
+    "model_bytes": 16060556376
+  },
+  "runtime": "Transformers CompressedTensorsConfig(dequantize=True), BF16 on cuda:0. Model bytes count safetensors including headers. Projected bpw includes shape, scale and zero point tensors.",
+  "B_mixed": {
+    "packed": 217,
+    "bf16": 7,
+    "projected_bytes": 3948875152,
+    "projected_bpw": 4.526371167256282,
+    "model_bytes": 6050863408,
+    "payload": 6050753936
+  },
+  "B_original": {
+    "packed": 224,
+    "bf16": 0,
+    "projected_bytes": 3625979392,
+    "projected_bpw": 4.156254108135517,
+    "model_bytes": 5727970080,
+    "payload": 5727858176
+  },
+  "B_increment": 322893328,
+  "C_mixed": {
+    "packed": 217,
+    "bf16": 7,
+    "projected_bytes": 3948875152,
+    "projected_bpw": 4.526371167256282,
+    "model_bytes": 6050863408,
+    "payload": 6050753936
+  },
+  "C_original": {
+    "packed": 224,
+    "bf16": 0,
+    "projected_bytes": 3625979392,
+    "projected_bpw": 4.156254108135517,
+    "model_bytes": 5727970080,
+    "payload": 5727858176
+  },
+  "C_increment": 322893328,
+  "relative_C_minus_B": 0.0
+}

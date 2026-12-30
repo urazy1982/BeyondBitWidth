@@ -1,0 +1,11 @@
+set -eu
+export RC2="$(realpath ../../../run2)" HF_HUB_OFFLINE=1 PYTHONDONTWRITEBYTECODE=1
+o=../../results/v15_rc2
+for cal in ultra syn;do for g in L Q;do for arm in gptq awq;do
+ k=$g-$cal-$arm
+ if test -f "$o/ppl-$k.json" && grep -q '"passed": false' "$o/ppl-$k.json";then
+  if ! test -f "$o/$k.inspection.json";then CUDA_VISIBLE_DEVICES='' "$RC2/../pilot/env/bin/python" inspect_weights.py "$g" "$cal" "$arm";fi
+  if ! test -f "$o/$k.recheck.json";then ./job c1 C1 diagnose.py "$g" "$cal" "$arm";fi
+ fi
+done;done;done
+python3 gate_report.py

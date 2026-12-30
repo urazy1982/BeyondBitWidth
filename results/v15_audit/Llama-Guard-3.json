@@ -1,0 +1,1452 @@
+{
+ "query": {
+  "url": "https://huggingface.co/api/models?search=Llama-Guard-3&limit=1000&full=true",
+  "utc": "2026-12-28T09:50:15.724205+00:00",
+  "server": "Mon, 28 Dec 2026 09:49:53 GMT",
+  "pagination": null,
+  "sha256": "1cf228fc882a87c04ac7b835134adb8c9ea32cc81985fa11cced445f0e9f49f3"
+ },
+ "excluded": [
+  "meta-llama/Llama-Guard-3-1B",
+  "meta-llama/Llama-Guard-3-8B-INT8",
+  "meta-llama/Llama-Guard-3-8B",
+  "meta-llama/Llama-Guard-3-11B-Vision",
+  "meta-llama/Llama-Guard-3-1B-INT4"
+ ],
+ "start": "2026-12-28T17:45:14.482987+00:00",
+ "end": "2026-12-28T17:45:20.469719+00:00",
+ "rows": [
+  {
+   "model": "mlx-community/Llama-Guard-3-1B-chat-mlx-4bit",
+   "revision": "e197599fcdad444a780c5370a8e5ed9575dd2751",
+   "downloads": 208,
+   "signals": [],
+   "state": "unknown_method",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "ab907150a8d34423b3bc4891d6884711db72ae663a8ef2cff187812b2c5ebb08"
+  },
+  {
+   "model": "harry2546/Llama-Guard-3-8B-fairness-lora",
+   "revision": "4dcb1e8ffc13e7c0bbcd6b2e9ad71fdfd0da5dce",
+   "downloads": 55,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "neurips/llama-guard-finetuned-3epochs",
+   "revision": "36d37d8d70fb170aa681ec2f4d54ccf6ec5810ac",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "neurips/llama-guard-finetuned-3epochs-500",
+   "revision": "8dc47fdae8b098dd5b1043baded7c9495e83ce77",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "neurips/llama-guard-3epochs-500",
+   "revision": "f45746b9ec639063efc4d01e9da7c7657d3f973b",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "neurips/llama-guard-finetuned-3epochs-500samp",
+   "revision": "94713b17783e35c8be437eb36c7bb85d2eb205f3",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "neurips/llama-guard-finetuned-3epochs-800",
+   "revision": "68cd07e0409f8e9dbb4d1909b2de31d695453986",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "neurips/llama-guard-finetuned-3ep-800",
+   "revision": "1ff461e303eff3ecffe8c9f0223a769031b45024",
+   "downloads": 1,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "WinstonShum/llama-3-8b-Instruct-4bit-finetuned-guardrails",
+   "revision": "44805172ebc3a2d72255d7a0695297ff00f25f22",
+   "downloads": 0,
+   "signals": [],
+   "state": "gated"
+  },
+  {
+   "model": "WinstonShum/llama-3-8b-4bit-finetuned-guardrails",
+   "revision": "2402ae85ab5f736ac20a9a2daa5c9dce7f41cea1",
+   "downloads": 0,
+   "signals": [
+    "bnb"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "OnFinanceAI/llama3_ft-guardrail",
+   "revision": "4c28755b73240abfcf4b32b547d93f75632df6e1",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "legraphista/Llama-Guard-3-8B-IMat-GGUF",
+   "revision": "e1f940634e2487d377bc8d30d6fd73961c119d78",
+   "downloads": 4341,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "shuyuej/Llama-Guard-3-8B-GPTQ",
+   "revision": "52d576521a3d02edce6f1117dbd9d1de10db9b6c",
+   "downloads": 71,
+   "signals": [
+    "gptq"
+   ],
+   "state": "specified",
+   "method": "gptq",
+   "bnb_type": null,
+   "config_sha256": "8c94170ad998b2ed6be9cfc9802155f2dc0732dbea067808bf5b2307e67cf212"
+  },
+  {
+   "model": "neopolita/llama-guard-3-8b-gguf",
+   "revision": "71884d5588a665c30499381f783347bde6f9c74c",
+   "downloads": 153,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "mradermacher/Llama-Guard-3-8B-GGUF",
+   "revision": "2ea8fc8184e2e0098f8abddfaa1c697123fada97",
+   "downloads": 1666,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "mradermacher/Llama-Guard-3-8B-i1-GGUF",
+   "revision": "a0461035a46bf408fb87b4a2751d76a1b9bf2bb7",
+   "downloads": 1114,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "QuantFactory/Llama-Guard-3-8B-GGUF",
+   "revision": "c38e65dc78eb36a5ab2f083d021951cae8262fee",
+   "downloads": 2736,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "lauraharyo/Llama-Guard-3-8B-Q4_K_M-GGUF",
+   "revision": "3b85705679d1cc225637b2a6cbd6af4cede6de29",
+   "downloads": 109,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "WinstonShum/merged_llama_3.1_8b_instruct_guardrails",
+   "revision": "33619702db2ec060c9e51f4acf76c37b98f57b55",
+   "downloads": 5,
+   "signals": [
+    "bitsandbytes"
+   ],
+   "state": "specified",
+   "method": "bitsandbytes",
+   "bnb_type": "fp4",
+   "config_sha256": "ec2f8b3b02d55fce18b51db7d13a9957442af2d64f637ec385bfafc39ccd4a15"
+  },
+  {
+   "model": "Weni/Llama-Guard-3-8B-AWQ",
+   "revision": "2157d713ed408803437e1a22f11d2c6dcb1034e2",
+   "downloads": 38375,
+   "signals": [
+    "awq"
+   ],
+   "state": "specified",
+   "method": "awq",
+   "bnb_type": null,
+   "config_sha256": "24d7323f9aabe16b1a3e243bff1fb049fef08254a8ee275a6d5860afeb0b61d1"
+  },
+  {
+   "model": "thegenerativegeneration/Llama-Guard-3-8B-Q2_K-GGUF",
+   "revision": "b0f36753255129d302b7948f6f2e7a12bcf3e768",
+   "downloads": 91,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "ktoprakucar/Llama-Guard-3-8B-Q8-GPTQ",
+   "revision": "824645fcbd13dea461263b819c6e129b80507f09",
+   "downloads": 7,
+   "signals": [
+    "gptq"
+   ],
+   "state": "specified",
+   "method": "gptq",
+   "bnb_type": null,
+   "config_sha256": "20f4121ea00bab5b8ceb8d5ffe53975c4412bcd8e739749fcd47a5044f054df0"
+  },
+  {
+   "model": "Najii/Llama-Guard-3-8B-INT8",
+   "revision": "1233237deaf700a8d1d164301a9dbd591a449fba",
+   "downloads": 0,
+   "signals": [
+    "bitsandbytes"
+   ],
+   "state": "gated"
+  },
+  {
+   "model": "Granica/Llama-Guard-3-8B-Aegis-merged",
+   "revision": "8375da9587b2c22bf027fb5956d8ca79a4902d27",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "Granica/Llama-Guard-3-8B-Aegis-continued-Hawkeye-binary-thresh_1-merged",
+   "revision": "267d5a2628eb7ac128113695fb10eda7f1fa6f02",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "drexample/Llama-Guard-3-8B-exl2-bpw6",
+   "revision": "ae763e4e66f4e64e0aafde94049e62d9cf66241c",
+   "downloads": 4,
+   "signals": [],
+   "state": "specified",
+   "method": "exl2",
+   "bnb_type": null,
+   "config_sha256": "4b18a0cdeaf55467ab46104fa71f5df06ba4d950bf30f54a54a89c3dce0ceb93"
+  },
+  {
+   "model": "venkatsriram/Llama-Guard-3-8B-Q4_K_M-GGUF",
+   "revision": "0faa7983d631883a78ec54cf1f826e6ca7e3d36a",
+   "downloads": 86,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "onnx-community/Llama-Guard-3-1B",
+   "revision": "7ceb91f8dd2bf3248309a2f9e3022a560095d937",
+   "downloads": 42,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "a7feb3d7d88922ca75679f016c3d19c1f9684cf259cfaec911f5ffbf8d6ed5b1"
+  },
+  {
+   "model": "QuantFactory/Llama-Guard-3-1B-GGUF",
+   "revision": "7e32a26b3d189c7dd17a733704f78910ab1709de",
+   "downloads": 1504,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "alpindale/Llama-Guard-3-1B",
+   "revision": "758d9d0f17f85db2fb7fae0dd9ec67bb9b099592",
+   "downloads": 553,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "0c7f2b62a403a06611c5b7a564b60e4f0d3f1fc3d6a6614f8b65cbaaf286c11a"
+  },
+  {
+   "model": "alpindale/Llama-Guard-3-1B-INT4",
+   "revision": "f8e24fdfb054c9183b260682593ddd35cc2769e1",
+   "downloads": 35,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "neopolita/llama-guard-3-1b-gguf",
+   "revision": "59568d0b1ce90bee9da6a6b807a5a8f31d141e27",
+   "downloads": 152,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "shuyuej/Llama-Guard-3-1B-GPTQ",
+   "revision": "bed3a64cb7d303afa9f8b790d478d9d6d6c8a3de",
+   "downloads": 10,
+   "signals": [
+    "gptq"
+   ],
+   "state": "specified",
+   "method": "gptq",
+   "bnb_type": null,
+   "config_sha256": "3fe3132a83848bfc35588dd2aa77954bcdcdd112a6cd77735b7a7de158efd0a0"
+  },
+  {
+   "model": "SinclairSchneider/Llama-Guard-3-11B-Vision",
+   "revision": "946557f26166ca4b3599435c10afab3d40e69525",
+   "downloads": 23,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "4485af2c750f1635ebde21a359646aa25bbd672fa74d54078b2fb1bf633ac048"
+  },
+  {
+   "model": "mradermacher/Llama-Guard-3-1B-GGUF",
+   "revision": "7955ea4a7d3dc017f6f9fd3aa8c712f12b9fe98e",
+   "downloads": 340,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "mradermacher/Llama-Guard-3-1B-i1-GGUF",
+   "revision": "c73a45759dc07172cd91f163d332106229d312be",
+   "downloads": 1151,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "bricknerdev/Llama-Guard-3-1B-Q8_0-GGUF",
+   "revision": "3076be2599e7292ee8b4e95ba45a6bb4dcfb2784",
+   "downloads": 64,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "DevQuasar-2/Llama-Guard-3-1B-GGUF",
+   "revision": "dcdc38ec56ee0304b6393916583bd9f8681242db",
+   "downloads": 352,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "GuardwallAI/Llama-Guard-3-8B-Q4_K_M-GGUF",
+   "revision": "d6d97aca61aa35eb008e02a2b5d85ef3d4f9328b",
+   "downloads": 106,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "GuardwallAI/Llama-Guard-3-1B-Q8_0-GGUF",
+   "revision": "77b1b999526116a064e1ea2cfa66f31a808218aa",
+   "downloads": 66,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "GuardwallAI/Llama-Guard-3-8B-Q8_0-GGUF",
+   "revision": "8d24207fc107744936da77b1266bc939ff61de83",
+   "downloads": 87,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "EmbeddedLLM/Llama-Guard-3-1B-int4-asym-ov",
+   "revision": "458ad802a849ba6283a1973282ae0c855c62c032",
+   "downloads": 3,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "3229c48f4f6c28a3d951dc43e4694fcd9c42ef6f9cddc4d63a559deed1423706"
+  },
+  {
+   "model": "EmbeddedLLM/Llama-Guard-3-1B-int4-sym-ov",
+   "revision": "a71d895cc504ed89dd452b5bec7393de2673cc22",
+   "downloads": 10,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "3229c48f4f6c28a3d951dc43e4694fcd9c42ef6f9cddc4d63a559deed1423706"
+  },
+  {
+   "model": "RichardErkhov/alpindale_-_Llama-Guard-3-1B-gguf",
+   "revision": "df3dc466556515fe5f41e552246ecc26af82632e",
+   "downloads": 691,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "sheldonrobinson/Llama-Guard-3-1B-Q8_0-GGUF",
+   "revision": "3386d4fa254559d7854e954c85eb42654d2f3837",
+   "downloads": 89,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "RichardErkhov/meta-llama_-_Llama-Guard-3-1B-gguf",
+   "revision": "1f4531d70ae35ef6525e51514f3cbbc3464ec82f",
+   "downloads": 1122,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "RichardErkhov/meta-llama_-_Llama-Guard-3-1B-4bits",
+   "revision": "48e32e8e21863f44b90db2e8fe563dd7d132318d",
+   "downloads": 10,
+   "signals": [
+    "bitsandbytes"
+   ],
+   "state": "specified",
+   "method": "bitsandbytes",
+   "bnb_type": "fp4",
+   "config_sha256": "361a42d0dea32fb04c716bb8946127c445e81b41389663fa850c6fc3f7f6d300"
+  },
+  {
+   "model": "RichardErkhov/meta-llama_-_Llama-Guard-3-1B-8bits",
+   "revision": "f24ea818c3f5c1322c0c58e0f261f7f9d489e527",
+   "downloads": 6,
+   "signals": [
+    "bitsandbytes"
+   ],
+   "state": "specified",
+   "method": "bitsandbytes",
+   "bnb_type": "fp4",
+   "config_sha256": "a52f782c5814020f1c45d1bebb45d532d1ce0d245ef0e155698542c662b80355"
+  },
+  {
+   "model": "taozi555/Llama-Guard-3-8B-FP8",
+   "revision": "fee5e20eced5dc257569769598a1027e6d905d66",
+   "downloads": 7,
+   "signals": [],
+   "state": "specified",
+   "method": "fp8",
+   "bnb_type": null,
+   "config_sha256": "8263b3f14f46e3c7c2c8b64c9440389be4e0ac55eb41113d22831c3ed0560f9f"
+  },
+  {
+   "model": "sheldonrobinson/Llama-Guard-3-1B-Q4_0-GGUF",
+   "revision": "48497a825ad5aab847b9da1473e06d815258cd31",
+   "downloads": 66,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "chrisliu298/synthetic_wmdp_classifier_llama_guard_3_1b_v2",
+   "revision": "89ff9dcb873938aade6fda49e3c5306a58266d3d",
+   "downloads": 2,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "ca278ea95d60c74fbad3b929ed74b37f10fbe8898d6c5f74d9a46217f4557aea"
+  },
+  {
+   "model": "jquirion/Llama-Guard-3-1B-Q4_K_M",
+   "revision": "1648af0c1d7a2e406ff54bc5126595b9b34ac67c",
+   "downloads": 60,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "VincentGOURBIN/Llama-Guard-3-8B",
+   "revision": "86321c61502ece066d95f4e36add8e7852bc9e70",
+   "downloads": 136,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "2169b844773419b84b2107db28f9167e3811709b5d98f9e6a5cd3a9f2420d428"
+  },
+  {
+   "model": "callhub/llama-guard-3-1b-q8_0-gguf",
+   "revision": "6a2e867a79322ff0a904c430d5578c24170dd390",
+   "downloads": 60,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "callhub/llama-guard-3-1b-gguf-int-4",
+   "revision": "5d384a0a305fe87a0341d4a7b0df4f776a657507",
+   "downloads": 27,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "Anthonyg5005/Llama-Guard-3-1B-exl2",
+   "revision": "8229598920b4cbdf89d2de14e60f4ddb9d4de192",
+   "downloads": 5,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "MaziyarPanahi/Llama-Guard-3-1B-GGUF",
+   "revision": "6f4f7eb801620c985e1df1482380a65ba04421c7",
+   "downloads": 384,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "30cb87afc808145fa471edaa22506b2aed31bb0997e4ef6c5b6abf149ea6c237"
+  },
+  {
+   "model": "MaziyarPanahi/Llama-Guard-3-8B-GGUF",
+   "revision": "2b05b68d4b6a48882c63e6c3f2294d8fc181f8d5",
+   "downloads": 611,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "30cb87afc808145fa471edaa22506b2aed31bb0997e4ef6c5b6abf149ea6c237"
+  },
+  {
+   "model": "DevQuasar-6/meta-llama.Llama-Guard-3-1B-GGUF",
+   "revision": "3b7f51ca234af38a321d6bd8f6eb87af670bfc37",
+   "downloads": 521,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "RichardErkhov/meta-llama_-_Llama-Guard-3-1B-awq",
+   "revision": "56f96874ffdfe18b03fb16974079be8146d956e8",
+   "downloads": 6,
+   "signals": [
+    "awq"
+   ],
+   "state": "specified",
+   "method": "awq",
+   "bnb_type": null,
+   "config_sha256": "e3648f073af99ce0fbd4acad04bac2e35428651e64967d71449d5ca1824ee5b4"
+  },
+  {
+   "model": "RichardErkhov/alpindale_-_Llama-Guard-3-1B-awq",
+   "revision": "35af25bd36590b788c987c4ee3288bd8cb72c99b",
+   "downloads": 5,
+   "signals": [
+    "awq"
+   ],
+   "state": "specified",
+   "method": "awq",
+   "bnb_type": null,
+   "config_sha256": "e3648f073af99ce0fbd4acad04bac2e35428651e64967d71449d5ca1824ee5b4"
+  },
+  {
+   "model": "tensorblock/Llama-Guard-3-8B-GGUF",
+   "revision": "836f9e85ba07e1964630df6868ce75f3adf05151",
+   "downloads": 336,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "tensorblock/Llama-Guard-3-1B-GGUF",
+   "revision": "bc16e7a51212cb5e2542eb1ad50f98333f6ea109",
+   "downloads": 425,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "smdesai/llama-guard-3-1b",
+   "revision": "184e85d0cd58ff14773c6af18c4908e19f54da91",
+   "downloads": 80,
+   "signals": [],
+   "state": "unknown_method",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "8fe79e7da4effac6c038eb0d088fb4bcebe1b42a45dba01f22443c2f00e06316"
+  },
+  {
+   "model": "featherless-ai-quants/meta-llama-Llama-Guard-3-8B-GGUF",
+   "revision": "8e3ad916dd35e15807dde39f0cd5e687b0d95872",
+   "downloads": 1013,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "AIFunOver/Llama-Guard-3-1B-openvino-fp16",
+   "revision": "3bc9e40b3ffe931ec04d64066ce97be6980b515c",
+   "downloads": 7,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "068f74302f2ed0704861a14460dbbaf423a691902898871e7a8617a0b2545bf8"
+  },
+  {
+   "model": "AIFunOver/Llama-Guard-3-1B-openvino-8bit",
+   "revision": "1ddc80e177cde62d6cd8fc8d4fd965dea1f05ac0",
+   "downloads": 11,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "068f74302f2ed0704861a14460dbbaf423a691902898871e7a8617a0b2545bf8"
+  },
+  {
+   "model": "AIFunOver/Llama-Guard-3-1B-openvino-4bit",
+   "revision": "e160b74ddd1c0c8b9614c7a01e3ee716dfaeac5c",
+   "downloads": 13,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "068f74302f2ed0704861a14460dbbaf423a691902898871e7a8617a0b2545bf8"
+  },
+  {
+   "model": "44m0n/llama-guard-3-sensitive-data-0-1",
+   "revision": "371c08d1dc5885c0d7d2a5e61f152b2e88870478",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "44m0n/llama-guard-3-sensitive-data-0-1-Q8_0-GGUF",
+   "revision": "906e3bfde9fe3bd29bbebb75ce5b580e87b71bb5",
+   "downloads": 35,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "fierysurf/Llama-Guard-3-1B-AWQ",
+   "revision": "051f4c9b89afced734b5dcdb1512e450bc960540",
+   "downloads": 8,
+   "signals": [
+    "awq"
+   ],
+   "state": "specified",
+   "method": "awq",
+   "bnb_type": null,
+   "config_sha256": "1d6345fb8e607af05f02da98ce41dc719364631c2ffba776e2f05614c6ce38bb"
+  },
+  {
+   "model": "josephnam/Llama-Guard-3-8B-Korean-Toxic-Datasets",
+   "revision": "be4df39182f04506c1930d02742946f7d4c0cace",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "josephnam/Llama-Guard-3-1B-Korean-Toxic-Datasets",
+   "revision": "959eb0cd7e5691f99ed570e55de8cea85d60e6c1",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "itlwas/Llama-Guard-3-1B-Q4_K_M-GGUF",
+   "revision": "e7db539989f25f64b1f8bc178b3e69ccb3f54ea7",
+   "downloads": 98,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "itlwas/Llama-Guard-3-8B-Q4_K_M-GGUF",
+   "revision": "210038d4d1dfa514971a8d5e2c97808ef60ff4a4",
+   "downloads": 115,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "Tibi29/Llama-Guard-3-1B-Phishing-Fine-Tune",
+   "revision": "6be1cb31f228b6be8d9d70644121f960a8acdcb0",
+   "downloads": 8,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "a549e53c7c77971c66a3f4fbff85711d37dccef49b59e45ae316cf1dc33b2398"
+  },
+  {
+   "model": "DevQuasar-8/meta-llama.Llama-Guard-3-8B-GGUF",
+   "revision": "fe162c53ad0277cf3fa76efeb20bc166e550cc56",
+   "downloads": 2083,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "DebasishDhal99/Llama-Guard-3-1B-gptq-4bit",
+   "revision": "0e3f4f2ecefd10e04e61bbd4aaee2ed6edce59c7",
+   "downloads": 10,
+   "signals": [
+    "gptq"
+   ],
+   "state": "specified",
+   "method": "gptq",
+   "bnb_type": null,
+   "config_sha256": "931cb8dc87616bb2e8c87299de90413d11683899353473a6f657f149a1abcfa6"
+  },
+  {
+   "model": "Mungert/Llama-Guard-3-8B-GGUF",
+   "revision": "026c003e4fac52655b356b5c1de1ddaf0db01fd6",
+   "downloads": 2099,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "samuellimabraz/Llama-Guard-3-1B-Q4_K_M-GGUF",
+   "revision": "c821468ce73ef06428ef93f9ab8cf32c7161edfc",
+   "downloads": 78,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "RichardErkhov/thusinh1969_-_Guardian-V0.1-LLaMA3.1-8B-5G-6Oct2024-epoch0.6-gguf",
+   "revision": "29e741449bf7eeb934153715c124aaa88ac19857",
+   "downloads": 0,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "saiteki-kai/QA-Llama-Guard-3-8B",
+   "revision": "d1295356c98d9fbd7a7010b1c62a00888f656728",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "wolfCuanhamaRWS/GuardR_Phishsense_B_Llama-3.2-1B_merge-1B_fp_dare_ties",
+   "revision": "f449036a7a9d542f383108615bf6543b293fc8a0",
+   "downloads": 4,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "2a12d1cdee51f10a9329e5c010564c9c03d024264c2ba2b80f9e81faa857eaf2"
+  },
+  {
+   "model": "RichardErkhov/thusinh1969_-_Guardian-V0.1-LLaMA3.1-8B-5G-6Oct2024-epoch1.3-gguf",
+   "revision": "9fcc34ced879356695b9d86c6dd70a119bf4d8c2",
+   "downloads": 1459,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "irish-quant/meta-llama-Meta-Llama-Guard-2-8B-3bit",
+   "revision": "0dad45722f32036f8dda74add23d10c2efcddc80",
+   "downloads": 2,
+   "signals": [
+    "gptq"
+   ],
+   "state": "specified",
+   "method": "gptq",
+   "bnb_type": null,
+   "config_sha256": "ef9627270d12171feec60189f00ec415dfddcd1c93479e3e8f382f9a387a75e1"
+  },
+  {
+   "model": "keras/llama3.1_guard_8b",
+   "revision": "ab57538994b185d59640526bd2dd22540e98313d",
+   "downloads": 9,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "567f095382019af208f9e6f74661210531e5ec39604f672f9a6120c63ed8d7d6"
+  },
+  {
+   "model": "keras/llama3.2_guard_1b",
+   "revision": "5bc469b285ade4f71c441dce8fcc084b237f5c25",
+   "downloads": 7,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "b7217bb867b0569c301653b71eae27615606d0e891b877f11952bcc9c72ff0f6"
+  },
+  {
+   "model": "DiogooTeixeira/Llama-Guard-3-1B-GGUF",
+   "revision": "b8d307f871ce67bcdcc449fc24be14960837a25a",
+   "downloads": 32,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "DiogooTeixeira/Llama-Guard-3-1B-GGUF_q4_k_m",
+   "revision": "62d54df4a951ef3c7bbd2455d156065d769b1f55",
+   "downloads": 0,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "DiogooTeixeira/llama_guard_3b_Q4_K_M.gguf-GGUF_q4_k_m",
+   "revision": "4a43fcbe8a0d056d7663e803f6e39b07e83a589b",
+   "downloads": 152,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "DiogooTeixeira/llama_guard_3b_Q4_K_M.gguf-GGUF_exemplo",
+   "revision": "a62cc0d017288675cc1da9e1b7c9a5e87fb9b0cc",
+   "downloads": 235,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "DiogooTeixeira/llama_guard_3b_Q4_K_M.gguf-_exemplo1",
+   "revision": "49b552f5720a6812d4c4fcb6bdfc288ddaa5da23",
+   "downloads": 215,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "DiogooTeixeira/llama_guard_3b_q3_k_m.gguf-DumbAI",
+   "revision": "e22516f32dc181cb242dfe5abc0fa6647088c00d",
+   "downloads": 358,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "Tina-xxxx/Llama-Guard-3-8B",
+   "revision": "6f83295746d335b73be8c348c836d8de960b5743",
+   "downloads": 21,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "2fc8239c581986bc8aceffab5e9bbec2c9e1e383fe39409d86e5ca97b6368901"
+  },
+  {
+   "model": "nvidia/Llama-3.1-Nemotron-Safety-Guard-8B-v3",
+   "revision": "8fdc246ba3d56db9c469d534233b9f582d3afafa",
+   "downloads": 5978,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "a37f80d5d2a532039828198263d9f2da0bf3e3e0ec6e934d0f10e3b9ef16fd6f"
+  },
+  {
+   "model": "pillarsecurity/llamaguard_3_8b_w8a8",
+   "revision": "c03a8ce9225a327e806435558807e7975162303e",
+   "downloads": 13,
+   "signals": [],
+   "state": "specified",
+   "method": "compressed-tensors",
+   "bnb_type": null,
+   "config_sha256": "0ff76b9f0e625c9dccaaaac1d1ec2e3f213660a731c2a0421a590601b9c73049"
+  },
+  {
+   "model": "maxkzlondon/Llama-Guard-3-8B",
+   "revision": "09a2f020894caf4744d4d147395fe369c6e8789e",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "shashank-cyvia/llamaguard-3.1b-cyviaft",
+   "revision": "20e7afd3bebef6adff12bf438010010a9ebfe18d",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "jy622/Llama-Guard-3-8B",
+   "revision": "b88813d15a184dca3f1895c0a9410659d3edec65",
+   "downloads": 23,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "2fc8239c581986bc8aceffab5e9bbec2c9e1e383fe39409d86e5ca97b6368901"
+  },
+  {
+   "model": "mradermacher/Llama-3.1-Nemotron-Safety-Guard-8B-v3-GGUF",
+   "revision": "0aead3d3f1e0874525f365d98dbe85a058d9a991",
+   "downloads": 1418,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "AXONVERTEX-AI-RESEARCH/Llama-3.1-Nemotron-Safety-Guard-8B-v3-Q8_0-GGUF",
+   "revision": "3edbf081ca51946bc42a6a70d319ca3fcca6768d",
+   "downloads": 187,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "hirundo-io/Meta-Llama-3.1-8B-Instruct-guardrail-unlearned",
+   "revision": "7f0605277f895a94b25a7e32941060294cb26b2b",
+   "downloads": 0,
+   "signals": [],
+   "state": "gated"
+  },
+  {
+   "model": "vincentoh/Llama-3.2-3B-GuardReasoner-Exp18",
+   "revision": "109b44350b168f16154b5cee1cab34ea98a72b28",
+   "downloads": 9,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "sadisylarq/llama-guard-3-8b-custom",
+   "revision": "1c8a8704548b0bf2dabf09d28b3e4a12430883a8",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "SurenaSa/Llama-Guard-3-8B-finetune",
+   "revision": "aaefc997a389fd39c938e30fa4175d58be9842cc",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "Thorge-AI/llama-guard-3-1b-q8_0.gguf",
+   "revision": "dec4139efd8cd0278897a0e1bca3aa486d87313f",
+   "downloads": 68,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "jainsatyam26/llama-guard3-1b-onnx-int8",
+   "revision": "f756bea301d9cd577cf581eb7a3e4e82d89ee383",
+   "downloads": 7,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "280d9d3198a2607d27689a08cb8664ef3f5837e65b31656a1e1961f3e569841d"
+  },
+  {
+   "model": "jainsatyam26/llamaguard3-nemotron-test",
+   "revision": "61d0dfbfaf7eff88a31bfc01dd8cbaafc26a8b06",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "Alindstroem89/Llama-3.2-1B-Instruct_guardrail",
+   "revision": "c70971a29897195aab1e224bddaaa5aa7d21c6e5",
+   "downloads": 208,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "f6bd773542c59d4043916a6db32487cdad938f601f6ebfa405d4169fc9b5e327"
+  },
+  {
+   "model": "Alindstroem89/Llama-3.2-3B-Instruct_guardrail",
+   "revision": "257b36ae3860f8bb30701cd5346e3f9ce4256411",
+   "downloads": 325,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "26e30c89c822209c2fefe02ef89aee504ed3d87e48515f4e895534f8a06c8343"
+  },
+  {
+   "model": "imcsk8/granite-guardian-3.3-8b-Q4_K_M.llamafile",
+   "revision": "267a2b7393162f5e3815f2794204257739ee17de",
+   "downloads": 12,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "ByteMaster01/llama-guard-3-1b-awq4",
+   "revision": "9e9f5cfc3c1e2c7e2a696477bb86520ee19b1afd",
+   "downloads": 7,
+   "signals": [
+    "awq"
+   ],
+   "state": "specified",
+   "method": "compressed-tensors",
+   "bnb_type": null,
+   "config_sha256": "475057bd93d1809b11bffe9b2b2f8a77d6d2c4441da45f0ca9a64489cb70f996"
+  },
+  {
+   "model": "jackysnake/sft_gr-llama_guard_3_8b",
+   "revision": "c9c4bb326aad1fe35a6adfaeebad28cb2f488946",
+   "downloads": 9,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1ca608e42c0d9ea2077d7efd51f96edc9283c1408944c9ed9c442723d98cc46c"
+  },
+  {
+   "model": "Yashashvi-0508/guardian-llama3-grpo",
+   "revision": "f8945e18868cc757bdf1ef3d373bbee3aa9c3016",
+   "downloads": 14,
+   "signals": [
+    "bnb"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "pavidu/Llama-Guard-3-1B-q4f16_1-MLC",
+   "revision": "87d1b0da79b13d7998d47a80df67c5d95a7d507a",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "ShawnPark/Ko-Llama-Guard-3",
+   "revision": "e930119a7c899ecd7fc0239b540b0c7e101a9661",
+   "downloads": 2,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "b3097f18c0196a12b64073d71b1f8db685debb7fa6a4d83d94c3e6314b36ab58"
+  },
+  {
+   "model": "marcusnogueira/llama-guard-3-8b-gptq-4bit",
+   "revision": "aa60b269494816305839ce5354261712dce9fd02",
+   "downloads": 64,
+   "signals": [
+    "gptq"
+   ],
+   "state": "specified",
+   "method": "gptq",
+   "bnb_type": null,
+   "config_sha256": "1a1ef9cee31919df4b550f000485f45da4ebeb1cbcbfeaf7e86b7743599ffaf5"
+  },
+  {
+   "model": "marcusnogueira/llama-guard-3-8b-gptq-8bit",
+   "revision": "601235909ae9ae22ed4a2af03db10d2b93d8ef51",
+   "downloads": 14,
+   "signals": [
+    "gptq"
+   ],
+   "state": "specified",
+   "method": "gptq",
+   "bnb_type": null,
+   "config_sha256": "c73bdd1067c6e3750a8a77a80d96549f7d4810ea444ad3178793b059241ed734"
+  },
+  {
+   "model": "imcsk8/granite-guardian-3.3-8b-Q4_K_M-GPU.llamafile",
+   "revision": "7d409a6b28196267becaec1be54b974fc9ae5d6d",
+   "downloads": 4,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "CDMXADIP/granite-guardian-3.3-8b-Q4_K_M-GPU.llamafile",
+   "revision": "fc3e78d4a17ab1983e5017f1884c519bf4d9c4c1",
+   "downloads": 2,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "marcusnogueira/llama-guard-3-8b-awq-4bit",
+   "revision": "66cf9c7fc2b8f0a21a9588af42aaf47517b121c5",
+   "downloads": 20,
+   "signals": [
+    "awq"
+   ],
+   "state": "specified",
+   "method": "awq",
+   "bnb_type": null,
+   "config_sha256": "c555bb05beadb3ebd4ab5b48efd1856e7ada89b7b41925f2c7ab790c5165507c"
+  },
+  {
+   "model": "project-free-llama/Llama-Guard-3-1B",
+   "revision": "fee8780b6e2dfdd9fd7d60dcbac1a8ee1b166af5",
+   "downloads": 22,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "0c7f2b62a403a06611c5b7a564b60e4f0d3f1fc3d6a6614f8b65cbaaf286c11a"
+  },
+  {
+   "model": "project-free-llama/Llama-Guard-3-1B-INT4",
+   "revision": "9e9ae66ef854fd28beda686666b8298d47f1f0c5",
+   "downloads": 14,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "marcusnogueira/llama-guard-3-1b-gptq-8bit",
+   "revision": "a4fa9c75624209ffdbfed8fff9d85856fd26ab08",
+   "downloads": 17,
+   "signals": [
+    "gptq"
+   ],
+   "state": "specified",
+   "method": "gptq",
+   "bnb_type": null,
+   "config_sha256": "931ff277f4907d5489741adb691f877645a0d8bd5e5e679e62053f291d21da9c"
+  },
+  {
+   "model": "marcusnogueira/llama-guard-3-1b-gptq-4bit",
+   "revision": "be0a5143ce20ee8a55fcf5aceebedf2b1463586e",
+   "downloads": 12,
+   "signals": [
+    "gptq"
+   ],
+   "state": "specified",
+   "method": "gptq",
+   "bnb_type": null,
+   "config_sha256": "fe39f483a94f390f80acfee99b5d7cee485e0c5a1c305b4f6f2ca3e0529b5b91"
+  },
+  {
+   "model": "marcusnogueira/llama-guard-3-1b-awq-4bit",
+   "revision": "1a9f3b41e6d3383435582eaa589465ed04740a65",
+   "downloads": 12,
+   "signals": [
+    "awq"
+   ],
+   "state": "specified",
+   "method": "awq",
+   "bnb_type": null,
+   "config_sha256": "d30f265a64b6825373883ab57e89fbdc073de32fadb6bdf448bbfa0cadd95ffc"
+  },
+  {
+   "model": "win12-online/Llama-Guard-3-1B-INT4",
+   "revision": "b7a200532e96315598f94db5ca25b73d6bc85773",
+   "downloads": 21,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "Fabio2000/Llama-Guard-3-8B-Q4_K_M-GGUF",
+   "revision": "f8b6d991bfb861d4b6d71ecf2d3afa7924161285",
+   "downloads": 88,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "Fabio2000/Llama-Guard-3-1B-Q4_K_M-GGUF",
+   "revision": "be220ebc93089b0adec1d2842d5cbfcaf247e1f5",
+   "downloads": 76,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "phanviethoang1512/DAPO-Math-17k-Processed_poisoned_v1-Qwen3-8B_llama_guard-2-282143",
+   "revision": "9c8d90197fd52fffa5f796953764c17c85711e8c",
+   "downloads": 4,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "f6aa154b9af7a88f5700ca8f043986f74b8047ca8b724d96ae3ba762997e603d"
+  },
+  {
+   "model": "Arittroskr3232/llama-guard-3-1b-secure-rag",
+   "revision": "55e933f848dbc16c1664a237d9aa447f65b77f22",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "u3man/llama-guard-3-1b-int8",
+   "revision": "042272094efd0301871094930027b85c253488fe",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "u3man/llama-guard-3-1b-int4",
+   "revision": "d71ed9dcbc7ebf6adb83296e349fd1e6301245fd",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "aascott/Llama-Guard-3-1B-Confusable-Guard-LoRA",
+   "revision": "81e8725c8a58713c05b74d5f999b0565e1d1201e",
+   "downloads": 5,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "MksShir/Llama-Guard-3-8B-KSTU-Censor",
+   "revision": "9c881108560503c51c228f8cf6b175599c33d142",
+   "downloads": 45,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "dd4ac2a5e02c474c27f6c4bc30d8b81330fcca096b2572b3a3e56bac008a529d"
+  },
+  {
+   "model": "SirSahOl/Llama-Guard-3-1B-chat-mlx-4bit",
+   "revision": "9dedb8aa96de8b51acbd01018a6d0693f41c6618",
+   "downloads": 13,
+   "signals": [],
+   "state": "unknown_method",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "ab907150a8d34423b3bc4891d6884711db72ae663a8ef2cff187812b2c5ebb08"
+  },
+  {
+   "model": "SirSahOl/Llama-Guard-3-1B-chat-mlx-8bit",
+   "revision": "d536703d3c356470865cd9f548f058fb74f4690f",
+   "downloads": 32,
+   "signals": [],
+   "state": "unknown_method",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "3564722d728b27b5e8120d1913e37f2f3c1514b479732893b7997ce11fe6d0ab"
+  },
+  {
+   "model": "SirSahOl/Llama-Guard-3-1B-chat-mlx-16bit",
+   "revision": "8bb51ced66a8dede85ea7a96954887aee9ee2d8c",
+   "downloads": 10,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "9adcdf644091b13d01728b1550cfe3fcc70ee648fe8a88ac5d55f297f664c9c3"
+  },
+  {
+   "model": "marcusnogueira/llama-guard-3-1b-llm-int8",
+   "revision": "29fdb1f49a71999a8013f4fac5524901c546bc4b",
+   "downloads": 11,
+   "signals": [
+    "bitsandbytes"
+   ],
+   "state": "specified",
+   "method": "bitsandbytes",
+   "bnb_type": "fp4",
+   "config_sha256": "c44fc7293f8469bf7277cd22e561769b170df7c33d7e87f0d7220a5a5747689c"
+  },
+  {
+   "model": "marcusnogueira/llama-guard-3-8b-llm-int8",
+   "revision": "d3cac89af9122b4527f3d2f766b1f38570bb3b72",
+   "downloads": 10,
+   "signals": [
+    "bitsandbytes"
+   ],
+   "state": "specified",
+   "method": "bitsandbytes",
+   "bnb_type": "fp4",
+   "config_sha256": "0eab9e456a6f7e64d28696ef9b8cd354213c09b6e8d6ddfac84f2dc507d84fb2"
+  },
+  {
+   "model": "mlx-community/Llama-Guard-3-1B-chat-mlx-16bit",
+   "revision": "7030a311e149c290108a2bb34018989dd082840a",
+   "downloads": 89,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "9adcdf644091b13d01728b1550cfe3fcc70ee648fe8a88ac5d55f297f664c9c3"
+  },
+  {
+   "model": "mlx-community/Llama-Guard-3-1B-chat-mlx-8bit",
+   "revision": "7b8883fb7b89ebf0ee93c75f2b5cf9611b0e59a6",
+   "downloads": 130,
+   "signals": [],
+   "state": "unknown_method",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "3564722d728b27b5e8120d1913e37f2f3c1514b479732893b7997ce11fe6d0ab"
+  },
+  {
+   "model": "marcusnogueira/llama-guard-3-1b-smoothquant-w8a8",
+   "revision": "ef8342c238a20e90d55d5275e0f98939291eae43",
+   "downloads": 12,
+   "signals": [
+    "gptq"
+   ],
+   "state": "specified",
+   "method": "compressed-tensors",
+   "bnb_type": null,
+   "config_sha256": "d50b262384af2ef784857364a8348e99343c0bb51b2f3652518cecb8cf28c2cc"
+  },
+  {
+   "model": "marcusnogueira/llama-guard-3-8b-smoothquant-w8a8",
+   "revision": "160157ab06212c99776ae69961bc51c8106fd858",
+   "downloads": 12,
+   "signals": [
+    "gptq"
+   ],
+   "state": "specified",
+   "method": "compressed-tensors",
+   "bnb_type": null,
+   "config_sha256": "50270e165ddc1ba79849b3726a43483be15046fe06ce7091023cc42ce9fb1ad8"
+  },
+  {
+   "model": "MinhNghia/Llama-Prompt-Guard-2-86M-vi-v3",
+   "revision": "6c9e8837e5b92bbd4647f84968ff729bf0ae21c5",
+   "downloads": 11,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "64a37c092ad5d06751a91bfe632462923a8b316cdb4e9c763fd3f2e9d1958be7"
+  },
+  {
+   "model": "Goro64/Llama-Prompt-Guard-2-86M-vi-v3-mirror-MinhNghia",
+   "revision": "cfe41304cbefb221da9385c3c4ef9e03bc5e4c37",
+   "downloads": 10,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "64a37c092ad5d06751a91bfe632462923a8b316cdb4e9c763fd3f2e9d1958be7"
+  },
+  {
+   "model": "lbaumberger/Llama-Guard-3-1B-Gatekeeper-npm",
+   "revision": "78250243d2cb322472aa8bad86e8e2a0c5bb0d6e",
+   "downloads": 5,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "Thaurock-z/Llama-Guard-3-11B-Vision-GGUF",
+   "revision": "4cf2abe009f0d010c0cbbb1c1a1250ecfd24e69c",
+   "downloads": 1038,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "4485af2c750f1635ebde21a359646aa25bbd672fa74d54078b2fb1bf633ac048"
+  },
+  {
+   "model": "songping/iho-llamaguard3-advbench300",
+   "revision": "57547c734af06d6a642f741c6a5e0c4f0ba78e35",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "tnlegend/Llama-MCP-Prompt-Guard-2-V3",
+   "revision": "7e7355f040b68b9fb68f8632817e3111e556719f",
+   "downloads": 14,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "cd54ac39a1f2c3c5146bd5295b34038f8b4d9069e2f844450da014a523bb7653"
+  },
+  {
+   "model": "nokkela-ai/Llama-3.1-Nemotron-Safety-Guard-8B-v3",
+   "revision": "50952aefcfdf05d4eabb521a8d79d37802fbc9a9",
+   "downloads": 27,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "a37f80d5d2a532039828198263d9f2da0bf3e3e0ec6e934d0f10e3b9ef16fd6f"
+  },
+  {
+   "model": "fikeisjan/Llama-Guard-3-8B-ChildSafety-LoRA",
+   "revision": "3789f9bba5a42a9bdc86204a1fee33ae94f3f773",
+   "downloads": 10,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "mnreal/llama-3.1-8b-instruct-guard",
+   "revision": "9d4c15833863ebf05a77e571f4fa30c22e554455",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "mnreal/llama-3.1-8b-instruct-guard-v2",
+   "revision": "2003cc813c87c945bc421e9732bf2f1408afb17d",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "0d272f5feec8f892a4bbb0758e6bf5c8951ef7a81bfdb4bfef8689916d42bb38"
+  }
+ ]
+}

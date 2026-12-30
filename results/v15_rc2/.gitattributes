@@ -1,0 +1,2 @@
+# keep archived bytes exactly as hashed in SHA256SUMS
+*.csv -text

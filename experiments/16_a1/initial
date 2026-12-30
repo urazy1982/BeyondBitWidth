@@ -1,0 +1,3 @@
+set -eu
+for g in L Q;do for a in nf4 fp4;do ./job c1 control.py "$g" "$a" c1;done;done
+for g in L Q;do ./job c1 compress.py "$g" ultra gptq; ./job c1 model.py "$g" ultra gptq || test -s "../../results/v15_a1/ppl-$g-ultra-gptq.json";done

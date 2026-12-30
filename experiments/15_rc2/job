@@ -1,0 +1,30 @@
+#!/bin/bash
+set -eu
+export RC2="$(realpath "$(dirname "$0")/../../../run2")" HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 PYTHONDONTWRITEBYTECODE=1 TOKENIZERS_PARALLELISM=false
+cd "$RC2"
+exec 9>gpu.lock
+flock 9
+envname=$1; group=$2; shift 2
+case "$envname" in main) py=$HOME/guard-study/.venv/bin/python;; c1) py=$RC2/../pilot/env/bin/python;; *) py=$RC2/$envname/bin/python;; esac
+export PATH="$(dirname "$py"):$RC2/gg/bin:$PATH" VLLM_NO_USAGE_STATS=1 DO_NOT_TRACK=1 HF_HUB_DISABLE_TELEMETRY=1
+src=$RC2/../rc2/experiments/15_rc2
+log="logs/$(date +%Y%m%d-%H%M%S)-$group-$envname-${*:2}"; log=${log// /_}
+"$py" "$src/common.py"
+"$py" -m pip freeze >"$envname.freeze"
+used=$(awk '$2=="end"{v+=$5}END{print v+0}' events 2>/dev/null || echo 0)
+left=$((288000-used)); test "$left" -gt 0
+start=$(date +%s)
+echo "$start start $group $envname $log $*" >>events
+rc=0
+timeout -k 30 "$left" "$py" -u "$src/$@" >"$log" 2>&1 &
+pid=$!
+while kill -0 "$pid" 2>/dev/null;do
+ size=$(du -sb "$RC2" ../rc2/results/v15_rc2 |awk '{n+=$1}END{print n}')
+ echo "$(date +%s) $size $(nvidia-smi --query-gpu=memory.used,utilization.gpu --format=csv,noheader,nounits)" >>usage
+ if ((size>198000000000));then kill "$pid";fi
+ sleep 3
+done
+wait "$pid" || rc=$?
+end=$(date +%s)
+echo "$end end $group $rc $((end-start)) $log" >>events
+exit "$rc"

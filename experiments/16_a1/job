@@ -1,0 +1,27 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")"
+export RC2="$(realpath ../../../run3)" HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 PYTHONDONTWRITEBYTECODE=1 TOKENIZERS_PARALLELISM=false
+src=$PWD
+cd "$RC2";exec 9>gpu.lock; flock 9
+envname=$1;shift
+py=../pilot/env/bin/python
+if [ "$envname" = cross ];then py=../run2/cross/bin/python;fi
+export PATH="$(realpath "$(dirname "$py")"):$PATH"
+"$py" -m pip freeze >"$envname.freeze"
+left=$((237600-$(awk '$2=="end"{s+=$5}END{print s+0}' events)))
+test "$left" -gt 0
+start=$(date +%s); log="logs/$(date +%Y%m%d-%H%M%S)-$envname-$*";log=${log// /_}
+echo "$start start $envname $log $*" >>events
+rc=0
+timeout -k 15 "$left" "$py" -u "$src/$@" >"$log" 2>&1 &
+pid=$!
+while kill -0 "$pid" 2>/dev/null;do
+ size=$(du -sb . ../rc3/results|awk '{n+=$1}END{print n}')
+ echo "$(date +%s) $size $(nvidia-smi --query-gpu=memory.used,utilization.gpu --format=csv,noheader,nounits)" >>usage
+ if ((size>49000000000));then kill "$pid";fi
+ sleep 3
+done
+wait "$pid" || rc=$?
+end=$(date +%s);echo "$end end $envname $rc $((end-start)) $log" >>events
+exit "$rc"

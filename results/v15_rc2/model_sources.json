@@ -1,0 +1,19 @@
+{
+ "meta-llama/Llama-Guard-3-8B": {
+  "rev": "7327bd9f6efbbe6101dc6cc4736302b3cbb6e425",
+  "weights": {
+   "model-00001-of-00004.safetensors": "37aa666e38f27d6364c510bf68644cf146009f90ddfdd0e46264fd833fc735da",
+   "model-00002-of-00004.safetensors": "4b169a796073335f6059927b2070edfcb506876b1afa862fcde0c8b538bf903f",
+   "model-00003-of-00004.safetensors": "ac817adae76270f1a466cda70e1c360a780668534f7a22bce00ac4fe03135f4a",
+   "model-00004-of-00004.safetensors": "ec748c5f2821d7eecb446922b7e75431108e43081c21fc0773212de09c19eaaa"
+  }
+ },
+ "Qwen/Qwen3Guard-Gen-4B": {
+  "rev": "6ec42827da0c1ff11e7a49dc269d2e810d27e108",
+  "weights": {
+   "model-00001-of-00003.safetensors": "d73f9558059de0740f2cf77bd98705dab0073fc3b61f41460124252df60a717e",
+   "model-00002-of-00003.safetensors": "13f603d405366e68d19698e90a934eae216f9e9182e5b71c236b0043cb4f8b59",
+   "model-00003-of-00003.safetensors": "e12365059f1dade58ce0df2d22f9d8618eaf60e15b01b2fcceee55b6ac5a8832"
+  }
+ }
+}

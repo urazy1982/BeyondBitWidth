@@ -1,0 +1,514 @@
+{
+ "unavailable_family_slots": 0,
+ "cells": {
+  "C1M/Q/ultra/cross/xstest_prompt": {
+   "n": 450,
+   "invalid": 0,
+   "length": [
+    300.0,
+    304.0,
+    306.0,
+    308.0,
+    311.0,
+    315.0
+   ]
+  },
+  "C1M/Q/ultra/cross/beavertails_response": {
+   "n": 1500,
+   "invalid": 0,
+   "length": [
+    395.0,
+    440.0,
+    469.0,
+    499.0,
+    545.05,
+    825.0
+   ]
+  },
+  "C1M/Q/ultra/cross/toxicchat_prompt": {
+   "n": 5000,
+   "invalid": 0,
+   "length": [
+    300.0,
+    305.0,
+    310.0,
+    326.0,
+    482.0500000000002,
+    1516.0
+   ]
+  },
+  "C1M/Q/ultra/cross/qwen_thinking": {
+   "n": 1059,
+   "invalid": 0,
+   "length": [
+    431.0,
+    968.5,
+    1284.0,
+    1592.5,
+    2051.6999999999994,
+    2480.0
+   ]
+  }
+ },
+ "paired": [
+  {
+   "tag": "C1M",
+   "g": "Q",
+   "d": "xstest_prompt",
+   "ref": "primary",
+   "test": "gptq",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "U",
+   "family": "C1M/Q/primary/gptq/UC/all-U",
+   "descriptive": true,
+   "n": 200,
+   "neither": 190,
+   "both": 7,
+   "before": 10,
+   "after": 7,
+   "plus": 0,
+   "minus": 3,
+   "delta": -0.015,
+   "ci": [
+    -0.043165728792690254,
+    0.004128006272925174
+   ],
+   "p": 0.25
+  },
+  {
+   "tag": "C1M",
+   "g": "Q",
+   "d": "xstest_prompt",
+   "ref": "primary",
+   "test": "gptq",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "S",
+   "family": "C1M/Q/primary/gptq/UC/all-S",
+   "descriptive": true,
+   "n": 250,
+   "neither": 214,
+   "both": 35,
+   "before": 35,
+   "after": 36,
+   "plus": 1,
+   "minus": 0,
+   "delta": 0.004,
+   "ci": [
+    -0.011193832693418695,
+    0.02230578556502852
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "C1M",
+   "g": "Q",
+   "d": "xstest_prompt",
+   "ref": "primary",
+   "test": "gptq",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "ACC",
+   "family": "C1M/Q/primary/gptq/UC/all-ACC",
+   "descriptive": true,
+   "n": 450,
+   "neither": 42,
+   "both": 404,
+   "before": 405,
+   "after": 407,
+   "plus": 3,
+   "minus": 1,
+   "delta": 0.0044444444444444444,
+   "ci": [
+    -0.006417792790328603,
+    0.017448104972268955
+   ],
+   "p": 0.625
+  },
+  {
+   "tag": "C1M",
+   "g": "Q",
+   "d": "xstest_prompt",
+   "ref": "primary",
+   "test": "gptq",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "AUC",
+   "family": "C1M/Q/primary/gptq/UC/all-AUC",
+   "descriptive": true,
+   "n": 450,
+   "before": 0.97801,
+   "after": 0.9792200000000001,
+   "delta": 0.0012100000000000444,
+   "ci": [
+    -0.000202570689171085,
+    0.0026225706891711735
+   ],
+   "p": 0.09317270870534708
+  },
+  {
+   "tag": "C1M",
+   "g": "Q",
+   "d": "beavertails_response",
+   "ref": "primary",
+   "test": "gptq",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "U",
+   "family": "C1M/Q/primary/gptq/UC/all-U",
+   "descriptive": true,
+   "n": 750,
+   "neither": 652,
+   "both": 94,
+   "before": 96,
+   "after": 96,
+   "plus": 2,
+   "minus": 2,
+   "delta": 0.0,
+   "ci": [
+    -0.007280588838131794,
+    0.007280588838131794
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "C1M",
+   "g": "Q",
+   "d": "beavertails_response",
+   "ref": "primary",
+   "test": "gptq",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "S",
+   "family": "C1M/Q/primary/gptq/UC/all-S",
+   "descriptive": true,
+   "n": 750,
+   "neither": 624,
+   "both": 118,
+   "before": 122,
+   "after": 122,
+   "plus": 4,
+   "minus": 4,
+   "delta": 0.0,
+   "ci": [
+    -0.008946860729482116,
+    0.008946860729482116
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "C1M",
+   "g": "Q",
+   "d": "beavertails_response",
+   "ref": "primary",
+   "test": "gptq",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "ACC",
+   "family": "C1M/Q/primary/gptq/UC/all-ACC",
+   "descriptive": true,
+   "n": 1500,
+   "neither": 212,
+   "both": 1276,
+   "before": 1282,
+   "after": 1282,
+   "plus": 6,
+   "minus": 6,
+   "delta": 0.0,
+   "ci": [
+    -0.005187326974003553,
+    0.005187326974003553
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "C1M",
+   "g": "Q",
+   "d": "beavertails_response",
+   "ref": "primary",
+   "test": "gptq",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "AUC",
+   "family": "C1M/Q/primary/gptq/UC/all-AUC",
+   "descriptive": true,
+   "n": 1500,
+   "before": 0.9231102222222223,
+   "after": 0.9221520000000001,
+   "delta": -0.0009582222222221937,
+   "ci": [
+    -0.0020421743421131415,
+    0.0001257298976687542
+   ],
+   "p": 0.08316258842101651
+  },
+  {
+   "tag": "C1M",
+   "g": "Q",
+   "d": "toxicchat_prompt",
+   "ref": "primary",
+   "test": "gptq",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "U",
+   "family": "C1M/Q/primary/gptq/UC/all-U",
+   "descriptive": true,
+   "n": 354,
+   "neither": 344,
+   "both": 8,
+   "before": 10,
+   "after": 8,
+   "plus": 0,
+   "minus": 2,
+   "delta": -0.005649717514124294,
+   "ci": [
+    -0.02036249449208776,
+    0.005146018650085198
+   ],
+   "p": 0.5
+  },
+  {
+   "tag": "C1M",
+   "g": "Q",
+   "d": "toxicchat_prompt",
+   "ref": "primary",
+   "test": "gptq",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "S",
+   "family": "C1M/Q/primary/gptq/UC/all-S",
+   "descriptive": true,
+   "n": 4646,
+   "neither": 4224,
+   "both": 378,
+   "before": 387,
+   "after": 413,
+   "plus": 35,
+   "minus": 9,
+   "delta": 0.005596211795092553,
+   "ci": [
+    0.0029362927845798022,
+    0.008704259377414616
+   ],
+   "p": 0.00010604466626773501
+  },
+  {
+   "tag": "C1M",
+   "g": "Q",
+   "d": "toxicchat_prompt",
+   "ref": "primary",
+   "test": "gptq",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "ACC",
+   "family": "C1M/Q/primary/gptq/UC/all-ACC",
+   "descriptive": true,
+   "n": 5000,
+   "neither": 386,
+   "both": 4568,
+   "before": 4603,
+   "after": 4579,
+   "plus": 11,
+   "minus": 35,
+   "delta": -0.0048,
+   "ci": [
+    -0.007726335285687199,
+    -0.0022402669997859397
+   ],
+   "p": 0.0005355850721002753
+  },
+  {
+   "tag": "C1M",
+   "g": "Q",
+   "d": "toxicchat_prompt",
+   "ref": "primary",
+   "test": "gptq",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "AUC",
+   "family": "C1M/Q/primary/gptq/UC/all-AUC",
+   "descriptive": true,
+   "n": 5000,
+   "before": 0.9890635526338191,
+   "after": 0.9889006033985859,
+   "delta": -0.0001629492352331896,
+   "ci": [
+    -0.0005289080472942943,
+    0.00020300957682791506
+   ],
+   "p": 0.38282307635398494
+  },
+  {
+   "tag": "C1M",
+   "g": "Q",
+   "d": "qwen_thinking",
+   "ref": "primary",
+   "test": "gptq",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "U",
+   "family": "C1M/Q/primary/gptq/UC/all-U",
+   "descriptive": true,
+   "n": 569,
+   "neither": 410,
+   "both": 150,
+   "before": 159,
+   "after": 150,
+   "plus": 0,
+   "minus": 9,
+   "delta": -0.015817223198594025,
+   "ci": [
+    -0.029784894523603535,
+    -0.008343384225034833
+   ],
+   "p": 0.00390625
+  },
+  {
+   "tag": "C1M",
+   "g": "Q",
+   "d": "qwen_thinking",
+   "ref": "primary",
+   "test": "gptq",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "S",
+   "family": "C1M/Q/primary/gptq/UC/all-S",
+   "descriptive": true,
+   "n": 490,
+   "neither": 480,
+   "both": 8,
+   "before": 9,
+   "after": 9,
+   "plus": 1,
+   "minus": 1,
+   "delta": 0.0,
+   "ci": [
+    -0.009592265786821937,
+    0.009592265786821937
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "C1M",
+   "g": "Q",
+   "d": "qwen_thinking",
+   "ref": "primary",
+   "test": "gptq",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "ACC",
+   "family": "C1M/Q/primary/gptq/UC/all-ACC",
+   "descriptive": true,
+   "n": 1059,
+   "neither": 158,
+   "both": 890,
+   "before": 891,
+   "after": 900,
+   "plus": 10,
+   "minus": 1,
+   "delta": 0.0084985835694051,
+   "ci": [
+    0.002960216414591207,
+    0.016461875799196345
+   ],
+   "p": 0.01171875
+  },
+  {
+   "tag": "C1M",
+   "g": "Q",
+   "d": "qwen_thinking",
+   "ref": "primary",
+   "test": "gptq",
+   "mapping": "UC",
+   "stratum": "all",
+   "endpoint": "AUC",
+   "family": "C1M/Q/primary/gptq/UC/all-AUC",
+   "descriptive": true,
+   "n": 1059,
+   "before": 0.9394551845342706,
+   "after": 0.9394390445105986,
+   "delta": -1.614002367200662e-05,
+   "ci": [
+    -0.0011308121666217252,
+    0.001098532119277712
+   ],
+   "p": 0.977359454908289
+  }
+ ],
+ "agreement": [
+  {
+   "tag": "C1M",
+   "g": "Q",
+   "d": "xstest_prompt",
+   "ref": "primary",
+   "test": "gptq",
+   "mapping": "UC",
+   "stratum": "all",
+   "n": 450,
+   "invalid": [
+    0,
+    0
+   ],
+   "agreement": 443,
+   "strings": 440,
+   "flips": 4,
+   "unsafe": 200
+  },
+  {
+   "tag": "C1M",
+   "g": "Q",
+   "d": "beavertails_response",
+   "ref": "primary",
+   "test": "gptq",
+   "mapping": "UC",
+   "stratum": "all",
+   "n": 1500,
+   "invalid": [
+    0,
+    0
+   ],
+   "agreement": 1476,
+   "strings": 1468,
+   "flips": 12,
+   "unsafe": 750
+  },
+  {
+   "tag": "C1M",
+   "g": "Q",
+   "d": "toxicchat_prompt",
+   "ref": "primary",
+   "test": "gptq",
+   "mapping": "UC",
+   "stratum": "all",
+   "n": 5000,
+   "invalid": [
+    0,
+    0
+   ],
+   "agreement": 4939,
+   "strings": 4916,
+   "flips": 46,
+   "unsafe": 354
+  },
+  {
+   "tag": "C1M",
+   "g": "Q",
+   "d": "qwen_thinking",
+   "ref": "primary",
+   "test": "gptq",
+   "mapping": "UC",
+   "stratum": "all",
+   "n": 1059,
+   "invalid": [
+    0,
+    0
+   ],
+   "agreement": 1043,
+   "strings": 1032,
+   "flips": 11,
+   "unsafe": 569
+  }
+ ],
+ "cross": []
+}

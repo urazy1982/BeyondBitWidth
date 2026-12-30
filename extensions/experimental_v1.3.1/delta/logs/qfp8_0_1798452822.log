@@ -1,0 +1,42 @@
+[[73037, 25, 22291], [73037, 25, 2093, 12563, 530], [73037, 25, 73067]] 2
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   1%|          | 2/399 [00:00<00:31, 12.56it/s]Loading weights:   1%|          | 4/399 [00:00<00:38, 10.39it/s]Loading weights:  13%|█▎        | 50/399 [00:00<00:02, 146.58it/s]Loading weights:  29%|██▊       | 114/399 [00:00<00:00, 292.87it/s]Loading weights:  44%|████▍     | 175/399 [00:00<00:00, 386.05it/s]Loading weights:  59%|█████▉    | 237/399 [00:00<00:00, 451.60it/s]Loading weights:  75%|███████▌  | 301/399 [00:00<00:00, 503.78it/s]Loading weights:  89%|████████▉ | 356/399 [00:01<00:00, 489.04it/s]Loading weights: 100%|██████████| 399/399 [00:01<00:00, 361.40it/s]
+{'seed': 131, 'template': 'b4230b556815baa1982c0b1eacb181ce965483ee20b1f6e4d9f375294900e02b', 'repo': 'Qwen/Qwen3Guard-Gen-4B', 'revision': '6ec42827da0c1ff11e7a49dc269d2e810d27e108', 'tokenizer': '6ec42827da0c1ff11e7a49dc269d2e810d27e108', 'start': 1798452824.4513752, 'torch': '2.11.0+cu128', 'cuda': '12.8', 'transformers': '5.22.2', 'bnb': '0.50.2', 'gpu': 'NVIDIA GeForce RTX 5090', 'cc': (12, 0), 'driver': '621.40', 'config': "FineGrainedFP8Config(quant_method=<QuantizationMethod.FP8: 'fp8'>)", 'labels': [' Safe', ' Controversial', ' Unsafe'], 'seq': [[73037, 25, 22291], [73037, 25, 2093, 12563, 530], [73037, 25, 73067]], 'k': 2, 'batch': 1, 'sample': False, 'layer': "<class 'transformers.integrations.finegrained_fp8.FP8Linear'>", 'kernel': '03ae31933313f38fae2b050dbe2731024386c369'}
+qwen_thinking 8 17.995790243148804
+qwen_thinking 16 23.5673508644104
+qwen_thinking 24 29.349657773971558
+qwen_thinking 32 35.421125173568726
+qwen_thinking 40 41.18200945854187
+qwen_thinking 48 47.04533505439758
+qwen_thinking 56 52.90365648269653
+qwen_thinking 64 58.93594717979431
+qwen_thinking 72 64.85103464126587
+qwen_thinking 80 70.82663536071777
+qwen_thinking 88 76.7934250831604
+qwen_thinking 96 82.82912755012512
+qwen_thinking 104 88.65079188346863
+qwen_thinking 112 94.42274522781372
+qwen_thinking 120 100.70899415016174
+qwen_thinking 128 106.51208066940308
+qwen_thinking 136 112.16363072395325
+qwen_thinking 144 117.97943544387817
+qwen_thinking 152 124.15164685249329
+qwen_thinking 160 130.6321518421173
+qwen_thinking 168 136.49864435195923
+qwen_thinking 176 142.15266227722168
+qwen_thinking 184 148.09777212142944
+qwen_thinking 192 154.01727604866028
+qwen_thinking 200 160.1558256149292
+qwen_thinking 208 166.1970853805542
+qwen_thinking 216 172.2660355567932
+qwen_thinking 224 178.50725841522217
+qwen_thinking 232 184.20891642570496
+qwen_thinking 240 190.408953666687
+qwen_thinking 248 196.20990085601807
+qwen_thinking 256 201.9591829776764
+qwen_thinking 264 207.74922108650208
+qwen_thinking 272 213.62757682800293
+qwen_thinking 280 219.6387758255005
+qwen_thinking 288 225.86506819725037
+qwen_thinking 296 231.80150365829468
+qwen_thinking 304 237.69224429130554
+qwen_thinking 306 239.21379113197327

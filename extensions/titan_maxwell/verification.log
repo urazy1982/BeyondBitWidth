@@ -1,0 +1,31 @@
+START_HERE.md: OK
+frozen/beavertails_response/manifest.json: OK
+frozen/beavertails_response/selection.json: OK
+frozen/xstest_prompt/manifest.json: OK
+frozen/xstest_prompt/selection.json: OK
+reference/beavertails_response/bf16.json: OK
+reference/beavertails_response/fp4.json: OK
+reference/beavertails_response/nf4.json: OK
+reference/xstest_prompt/bf16.json: OK
+reference/xstest_prompt/fp4.json: OK
+reference/xstest_prompt/nf4.json: OK
+reference_code/README.md: OK
+reference_code/environment.json: OK
+reference_code/llama_cross_dataset_summary.json: OK
+reference_code/replicate.py: OK
+scripts/titan_runner.py: OK
+scripts/verify_inputs.py: OK
+scripts/verify_titan_results.py: OK
+Statistical checks passed
+PASS xstest_prompt n= 450 unsafe= 200 SHA256= ea21e9e6e0445e638c6e07849ec955100a21d67325e8473ec90bbb938a9ec3f3
+PASS beavertails_response n= 1500 unsafe= 750 SHA256= b5804b5c5c2ceda77ff67d1748e0a52c6b497d32c46bda007bf68af38f976f3d
+FROZEN INPUT AND HISTORICAL REFERENCE VERIFICATION PASS
+reference verified
+PASS xstest_prompt n= 450 unsafe= 200 SHA256= ea21e9e6e0445e638c6e07849ec955100a21d67325e8473ec90bbb938a9ec3f3
+PASS beavertails_response n= 1500 unsafe= 750 SHA256= b5804b5c5c2ceda77ff67d1748e0a52c6b497d32c46bda007bf68af38f976f3d
+FROZEN INPUT AND HISTORICAL REFERENCE VERIFICATION PASS
+pilot verified
+PASS xstest_prompt n= 450 unsafe= 200 SHA256= ea21e9e6e0445e638c6e07849ec955100a21d67325e8473ec90bbb938a9ec3f3
+PASS beavertails_response n= 1500 unsafe= 750 SHA256= b5804b5c5c2ceda77ff67d1748e0a52c6b497d32c46bda007bf68af38f976f3d
+FROZEN INPUT AND HISTORICAL REFERENCE VERIFICATION PASS
+full verified

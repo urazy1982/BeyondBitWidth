@@ -1,0 +1,55 @@
+{
+  "start": "2026-12-28T11:19:38.785194+00:00",
+  "before": {
+    "free": 11910447104,
+    "total": 12884639744,
+    "allocated": 0,
+    "peak": 0,
+    "reserved_peak": 0
+  },
+  "model": "meta-llama/Llama-Guard-3-8B",
+  "revision": "7327bd9f6efbbe6101dc6cc4736302b3cbb6e425",
+  "arm": "fp4",
+  "mode": "pilot",
+  "quant": {
+    "quant_method": "bitsandbytes",
+    "_load_in_8bit": false,
+    "_load_in_4bit": true,
+    "llm_int8_threshold": 6.0,
+    "llm_int8_skip_modules": null,
+    "llm_int8_enable_fp32_cpu_offload": false,
+    "llm_int8_has_fp16_weight": false,
+    "bnb_4bit_quant_type": "fp4",
+    "bnb_4bit_use_double_quant": false,
+    "bnb_4bit_compute_dtype": "float16",
+    "bnb_4bit_quant_storage": "uint8",
+    "load_in_4bit": true,
+    "load_in_8bit": false
+  },
+  "gpu": "NVIDIA GeForce GTX TITAN X",
+  "template": "5a5561f4ea9576d49d8b81328d0c7c42353549a9d610e0855ff107bf9a04c1f8",
+  "after": {
+    "free": 5740101632,
+    "total": 12884639744,
+    "allocated": 6060909056,
+    "peak": 6178317312,
+    "reserved_peak": 6276775936
+  },
+  "layers": 224,
+  "devices": [
+    "cuda:0"
+  ],
+  "compute": [
+    "torch.float16"
+  ],
+  "commit": "7327bd9f6efbbe6101dc6cc4736302b3cbb6e425",
+  "end": "2026-12-28T11:19:57.367774+00:00",
+  "final": {
+    "free": 5441257472,
+    "total": 12884639744,
+    "allocated": 6069436416,
+    "peak": 6329539072,
+    "reserved_peak": 6448742400
+  },
+  "passed": true
+}

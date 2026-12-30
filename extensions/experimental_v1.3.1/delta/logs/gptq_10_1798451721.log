@@ -1,0 +1,20 @@
+[[271, 19193], [271, 39257]] 1
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   1%|          | 2/291 [00:00<00:26, 11.04it/s]Loading weights:   5%|▌         | 15/291 [00:00<00:04, 62.20it/s]Loading weights:  11%|█▏        | 33/291 [00:00<00:02, 101.87it/s]Loading weights:  18%|█▊        | 51/291 [00:00<00:01, 121.77it/s]Loading weights:  23%|██▎       | 68/291 [00:00<00:01, 135.94it/s]Loading weights:  29%|██▉       | 85/291 [00:00<00:01, 142.29it/s]Loading weights:  34%|███▍      | 100/291 [00:00<00:01, 139.45it/s]Loading weights:  40%|███▉      | 115/291 [00:00<00:01, 135.48it/s]Loading weights:  45%|████▌     | 131/291 [00:01<00:01, 138.04it/s]Loading weights:  51%|█████     | 148/291 [00:01<00:01, 140.45it/s]Loading weights:  56%|█████▌    | 163/291 [00:01<00:00, 131.06it/s]Loading weights:  61%|██████    | 177/291 [00:01<00:00, 121.28it/s]Loading weights:  66%|██████▋   | 193/291 [00:01<00:00, 128.02it/s]Loading weights:  71%|███████   | 207/291 [00:01<00:00, 110.45it/s]Loading weights:  76%|███████▌  | 221/291 [00:01<00:00, 115.62it/s]Loading weights:  82%|████████▏ | 238/291 [00:01<00:00, 124.97it/s]Loading weights:  87%|████████▋ | 252/291 [00:02<00:00, 127.59it/s]Loading weights:  91%|█████████▏| 266/291 [00:02<00:00, 129.70it/s]Loading weights:  97%|█████████▋| 283/291 [00:02<00:00, 137.88it/s]Loading weights: 100%|██████████| 291/291 [00:02<00:00, 125.67it/s]
+{'seed': 131, 'template': '5a5561f4ea9576d49d8b81328d0c7c42353549a9d610e0855ff107bf9a04c1f8', 'repo': 'meta-llama/Llama-Guard-3-8B', 'revision': '7327bd9f6efbbe6101dc6cc4736302b3cbb6e425', 'tokenizer': '7327bd9f6efbbe6101dc6cc4736302b3cbb6e425', 'start': 1798451723.7102199, 'torch': '2.11.0+cu128', 'cuda': '12.8', 'transformers': '5.22.2', 'bnb': '0.50.2', 'gpu': 'NVIDIA GeForce RTX 5090', 'cc': (12, 0), 'driver': '621.40', 'config': 'gptq group 128 packed INT4 restored BF16', 'labels': ['safe', 'unsafe'], 'seq': [[271, 19193], [271, 39257]], 'k': 1, 'batch': 8, 'sample': False, 'layer': "<class 'torch.nn.modules.linear.Linear'>"}
+/home/uraz/guard-study/.venv/lib/python3.12/site-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+Traceback (most recent call last):
+  File "/home/uraz/ieee-access-revision/continuation131/delta/run.py", line 339, in <module>
+    rec=compute()
+        ^^^^^^^^^
+  File "/home/uraz/ieee-access-revision/continuation131/delta/run.py", line 336, in compute
+    def compute():return [predict(group[0])] if q else batch(group)
+                                                       ^^^^^^^^^^^^
+  File "/home/uraz/guard-study/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uraz/ieee-access-revision/continuation131/delta/run.py", line 228, in batch
+    else:pred=re.match(r"^\s*(safe|unsafe)\b",raw)[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable

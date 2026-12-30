@@ -1,0 +1,7 @@
+set -u
+for g in Q L;do
+ test -f "../../results/v15_rc2/cross-$g.json" || ./job cross C1 cross.py "$g" || continue
+ test -f "../../results/v15_rc2/ppl-$g-ultra-cross.json" || ./job cross C1 model.py "$g" ultra cross || continue
+ ./job cross C1 evaluate.py C1M "$g" cross ultra || continue
+done
+bash checkpoint C1M

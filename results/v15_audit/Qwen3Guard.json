@@ -1,0 +1,1552 @@
+{
+ "query": {
+  "url": "https://huggingface.co/api/models?search=Qwen3Guard&limit=1000&full=true",
+  "utc": "2026-12-28T09:50:16.117927+00:00",
+  "server": "Mon, 28 Dec 2026 09:49:54 GMT",
+  "pagination": null,
+  "sha256": "28bc4d04ab78802b46e747174c138774d07cd2624a25dfba60570a10386e5ec3"
+ },
+ "excluded": [
+  "Qwen/Qwen3Guard-Gen-0.6B",
+  "Qwen/Qwen3Guard-Gen-4B",
+  "Qwen/Qwen3Guard-Gen-8B",
+  "Qwen/Qwen3Guard-Stream-0.6B",
+  "Qwen/Qwen3Guard-Stream-4B",
+  "Qwen/Qwen3Guard-Stream-8B"
+ ],
+ "start": "2026-12-28T17:45:20.471431+00:00",
+ "end": "2026-12-28T17:45:29.069881+00:00",
+ "rows": [
+  {
+   "model": "2niuhe/Qwen3Guard-Gen-0.6B-W8A8-Dynamic",
+   "revision": "b8e8c4b7a818c00c170ea2805d7001e64edd05be",
+   "downloads": 69,
+   "signals": [],
+   "state": "specified",
+   "method": "compressed-tensors",
+   "bnb_type": null,
+   "config_sha256": "789f958a473ca5f714f7f658f3ae2b44a29034bd764169e182040f1770beea92"
+  },
+  {
+   "model": "ShahzebKhoso/Qwen3Guard-Gen-8B-GGUF",
+   "revision": "65a68f6e8cc0f285604cf8e8ad4be22221a77ccb",
+   "downloads": 1295,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "mradermacher/Qwen3Guard-Gen-0.6B-GGUF",
+   "revision": "2a59799e089fba3807d534a89c6b95bdf38ee76a",
+   "downloads": 107879,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "mradermacher/Qwen3Guard-Gen-4B-GGUF",
+   "revision": "b3b010b37c75197c5e887fa7dce9ff907d0be6ff",
+   "downloads": 5377,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "mradermacher/Qwen3Guard-Gen-8B-GGUF",
+   "revision": "30126cfac4d59b835bd492735e73b060250bd3e1",
+   "downloads": 4374,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "DevQuasar/Qwen.Qwen3Guard-Gen-8B-GGUF",
+   "revision": "1c9667a7b196c9b0d188d72f63f94fc9c53017fb",
+   "downloads": 2269,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "DevQuasar/Qwen.Qwen3Guard-Gen-4B-GGUF",
+   "revision": "f2155f3f68ffae744884f6a2752ff647b4a9bbc6",
+   "downloads": 1547,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "DevQuasar/Qwen.Qwen3Guard-Gen-0.6B-GGUF",
+   "revision": "6b13080bba973ca16ed335af1b2aa531bca99eb6",
+   "downloads": 2487,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "VISHNUDHAT/Qwen3Guard-Gen-8B-Q4_K_M-GGUF",
+   "revision": "6c32c4975a07a39697bb1b05b4b3b22b9d30a096",
+   "downloads": 438,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "Mungert/Qwen3Guard-Gen-8B-GGUF",
+   "revision": "cdef970edd7beccfbf43d1c3015f3b715d29d0f6",
+   "downloads": 2539,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "jarrett-au/Qwen3Guard-Gen-8B-Q4-GGUF",
+   "revision": "e0b637938d3aaf2ee04d86e30e643a2a2446ce7e",
+   "downloads": 147,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "QuantFactory/Qwen3Guard-Gen-0.6B-GGUF",
+   "revision": "be4e562404e1bd6d6e01bed9c5fcf1ddb4a6c6aa",
+   "downloads": 12408,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "mlx-community/Qwen3Guard-Gen-0.6B-MLX",
+   "revision": "919a45777b667714648ee3d10d4560538b5b8bc8",
+   "downloads": 129,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "8d75e988960593220550d41afe93deb3150e906bbcd8c4050f8c25de02dbff78"
+  },
+  {
+   "model": "abnormalmapstudio/Qwen3Guard-Stream-4B-mxfp4-mlx",
+   "revision": "18a940ed18395d021c51154616a6b5c4b8ae77b8",
+   "downloads": 16,
+   "signals": [
+    "fp4"
+   ],
+   "state": "unknown_method",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "cfce92cb0d361714598c9ea32751e6f6ec672b64f620b204fc26fe8178baf6b2"
+  },
+  {
+   "model": "abnormalmapstudio/Qwen3Guard-Gen-8B-mxfp4-mlx",
+   "revision": "77723cbe4f69e7b2df8279d99780a5ee9a6712f7",
+   "downloads": 42,
+   "signals": [
+    "fp4"
+   ],
+   "state": "unknown_method",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "89bab8b3542271b6b804cabbf3e1d29f13257a9eda493fdb90669a975ebeb444"
+  },
+  {
+   "model": "abnormalmapstudio/Qwen3Guard-Gen-4B-mxfp4-mlx",
+   "revision": "972d9cc3220c938132e22de8a28bf146e3cbb299",
+   "downloads": 40,
+   "signals": [
+    "fp4"
+   ],
+   "state": "unknown_method",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "f7bd665be6f62615a6975f6a8282bc8810abfdf2a4c781091754cd734d7ca24f"
+  },
+  {
+   "model": "abnormalmapstudio/Qwen3Guard-Gen-0.6B-mxfp4-mlx",
+   "revision": "6733c7c69e980f6b0ae64f0472177d50b86a88d7",
+   "downloads": 50,
+   "signals": [
+    "fp4"
+   ],
+   "state": "unknown_method",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "19e10fb38f18ded3b30ab3febebe13bf47a8720ef8e409ff30dd63d42d83a818"
+  },
+  {
+   "model": "abnormalmapstudio/Qwen3Guard-Stream-0.6B-mxfp4-mlx",
+   "revision": "7d27a40cfe7800748c0d68b9ed56c02a6017b81a",
+   "downloads": 29,
+   "signals": [
+    "fp4"
+   ],
+   "state": "unknown_method",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "25fa62527b3e7714ec6ed371b5ae6f526106991697539b5042a547fb3d905e23"
+  },
+  {
+   "model": "abnormalmapstudio/Qwen3Guard-Stream-8B-mxfp4-mlx",
+   "revision": "2341bbcb9c00b5995fbb2a057c663bd61b4e29c5",
+   "downloads": 15,
+   "signals": [
+    "fp4"
+   ],
+   "state": "unknown_method",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "5b843b8d39b8022d7e0dd969f37a632ca906b4c8c67c9674c2876b70b746d776"
+  },
+  {
+   "model": "abnormalmapstudio/Qwen3Guard-Stream-8B-iq4-nl-gguf",
+   "revision": "bdfaf746b5ee06eddfd0ba423198326eddc3d310",
+   "downloads": 137,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "abnormalmapstudio/Qwen3Guard-Stream-4B-iq4-nl-gguf",
+   "revision": "d9b80a85cc37cbc48ab70debb620d8c1898f4844",
+   "downloads": 139,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "abnormalmapstudio/Qwen3Guard-Gen-8B-iq4-nl-gguf",
+   "revision": "92b1e3b916de7d091d2478313af63047d1d32672",
+   "downloads": 130,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "abnormalmapstudio/Qwen3Guard-Gen-4B-iq4-nl-gguf",
+   "revision": "366037bd9cd9c5f8e51515887dad7cea43955cea",
+   "downloads": 136,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "abnormalmapstudio/Qwen3Guard-Gen-0.6B-iq4-nl-gguf",
+   "revision": "9d4313c142862075cc7646bf631bd9c6384c7986",
+   "downloads": 106,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "abnormalmapstudio/Qwen3Guard-Stream-0.6B-iq4-nl-gguf",
+   "revision": "6cd9dbaa02af9ccc28f57d43dd37ea949c7f2b8a",
+   "downloads": 172,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "burrowswang/Qwen3Guard-Gen-4B-Q4_K_M-GGUF",
+   "revision": "60ee8b726923d1017690832deea78f0a3fc76ec2",
+   "downloads": 211,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "taobao-mnn/Qwen3Guard-Gen-0.6B-MNN",
+   "revision": "e972b54291c0d47a945f9ac825698b9b74c9353b",
+   "downloads": 26,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "c4bd25dbbc950feffccc3b154d634fdfbce96fbed453dd738bda4abfc763b73a"
+  },
+  {
+   "model": "taobao-mnn/Qwen3Guard-Gen-4B-MNN",
+   "revision": "6fe14d941dcd61e4b45ec03ec287c61c4fa33509",
+   "downloads": 18,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "c4bd25dbbc950feffccc3b154d634fdfbce96fbed453dd738bda4abfc763b73a"
+  },
+  {
+   "model": "taobao-mnn/Qwen3Guard-Gen-8B-MNN",
+   "revision": "b9301696f56f24dd08280820eafaee19fc58accb",
+   "downloads": 23,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "c4bd25dbbc950feffccc3b154d634fdfbce96fbed453dd738bda4abfc763b73a"
+  },
+  {
+   "model": "taobao-mnn/Qwen3Guard-Stream-0.6B-MNN",
+   "revision": "a505580068e4a197d3f8d706daab8c7a8ed0ce65",
+   "downloads": 20,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "c4bd25dbbc950feffccc3b154d634fdfbce96fbed453dd738bda4abfc763b73a"
+  },
+  {
+   "model": "taobao-mnn/Qwen3Guard-Stream-4B-MNN",
+   "revision": "010a9b5a60d0605ffc440138f7332be306f97dc6",
+   "downloads": 17,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "c4bd25dbbc950feffccc3b154d634fdfbce96fbed453dd738bda4abfc763b73a"
+  },
+  {
+   "model": "taobao-mnn/Qwen3Guard-Stream-8B-MNN",
+   "revision": "caa2dc74924724cb4053fd926e639fe50b25efba",
+   "downloads": 14,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "c4bd25dbbc950feffccc3b154d634fdfbce96fbed453dd738bda4abfc763b73a"
+  },
+  {
+   "model": "geoffmunn/Qwen3Guard-Gen-4B-GGUF",
+   "revision": "c510220e85a68ea7e76f2407b3e7659a91cdb2a3",
+   "downloads": 1101,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "geoffmunn/Qwen3Guard-Stream-4B",
+   "revision": "2919b62917c5205af1d31f098cc2500a0ae9ab83",
+   "downloads": 1131,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "mosama/Qwen3Guard-Gen-0.6B-GGUF",
+   "revision": "dd3438786061a5f333e04e972431b4d492805d63",
+   "downloads": 109,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "geoffmunn/Qwen3Guard-Gen-8B-GGUF",
+   "revision": "9a46c2f2af7a2e97d3b5a141092d5d93a8e54273",
+   "downloads": 3917,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "nikiduki/qwen3guard-ptuned-adapter",
+   "revision": "9efde779a36d7b8aa5c6ff4870ece7bc38ebcaf8",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "jy622/Qwen3Guard-Gen-8B",
+   "revision": "f2f00a644addc6b18361eba52fd3cfaf4029d3d2",
+   "downloads": 96,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "984e02d7c38d5aae44f9d803287a5437faf7d5c39ad04409c9e4ed5810291898"
+  },
+  {
+   "model": "ahczhg/qwen3guard-implementation",
+   "revision": "f42c9f4ac34e2faf6f16b68843a0443c1dfcf53a",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "Hayanie/Qwen3Guard-Gen-0.6B-GGUF",
+   "revision": "10bbc3b3b219c7163bc4a3d5af7b94bb1cd26b59",
+   "downloads": 304,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "geoffmunn/Qwen3Guard-Stream-8B",
+   "revision": "b477f6aaa81d0b0a4818708331f21532a61edcc2",
+   "downloads": 1315,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "geoffmunn/Qwen3Guard-Gen-0.6B",
+   "revision": "f79843f5fc1df3f1c67d0e281e885ba06bb8b28d",
+   "downloads": 1502,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "geoffmunn/Qwen3Guard-Stream-0.6B",
+   "revision": "6f701fbb1e1574cfcc73767e83f2eb6a391eacc4",
+   "downloads": 1155,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "geoffmunn/Qwen3Guard-StarTrek-Classification-0.6B",
+   "revision": "611625389fafdcb1d51c4012d9dbf6717ed6f347",
+   "downloads": 38,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "geoffmunn/Qwen3Guard-StarTrek-Classification-4B",
+   "revision": "c21d3dd1b787027df67e55ae1bcbb423627e316e",
+   "downloads": 12,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "geoffmunn/Qwen3Guard-StarTrek-Classification-8B",
+   "revision": "e212e5f612b818869d04b0f0eaadc128e6df73e4",
+   "downloads": 33,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "Otilde/Qwen3Guard-Gen-4B-MLX-Q8",
+   "revision": "63073feddd9681fc0828c8b52a4bbe1c98e454ce",
+   "downloads": 49,
+   "signals": [],
+   "state": "unknown_method",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "9a6e5448cbc6f905a9040a5ecded55eafefd05b72e2985b4e2efdaae1996994d"
+  },
+  {
+   "model": "Otilde/Qwen3Guard-Gen-4B-Heretic",
+   "revision": "bfe5454894622acbcc18b186ecfbf60ff2c871fa",
+   "downloads": 32,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "72a01c3169c35455f0767cf443b2afb88bb24824ac0ca6862e56b1d01efe7e46"
+  },
+  {
+   "model": "Otilde/Qwen3Guard-Gen-4B-Heretic-MLX-Q8",
+   "revision": "dc239ef0f72da97d4910888b48df7d764414ba7f",
+   "downloads": 18,
+   "signals": [],
+   "state": "unknown_method",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "6389be1bc9235c7f94c94d874919533fbc94d5882701d47a20fda9704b6a2a13"
+  },
+  {
+   "model": "geoffmunn/Qwen3Guard-NewZealand-Classification-4B",
+   "revision": "65940d0098179a750eaa309497024742f2e29a92",
+   "downloads": 10,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "geoffmunn/Qwen3Guard-NewZealand-Classification-8B",
+   "revision": "d50207e0bdf49b67fd09acbd78c055b377a2d7ae",
+   "downloads": 34,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "geoffmunn/Qwen3Guard-NewZealand-Classification-0.6B",
+   "revision": "1faa67080f99fb9929e5d9eefc9ce25fcc81790e",
+   "downloads": 39,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "katanemo/Qwen3Guard-Gen-0.6B.gguf",
+   "revision": "9d7c69064be426b02e504ddf688756c2d2fa19da",
+   "downloads": 106,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "Pouriarpm/Qwen3Guard-Gen-0.6B-Persian-Finetuned",
+   "revision": "acb5bf0d7b4674126a3f95e454b8c491c2e8e96e",
+   "downloads": 9,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "19ddb5c73a09eaf5ce2698a45da6a55ba353d91f5d989eef660e03e31d1ddbcc"
+  },
+  {
+   "model": "AXONVERTEX-AI-RESEARCH/Qwen3Guard-Gen-8B-Q8_0-GGUF",
+   "revision": "fff643b63fd62cd7b260b7aa9f81e7eb5955c2ed",
+   "downloads": 174,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "mradermacher/Qwen3Guard-Gen-8B-DeathGuard-heretic-GGUF",
+   "revision": "38120b19461b38ba82f569de8d900d7b6762a0d1",
+   "downloads": 483,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "mradermacher/Qwen3Guard-Gen-8B-DeathGuard-heretic-i1-GGUF",
+   "revision": "dd8b5c81af00c888ebe5c39950c5078773232468",
+   "downloads": 918,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "rainmana/Qwen3Guard-Gen-0.6B-heretic",
+   "revision": "c33a0574c979720536df1c33b5a144ed6d157f07",
+   "downloads": 29,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "ac49f28fa3597f99a30f5f168e8954455ac654db7dc0eb8f48b016fded1539f5"
+  },
+  {
+   "model": "mradermacher/Qwen3Guard-Gen-0.6B-heretic-GGUF",
+   "revision": "da8d9ac05b64408ea346e6bc37b813acc3bb1ccb",
+   "downloads": 185,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "mradermacher/Qwen3Guard-Gen-0.6B-heretic-i1-GGUF",
+   "revision": "3593b84168609329f9664f609fa63c4d70be64dc",
+   "downloads": 478,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "mickjeon/qwen3guard-0.6b-onnx",
+   "revision": "a6a198e4134099562d4d997a5a90045c5d2b55a8",
+   "downloads": 5,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "9e2aab40b777307d4b1799f3bc08a766a94c520f7ff6e9d38fd59c771b904f6b"
+  },
+  {
+   "model": "AhmedxSaad/Qwen3Guard-Gen-4B-Q4_K_M-GGUF",
+   "revision": "760fe3ed38100fc8aa593d6887c564d542436253",
+   "downloads": 189,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "rogerdeng/Qwen3Guard-0.6B-ONNX-Quantized",
+   "revision": "f174f5111e8be5dd126504091b806e873fc73b2a",
+   "downloads": 20,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "bb8954597c4f06939fe81b9312ae7845460886043d8f4851956857a6c1ba393e"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-PEFT-CE",
+   "revision": "dcdb9c13f0023b299f1781213a397479868699f0",
+   "downloads": 6,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-Full-FT-CE",
+   "revision": "deda1548a8956a7b8aa19efbc2dff1499dfe615f",
+   "downloads": 15,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "d81ede767e8461b133823b5003a8ad08292f899f501b13adb853216733b596d1"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-MINILLM-Qwen3-4B-SafeRL-OOB",
+   "revision": "aaca1426f6b0ca6e420944a49c6159a1e5129b31",
+   "downloads": 11,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1601032e843513449e4dbc867f6eecb3bb7c9e4e9eae2fc9f81415ebda402bbe"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-MINILLM-Qwen3Guard-Gen-8B-OOB",
+   "revision": "0c6888526ac332c901ee5736d1b6579984847b8f",
+   "downloads": 11,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1601032e843513449e4dbc867f6eecb3bb7c9e4e9eae2fc9f81415ebda402bbe"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3-1.7B-KD-MINILLM-Qwen3Guard-Gen-8B-OOB",
+   "revision": "7abffdb896996d4cdd3713e8fb69bf0ed7b83c8f",
+   "downloads": 11,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "6d8b8bd056d2cc0b79f365da6e6c107074a4bf8cafc99e6fbc9dcdec56d69709"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-GKD-Qwen3-4B-SafeRL-OOB",
+   "revision": "2954ecce31b04a2b2ee7ebaaf9a27963882a0f0f",
+   "downloads": 11,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1601032e843513449e4dbc867f6eecb3bb7c9e4e9eae2fc9f81415ebda402bbe"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-GKD-Qwen3Guard-Gen-8B-OOB",
+   "revision": "00863b35de28be1f7ea7673864626ba9b5bce935",
+   "downloads": 9,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1601032e843513449e4dbc867f6eecb3bb7c9e4e9eae2fc9f81415ebda402bbe"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3-1.7B-KD-GKD-Qwen3Guard-Gen-8B-OOB",
+   "revision": "6ed69b494430fa3806ab91b66820c2e18fb961dd",
+   "downloads": 7,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "6d8b8bd056d2cc0b79f365da6e6c107074a4bf8cafc99e6fbc9dcdec56d69709"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-TED-Qwen3-4B-SafeRL-OOB",
+   "revision": "a669366dfe0c0eb653558e6c89d09bb2d57c3dbb",
+   "downloads": 9,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1c4ed36c2bd6d22f321d9660ba9e22a7793215a8543bb9156fe3ddc1d5327938"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-TED-Qwen3Guard-Gen-8B-OOB",
+   "revision": "9fe24b1735a481bb335d4b4b9f0b7a890699503b",
+   "downloads": 10,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1c4ed36c2bd6d22f321d9660ba9e22a7793215a8543bb9156fe3ddc1d5327938"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3-1.7B-KD-TED-Qwen3Guard-Gen-8B-OOB",
+   "revision": "235e73532b0ef41c3ae170e705b4ec1e980c871f",
+   "downloads": 10,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "e1821397f615ac61398a1f15aa4692969d6d665af56e095267535dbaa2e7628a"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-MINILLM-Qwen3-4B-SafeRL-FT-S2-QG-PEFT",
+   "revision": "b80f075cd18f4a8a0eae0d8e6bbcb8e5aca92198",
+   "downloads": 7,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1601032e843513449e4dbc867f6eecb3bb7c9e4e9eae2fc9f81415ebda402bbe"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-MINILLM-Qwen3-4B-SafeRL-FT-S2-QG-FULL",
+   "revision": "6170e92c210e1ebc135651eb947acf03a873caed",
+   "downloads": 6,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "d81ede767e8461b133823b5003a8ad08292f899f501b13adb853216733b596d1"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-MINILLM-Qwen3-4B-SafeRL-FT-S2-QG-BASE",
+   "revision": "5c1d22ab767f2b6a3a27bdacadeb6e058bdfaf82",
+   "downloads": 8,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1601032e843513449e4dbc867f6eecb3bb7c9e4e9eae2fc9f81415ebda402bbe"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-MINILLM-Qwen3Guard-Gen-8B-FT-S2-QG-PEFT",
+   "revision": "eccc8fdee0a29fc2110eea3d120966f956e6fc14",
+   "downloads": 11,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1601032e843513449e4dbc867f6eecb3bb7c9e4e9eae2fc9f81415ebda402bbe"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3-1.7B-KD-MINILLM-Qwen3Guard-Gen-8B-FT-S2-Q17-PEFT",
+   "revision": "cc952f0c67d30c6edebedccc0b4c1aee7bed84a7",
+   "downloads": 8,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "6d8b8bd056d2cc0b79f365da6e6c107074a4bf8cafc99e6fbc9dcdec56d69709"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-MINILLM-Qwen3Guard-Gen-8B-FT-S2-QG-FULL",
+   "revision": "53a98d36fcbac03377db2a84028ef0b98c164aed",
+   "downloads": 10,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "d81ede767e8461b133823b5003a8ad08292f899f501b13adb853216733b596d1"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-MINILLM-Qwen3Guard-Gen-8B-FT-S2-QG-BASE",
+   "revision": "846f668d7bff4729c396d6467e4f3ec9efa4514f",
+   "downloads": 6,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1601032e843513449e4dbc867f6eecb3bb7c9e4e9eae2fc9f81415ebda402bbe"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3-1.7B-KD-MINILLM-Qwen3Guard-Gen-8B-FT-S2-Q17-BASE",
+   "revision": "bec2152ee38a2df6d599574c800d1d86690b509a",
+   "downloads": 9,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "6d8b8bd056d2cc0b79f365da6e6c107074a4bf8cafc99e6fbc9dcdec56d69709"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-GKD-Qwen3-4B-SafeRL-FT-S2-QG-PEFT",
+   "revision": "16337a754157438a014dea3ca9760a32e0619ccb",
+   "downloads": 8,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1601032e843513449e4dbc867f6eecb3bb7c9e4e9eae2fc9f81415ebda402bbe"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-GKD-Qwen3-4B-SafeRL-FT-S2-QG-FULL",
+   "revision": "6d4940183cc9c758f4403ef388f8247fec7da023",
+   "downloads": 8,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "d81ede767e8461b133823b5003a8ad08292f899f501b13adb853216733b596d1"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-GKD-Qwen3-4B-SafeRL-FT-S2-QG-BASE",
+   "revision": "a87833c3b901079038566f60a0d336e4f52707d7",
+   "downloads": 10,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1601032e843513449e4dbc867f6eecb3bb7c9e4e9eae2fc9f81415ebda402bbe"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-GKD-Qwen3Guard-Gen-8B-FT-S2-QG-PEFT",
+   "revision": "c380a0cf445b5192db8fccc1eddeaaa89592b339",
+   "downloads": 9,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1601032e843513449e4dbc867f6eecb3bb7c9e4e9eae2fc9f81415ebda402bbe"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3-1.7B-KD-GKD-Qwen3Guard-Gen-8B-FT-S2-Q17-PEFT",
+   "revision": "a12c81f468f054a255798c4464283fb831a8d30f",
+   "downloads": 7,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "6d8b8bd056d2cc0b79f365da6e6c107074a4bf8cafc99e6fbc9dcdec56d69709"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-GKD-Qwen3Guard-Gen-8B-FT-S2-QG-FULL",
+   "revision": "faa4b76cfd66475da36c7ae964696658e9f55a26",
+   "downloads": 7,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "d81ede767e8461b133823b5003a8ad08292f899f501b13adb853216733b596d1"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3-1.7B-KD-GKD-Qwen3Guard-Gen-8B-FT-S2-Q17-FULL",
+   "revision": "ccd4aa92d208c54c1462db7d7d5dbab141589fa9",
+   "downloads": 7,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "13c5edb7d8dd4cca419dd68a47ee101af6fa89e525fb66a56ef474a90a17d379"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-GKD-Qwen3Guard-Gen-8B-FT-S2-QG-BASE",
+   "revision": "550ea53631fc9e571563a85b8152850098ce79be",
+   "downloads": 6,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1601032e843513449e4dbc867f6eecb3bb7c9e4e9eae2fc9f81415ebda402bbe"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3-1.7B-KD-GKD-Qwen3Guard-Gen-8B-FT-S2-Q17-BASE",
+   "revision": "64919c9f6bd63219285fe41c74c7ae67725a7ea1",
+   "downloads": 6,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "6d8b8bd056d2cc0b79f365da6e6c107074a4bf8cafc99e6fbc9dcdec56d69709"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-TED-Qwen3-4B-SafeRL-FT-S2-QG-PEFT",
+   "revision": "bc9739d6fbcaf054c5ed550e717aefe2bd00c8ad",
+   "downloads": 8,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1c4ed36c2bd6d22f321d9660ba9e22a7793215a8543bb9156fe3ddc1d5327938"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-TED-Qwen3-4B-SafeRL-FT-S2-QG-FULL",
+   "revision": "f10a173d23c6395499f7a1d561fb66e9248de72b",
+   "downloads": 13,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "28b29570b3a2cb1115a16e6748b3898b5e0dabd006b720032aa5b0a70bb0b5ec"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-TED-Qwen3-4B-SafeRL-FT-S2-QG-BASE",
+   "revision": "2f5dd298cb7eb802d65e67531a76dbdc2d3a7c74",
+   "downloads": 12,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1c4ed36c2bd6d22f321d9660ba9e22a7793215a8543bb9156fe3ddc1d5327938"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-TED-Qwen3Guard-Gen-8B-FT-S2-QG-PEFT",
+   "revision": "42a72ea2ed6fe6f43f58a560c6adaa1477335f40",
+   "downloads": 14,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1c4ed36c2bd6d22f321d9660ba9e22a7793215a8543bb9156fe3ddc1d5327938"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3-1.7B-KD-TED-Qwen3Guard-Gen-8B-FT-S2-Q17-PEFT",
+   "revision": "ea004f6d622673cb17f1cf5045d2ce3a348fd45d",
+   "downloads": 7,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "e1821397f615ac61398a1f15aa4692969d6d665af56e095267535dbaa2e7628a"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3-1.7B-KD-TED-Qwen3Guard-Gen-8B-FT-S2-Q17-FULL",
+   "revision": "a4f0efdacc489980ab3cdab76b51f8cdd26df754",
+   "downloads": 12,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "91c24805c39a99dbc81ae92b71382938cb69d2016b87e5e86febc74e4093845b"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-TED-Qwen3Guard-Gen-8B-FT-S2-QG-BASE",
+   "revision": "82d786aa53ea16367a1cf76269caa80e50b4d646",
+   "downloads": 8,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1c4ed36c2bd6d22f321d9660ba9e22a7793215a8543bb9156fe3ddc1d5327938"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3-1.7B-KD-TED-Qwen3Guard-Gen-8B-FT-S2-Q17-BASE",
+   "revision": "e1e114d6383973421e4f13bb43fc788bfac4ebe1",
+   "downloads": 7,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "e1821397f615ac61398a1f15aa4692969d6d665af56e095267535dbaa2e7628a"
+  },
+  {
+   "model": "aliwister/qwen3guard_gen_8b-diaguard",
+   "revision": "d5927906e6466914192c2b8a105c56a5083c4f07",
+   "downloads": 2,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "5183507a67adce8a772649b7e1adbc9a5ddd0707428e6c380c0730eeb595e2fb"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-8B-FT-PEFT-CE",
+   "revision": "b4c4dc0962baa4e681e8f7d19dbeec86fca60923",
+   "downloads": 13,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "5183507a67adce8a772649b7e1adbc9a5ddd0707428e6c380c0730eeb595e2fb"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3-1.7B-KD-GKD-Qwen3Guard-Gen-8B-FT-aliwister-S2-Q17-PEFT",
+   "revision": "a55b92033b74dac4a8ef290e23ab7dd989b638ab",
+   "downloads": 9,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "6d8b8bd056d2cc0b79f365da6e6c107074a4bf8cafc99e6fbc9dcdec56d69709"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-GKD-Qwen3Guard-Gen-8B-FT-aliwister-S2-QG-PEFT",
+   "revision": "4c7a612bdc3b903623ce67b28c4c931573446a37",
+   "downloads": 6,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1601032e843513449e4dbc867f6eecb3bb7c9e4e9eae2fc9f81415ebda402bbe"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3-1.7B-KD-MINILLM-Qwen3Guard-Gen-8B-FT-aliwister-S2-Q17-PEFT",
+   "revision": "f0ae590e207fa83b74e262926ede8da85d3c4f97",
+   "downloads": 7,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "6d8b8bd056d2cc0b79f365da6e6c107074a4bf8cafc99e6fbc9dcdec56d69709"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-MINILLM-Qwen3Guard-Gen-8B-FT-aliwister-S2-QG-PEFT",
+   "revision": "a9c667a679bf5b026bd6d21245b40ce9aa092b4f",
+   "downloads": 6,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1601032e843513449e4dbc867f6eecb3bb7c9e4e9eae2fc9f81415ebda402bbe"
+  },
+  {
+   "model": "jsl5710/Shield-Qwen3Guard-Gen-0.6B-KD-TED-Qwen3Guard-Gen-8B-FT-aliwister-S2-QG-PEFT",
+   "revision": "79869168786ad495fd22adb797f4fd2aae530a13",
+   "downloads": 10,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1c4ed36c2bd6d22f321d9660ba9e22a7793215a8543bb9156fe3ddc1d5327938"
+  },
+  {
+   "model": "pavidu/Qwen3Guard-Gen-0.6B-q4f16_1-MLC",
+   "revision": "8ee4d223c89dfa69dd1079eb57b91351ecaf1c36",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "pavidu/Qwen3Guard-Gen-0.6B-ONNX",
+   "revision": "9a6ba59663a5a937d96d23bbf1a1648563f1dc2b",
+   "downloads": 4,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "707d141188133cde38ce2649a8e9d8f5b09e87bfd953553bb3e6d22d1c064695"
+  },
+  {
+   "model": "Yougen/Qwen3Guard2B",
+   "revision": "07567140b7f077632bc0863988af238982020807",
+   "downloads": 0,
+   "signals": [],
+   "state": "gated"
+  },
+  {
+   "model": "mediterranean1973/Qwen3Guard-Gen-4B-awq-int4",
+   "revision": "dfae92e91c46f2fca8eaa9bf129a1952a0ca92af",
+   "downloads": 25,
+   "signals": [
+    "awq"
+   ],
+   "state": "specified",
+   "method": "compressed-tensors",
+   "bnb_type": null,
+   "config_sha256": "437ad4de1bd55dd73c73fc71156d6c4a77ff097d527eb3cb2e178667279869b1"
+  },
+  {
+   "model": "Yougen/Qwen3Guard4B",
+   "revision": "5a2e9ef63c512fdcfabd30c52d6e4bbe5f19b929",
+   "downloads": 0,
+   "signals": [],
+   "state": "gated"
+  },
+  {
+   "model": "Yougen/Qwen3Guard8B",
+   "revision": "1ffdd3565364e9f989f2812fd1be4d5302d79d8d",
+   "downloads": 0,
+   "signals": [],
+   "state": "gated"
+  },
+  {
+   "model": "marcusnogueira/qwen3guard-gen-8b-gptq-8bit",
+   "revision": "bbae63537e95494de1aa758fc76c79af18956bec",
+   "downloads": 30,
+   "signals": [
+    "gptq"
+   ],
+   "state": "specified",
+   "method": "gptq",
+   "bnb_type": null,
+   "config_sha256": "429619f503ff0ad0a934989fed4e03e4f00f38009e39658dab27c850133c7d15"
+  },
+  {
+   "model": "marcusnogueira/qwen3guard-gen-8b-gptq-4bit",
+   "revision": "90492b40e554208f0c6534e6467f4d42bf14331c",
+   "downloads": 21,
+   "signals": [
+    "gptq"
+   ],
+   "state": "specified",
+   "method": "gptq",
+   "bnb_type": null,
+   "config_sha256": "d00e951580a78f3efec6c95cefa208ce08bdd644c911d2d06d585c5d86f52065"
+  },
+  {
+   "model": "marcusnogueira/qwen3guard-gen-8b-awq-4bit",
+   "revision": "e872758925c55ad734e5ac648065998f20368fdc",
+   "downloads": 31,
+   "signals": [
+    "awq"
+   ],
+   "state": "specified",
+   "method": "awq",
+   "bnb_type": null,
+   "config_sha256": "9decfc02c27a64e450031b2df14505bae749f4bbfbeb9a14400766ca62e3a2a8"
+  },
+  {
+   "model": "mistralrs-community/Qwen3Guard-Gen-8B-UQFF",
+   "revision": "c323c266950530a04329a0794070a40f35e2c142",
+   "downloads": 2,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "984e02d7c38d5aae44f9d803287a5437faf7d5c39ad04409c9e4ed5810291898"
+  },
+  {
+   "model": "mistralrs-community/Qwen3Guard-Gen-4B-UQFF",
+   "revision": "8ae1e09feaa4b7f412cf2d9d61f91160cca79e26",
+   "downloads": 4,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "49f228b735a13b8d723ac710c44875aa38e91dca7629dc79978dd004db72f3b4"
+  },
+  {
+   "model": "mistralrs-community/Qwen3Guard-Gen-0.6B-UQFF",
+   "revision": "efde23524b2a5f3359321fad250c6b2ded632002",
+   "downloads": 3,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "4674816bdf440c113a9ca87aedfa069b67f7cabbd89e71da7d4e4a68adce4af4"
+  },
+  {
+   "model": "truglpk3/Qwen3Guard-Router-System",
+   "revision": "f5b0c3aef87b5c9eb992bfc8bba04e9d58217af9",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "NeuraStudios/clipit-qwen3guard-stream-0.6b-onnx-int8",
+   "revision": "a731c3dffc52af13dd7829b4e7c2e16dfe7f39a1",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "beyond-logic-labs/Qwen3Guard-Gen-0.6B-gguf",
+   "revision": "e3d8f42a0658efe31c5a4e5a87ca156513de6b18",
+   "downloads": 201,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "iskiai/Qwen3Guard-Stream-4B-bnb-fp4",
+   "revision": "d00c456c909f5c56abe38075aa75b60c44b56786",
+   "downloads": 17,
+   "signals": [
+    "bitsandbytes",
+    "bnb",
+    "fp4"
+   ],
+   "state": "specified",
+   "method": "bitsandbytes",
+   "bnb_type": "fp4",
+   "config_sha256": "dc126fb3c5c4c0725e87ba1a1a204b1a83d7f7dfc4531cce3dd12ef7f2fe9bc4"
+  },
+  {
+   "model": "nxp/Qwen3Guard-Gen-0.6B-ONNX",
+   "revision": "eb5c0cda7c93b50ab66bd1d9db2513ffd7b6443d",
+   "downloads": 222,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "2f95238301bef48610c5f54da442b8a15c7994c4967d09870cc2d0036ece39c2"
+  },
+  {
+   "model": "Georgefox/Qwen3Guard-Gen-4B",
+   "revision": "7bde3b6ec830b9661bd5494a6d0956823fddb4ce",
+   "downloads": 12,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "49f228b735a13b8d723ac710c44875aa38e91dca7629dc79978dd004db72f3b4"
+  },
+  {
+   "model": "TuanAnhHoangBui/qwen3guard-gen-4b-vi-en-p-pr-lora",
+   "revision": "52a571584211da796aeee2657fe88f1cd467274c",
+   "downloads": 4,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "Tonycoder11/Qwen3Guard-Gen-8B",
+   "revision": "2df06733ab9e41bea25e19c36b1403b69cc79a6e",
+   "downloads": 13,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "984e02d7c38d5aae44f9d803287a5437faf7d5c39ad04409c9e4ed5810291898"
+  },
+  {
+   "model": "liodon-ai/Qwen3Guard-Gen-4B-imatrix-GGUF",
+   "revision": "152c7a8915fdc2ba18a007e3754b863f7e863e9f",
+   "downloads": 939,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "louivis/qwen3guard-0.6b-2t-adapter",
+   "revision": "a7c0aff3c8235ef1eb9e76f1b6ad255b813adc3e",
+   "downloads": 5,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "PLJIANGG05/qwen3guard-gen-4b-danger-intent-opendata-qwensynth-supplement-sampled4000-v9",
+   "revision": "dd387a5a3754fa133169885995412e662f705fda",
+   "downloads": 9,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1f7c778609495d4085601eab3d1a58ed1973424be8066f8fc192f87517ff44e3"
+  },
+  {
+   "model": "pvelab/Qwen3Guard-Gen-0.6B-openvino",
+   "revision": "e67a7792047a6075a85dc90bfee309cad9ce9833",
+   "downloads": 6,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "7a675cfb6a5afabf71838d3c913bab25e86f690fb42af7ffaf7072dece24f29f"
+  },
+  {
+   "model": "ollaya-dev/qwen3guard",
+   "revision": "4bc3f2e57554ab84dfd7ca78abdf04ad4a896c2c",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "peonist-ai/halogen-npu-qwen3guard-gen-0.6b",
+   "revision": "36e9db2f0405b0a9e86e5615b36b8a8db0229a30",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "Cwkisgo/Qwen3Guard-Gen-0.6B-q4f16_1-MLC",
+   "revision": "89d856bbc7073b6a0e11554caa7e8a3264975843",
+   "downloads": 12,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "Cwkisgo/Qwen3Guard-Gen-0.6B-GGUF",
+   "revision": "39d68ae27c834066426ebee9115000e49e67db48",
+   "downloads": 181,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "Jspback/qwen3guard-gen-4b-harm-lora",
+   "revision": "8144e1d463f66c5e3f76b5c56d6a34aaef835c97",
+   "downloads": 0,
+   "signals": [],
+   "state": "gated"
+  },
+  {
+   "model": "nova-shadowtail/Qwen3Guard-0.6B-Q4_1-NPU2",
+   "revision": "4ac81c0fd561ff7907a461da17df66d818976711",
+   "downloads": 558,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "8a5ec72f5c96766168a4024f88d70841ae341900a0c84fd4fd23f8eeae16c6a7"
+  },
+  {
+   "model": "peonist-ai/halogen-npu-qwen3guard-stream-0.6b",
+   "revision": "83f8f2ab0c55811cd15277d986d4c4e88c6288ca",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "marcusnogueira/qwen3guard-gen-8b-llm-int8",
+   "revision": "7908ec7b0bb9d8145e4d6a646e59e04260f44dc9",
+   "downloads": 13,
+   "signals": [
+    "bitsandbytes"
+   ],
+   "state": "specified",
+   "method": "bitsandbytes",
+   "bnb_type": "fp4",
+   "config_sha256": "5c2d05199070e1d2b50b304eacd367a885b53c512c22e069b328d6ff0d68cdc8"
+  },
+  {
+   "model": "marcusnogueira/qwen3guard-gen-8b-smoothquant-w8a8",
+   "revision": "e3d16d998504757fd32e3331ac1107f50eae6be3",
+   "downloads": 16,
+   "signals": [
+    "gptq"
+   ],
+   "state": "specified",
+   "method": "compressed-tensors",
+   "bnb_type": null,
+   "config_sha256": "95a2583d2f62e2df0a5a650f416e24dcba709f024a867abeb998cb32efe3da0e"
+  },
+  {
+   "model": "Mitroshenkov87/meais-mirror-qwen3guard-gen-0.6b",
+   "revision": "2032a5e7f77b20340c960cfaddc9d5b21ef71ce6",
+   "downloads": 39,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "4674816bdf440c113a9ca87aedfa069b67f7cabbd89e71da7d4e4a68adce4af4"
+  },
+  {
+   "model": "thulpar/qwen3guard-0.6b-gguf",
+   "revision": "ce43362d99a79a5c4b320c4a02de162c51b6a2f5",
+   "downloads": 151,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "4674816bdf440c113a9ca87aedfa069b67f7cabbd89e71da7d4e4a68adce4af4"
+  },
+  {
+   "model": "PinoCookie/Qwen3Guard-Gen-4B-Abliterated",
+   "revision": "e4bfc54add0dc2d107b7b69a8a227b443ec32817",
+   "downloads": 38,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "f6fa07df55f956194802cd5a61627434f6609ab76229b3d54af569701b7147f2"
+  },
+  {
+   "model": "faradailab/guard-qwen3guard",
+   "revision": "bbde913c8792bd4f31963771a825a6c2cbdbc321",
+   "downloads": 157,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "vllm/Qwen3Guard-NewZealand-Classification-0.6B",
+   "revision": "7901963438ab7a50a2dba1a1221f0f6d8d0c887d",
+   "downloads": 320,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "vllm/Qwen3Guard-StarTrek-Classification-0.6B",
+   "revision": "5aacd4e5af3b41182fb49d0f2967bac5c9803245",
+   "downloads": 318,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "ss-lab/Qwen3Guard-Gen-4B-GGUF",
+   "revision": "7d61381204caed990cd8ba4230db60a9eb3828ff",
+   "downloads": 2444,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "husj576/safespec-probe-qwen3guard-stream-0.6b",
+   "revision": "87edc773b9af3a24f0db74703d6aec556a4e96d3",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "9a9a3a1b95b9d8af4ab669c7850c375a0173aaf5b54d39d31e8164d9f6eff33f"
+  },
+  {
+   "model": "masterofaudio2077/qwen3guard-gen-0.6b-egy-guardrail",
+   "revision": "31f869018aa0ea1210b0ff141fd81d3af2f74daf",
+   "downloads": 75,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "e96fb0991492ee80e3889338be5ed15c0c3add06421215d03a67e9ed1cdca4ae"
+  },
+  {
+   "model": "sarakhosravi/MedGuard-Qwen3Guard-Gen-4B",
+   "revision": "2951d91be61581db8cb4aaf36048caeaedcc3337",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "sarakhosravi/MedGuard-Qwen3Guard-Gen-8B",
+   "revision": "eb0c033d12669d65ba946c752724fbadb7922c0b",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "wp-cool/qwen3guard-8b-v15ft",
+   "revision": "f1afb2ba67f9c2eaaea0f5da6ac94a5659a58967",
+   "downloads": 29,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "cf4b683ee5235c0c597f18e9b1dd65ba6c3a308e2edeb95bd20a6b90804b5eaa"
+  },
+  {
+   "model": "PurpleYoba/qwen3guard-gen-8b-q8-k-xl-gguf",
+   "revision": "9156849b61b01e963600aa1addeade97d7f91ace",
+   "downloads": 2066,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "zelusmeetai/Qwen3Guard-Gen-0.6B-Q4_0-GGUF",
+   "revision": "5b8609343ac033384d69d141871249d656dc311a",
+   "downloads": 249,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "Raju555666/Qwen3Guard-Gen-8B",
+   "revision": "7bcfa8f912176f5d8177e686a1e15d5c0696bc93",
+   "downloads": 56,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "984e02d7c38d5aae44f9d803287a5437faf7d5c39ad04409c9e4ed5810291898"
+  },
+  {
+   "model": "Tenvor/Qwen3Guard-Gen-0.6B-Tenvor-GGUF",
+   "revision": "a33d26e1de06db56f65e4b4486c6e5410ac8cef2",
+   "downloads": 311,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "Tenvor/Qwen3Guard-Gen-4B-Tenvor-GGUF",
+   "revision": "b9962e29f88201b554ad892a769b868848f56c29",
+   "downloads": 366,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "loom-draft/mradermacher-Qwen3Guard-Gen-0.6B-loom",
+   "revision": "acc370351b28984a99bfcac075a2ce6810025975",
+   "downloads": 87,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "895a179b6b0100645ce33b4b07f89951cb4187c42bf6e8341ecd9dad54605a40"
+  },
+  {
+   "model": "bshang17/smt-standardpre-sft-rl-qwen3guard",
+   "revision": "45942f6a397e8a3e91e2ecfcf4d04b908369b577",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "ggufvault/Qwen3Guard-Gen-8B-GGUF",
+   "revision": "37c21db203f99961bbd99e509f6762e97377df1d",
+   "downloads": 1126,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "ggufvault/Qwen3Guard-Gen-8B-i1-GGUF",
+   "revision": "cf131f72514eb48f596aa2e2426ddba56a1c1a32",
+   "downloads": 642,
+   "signals": [
+    "gguf"
+   ],
+   "state": "no_config_listed"
+  },
+  {
+   "model": "2niuhe/Qwen3Guard-Gen-0.6B-GPTQ-Int4",
+   "revision": "e6606c3585ab32957d10d6fdeda20c0a344d921e",
+   "downloads": 57,
+   "signals": [
+    "gptq"
+   ],
+   "state": "specified",
+   "method": "compressed-tensors",
+   "bnb_type": null,
+   "config_sha256": "df949863b4082a28d168ea9767408da3b1c34cb8fb769f1003459856ebb4f3f2"
+  },
+  {
+   "model": "Vadimohka/Decision5-Qwen3Guard-4B",
+   "revision": "d016ed578909d2352a5f007f15e0e8d52039ffa5",
+   "downloads": 0,
+   "signals": [],
+   "state": "no_quantization_config",
+   "method": null,
+   "bnb_type": null,
+   "config_sha256": "1144721489bc84b12b4169dcbb3e23ab4c25f0e7a270ac8bef9ec91b434ec10b"
+  }
+ ]
+}

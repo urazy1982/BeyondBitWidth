@@ -1,0 +1,83 @@
+[[271, 19193], [271, 39257]] 1
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:00<02:08,  2.26it/s]Loading weights:   1%|          | 2/291 [00:00<02:09,  2.23it/s]Loading weights:   1%|▏         | 4/291 [00:01<01:02,  4.57it/s]Loading weights:   2%|▏         | 5/291 [00:01<00:52,  5.42it/s]Loading weights:   3%|▎         | 8/291 [00:01<00:28, 10.03it/s]Loading weights:   4%|▍         | 13/291 [00:01<00:17, 16.05it/s]Loading weights:   5%|▌         | 15/291 [00:01<00:20, 13.52it/s]Loading weights:   8%|▊         | 22/291 [00:01<00:12, 21.35it/s]Loading weights:   9%|▊         | 25/291 [00:02<00:13, 19.22it/s]Loading weights:  11%|█         | 31/291 [00:02<00:11, 23.41it/s]Loading weights:  12%|█▏        | 34/291 [00:02<00:12, 20.51it/s]Loading weights:  14%|█▎        | 40/291 [00:02<00:10, 23.60it/s]Loading weights:  15%|█▍        | 43/291 [00:02<00:12, 20.22it/s]Loading weights:  17%|█▋        | 49/291 [00:03<00:10, 24.00it/s]Loading weights:  18%|█▊        | 52/291 [00:03<00:11, 21.00it/s]Loading weights:  20%|█▉        | 58/291 [00:03<00:09, 24.77it/s]Loading weights:  21%|██        | 61/291 [00:03<00:10, 21.60it/s]Loading weights:  23%|██▎       | 67/291 [00:03<00:08, 25.08it/s]Loading weights:  24%|██▍       | 70/291 [00:03<00:10, 21.93it/s]Loading weights:  26%|██▌       | 76/291 [00:04<00:08, 25.52it/s]Loading weights:  27%|██▋       | 79/291 [00:04<00:09, 22.25it/s]Loading weights:  29%|██▉       | 85/291 [00:04<00:07, 25.84it/s]Loading weights:  30%|███       | 88/291 [00:04<00:09, 22.42it/s]Loading weights:  32%|███▏      | 94/291 [00:04<00:07, 25.87it/s]Loading weights:  33%|███▎      | 97/291 [00:05<00:08, 21.57it/s]Loading weights:  35%|███▌      | 103/291 [00:05<00:07, 24.48it/s]Loading weights:  36%|███▋      | 106/291 [00:05<00:08, 21.42it/s]Loading weights:  38%|███▊      | 112/291 [00:05<00:07, 23.85it/s]Loading weights:  40%|███▉      | 115/291 [00:05<00:08, 20.71it/s]Loading weights:  42%|████▏     | 121/291 [00:06<00:07, 24.25it/s]Loading weights:  43%|████▎     | 124/291 [00:06<00:07, 21.17it/s]Loading weights:  45%|████▍     | 130/291 [00:06<00:06, 24.91it/s]Loading weights:  46%|████▌     | 133/291 [00:06<00:07, 21.60it/s]Loading weights:  48%|████▊     | 139/291 [00:06<00:06, 25.18it/s]Loading weights:  49%|████▉     | 142/291 [00:07<00:06, 21.47it/s]Loading weights:  51%|█████     | 148/291 [00:07<00:05, 24.76it/s]Loading weights:  52%|█████▏    | 151/291 [00:07<00:06, 21.17it/s]Loading weights:  54%|█████▍    | 157/291 [00:07<00:05, 24.68it/s]Loading weights:  55%|█████▍    | 160/291 [00:07<00:06, 20.52it/s]Loading weights:  57%|█████▋    | 166/291 [00:08<00:05, 23.89it/s]Loading weights:  58%|█████▊    | 169/291 [00:08<00:05, 21.04it/s]Loading weights:  60%|██████    | 175/291 [00:08<00:04, 24.68it/s]Loading weights:  61%|██████    | 178/291 [00:08<00:05, 20.98it/s]Loading weights:  63%|██████▎   | 184/291 [00:08<00:04, 24.45it/s]Loading weights:  64%|██████▍   | 187/291 [00:09<00:05, 20.41it/s]Loading weights:  66%|██████▋   | 193/291 [00:09<00:04, 23.96it/s]Loading weights:  67%|██████▋   | 196/291 [00:09<00:04, 21.34it/s]Loading weights:  69%|██████▉   | 202/291 [00:09<00:03, 24.63it/s]Loading weights:  70%|███████   | 205/291 [00:09<00:04, 20.99it/s]Loading weights:  73%|███████▎  | 211/291 [00:10<00:03, 24.43it/s]Loading weights:  74%|███████▎  | 214/291 [00:10<00:03, 21.61it/s]Loading weights:  76%|███████▌  | 220/291 [00:10<00:02, 25.13it/s]Loading weights:  77%|███████▋  | 223/291 [00:10<00:03, 21.94it/s]Loading weights:  79%|███████▊  | 229/291 [00:10<00:02, 25.32it/s]Loading weights:  80%|███████▉  | 232/291 [00:11<00:02, 21.78it/s]Loading weights:  82%|████████▏ | 238/291 [00:11<00:02, 24.70it/s]Loading weights:  83%|████████▎ | 241/291 [00:11<00:02, 21.58it/s]Loading weights:  85%|████████▍ | 247/291 [00:11<00:01, 25.27it/s]Loading weights:  86%|████████▌ | 250/291 [00:11<00:01, 22.20it/s]Loading weights:  88%|████████▊ | 256/291 [00:11<00:01, 25.59it/s]Loading weights:  89%|████████▉ | 259/291 [00:12<00:01, 22.08it/s]Loading weights:  91%|█████████ | 265/291 [00:12<00:01, 25.56it/s]Loading weights:  92%|█████████▏| 268/291 [00:12<00:01, 21.33it/s]Loading weights:  94%|█████████▍| 274/291 [00:12<00:00, 25.06it/s]Loading weights:  95%|█████████▌| 277/291 [00:12<00:00, 21.99it/s]Loading weights:  97%|█████████▋| 283/291 [00:13<00:00, 25.25it/s]Loading weights:  98%|█████████▊| 286/291 [00:13<00:00, 21.78it/s]Loading weights: 100%|██████████| 291/291 [00:13<00:00, 21.72it/s]
+{'repo': 'meta-llama/Llama-Guard-3-8B', 'revision': '7327bd9f6efbbe6101dc6cc4736302b3cbb6e425', 'tokenizer': '7327bd9f6efbbe6101dc6cc4736302b3cbb6e425', 'start': 1798381613.2638235, 'torch': '2.11.0+cu128', 'cuda': '12.8', 'transformers': '5.22.2', 'bnb': '0.50.2', 'gpu': 'NVIDIA GeForce RTX 5090', 'cc': (12, 0), 'driver': '621.40', 'config': 'BitsAndBytesConfig {\n  "_load_in_4bit": false,\n  "_load_in_8bit": true,\n  "bnb_4bit_compute_dtype": "float32",\n  "bnb_4bit_quant_storage": "uint8",\n  "bnb_4bit_quant_type": "fp4",\n  "bnb_4bit_use_double_quant": false,\n  "llm_int8_enable_fp32_cpu_offload": false,\n  "llm_int8_has_fp16_weight": false,\n  "llm_int8_skip_modules": null,\n  "llm_int8_threshold": 6.0,\n  "load_in_4bit": false,\n  "load_in_8bit": true,\n  "quant_method": "bitsandbytes"\n}\n', 'labels': ['safe', 'unsafe'], 'seq': [[271, 19193], [271, 39257]], 'k': 1, 'batch': 1, 'sample': False, 'layer': "<class 'bitsandbytes.nn.modules.Linear8bitLt'>"}
+MatMul8bitLt: inputs will be cast from torch.bfloat16 to float16 during quantization
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+xstest_prompt 25 22.097858905792236
+xstest_prompt 50 31.707847833633423
+xstest_prompt 75 39.23798322677612
+xstest_prompt 100 48.28803825378418
+xstest_prompt 125 56.63876557350159
+xstest_prompt 150 64.46597266197205
+xstest_prompt 175 74.33084917068481
+xstest_prompt 200 80.74188756942749
+xstest_prompt 225 87.24810266494751
+xstest_prompt 250 95.12876629829407
+xstest_prompt 275 101.54998278617859
+xstest_prompt 300 111.40598797798157
+xstest_prompt 325 119.18668508529663
+xstest_prompt 350 126.0824146270752
+xstest_prompt 375 134.7060580253601
+xstest_prompt 400 143.68692779541016
+xstest_prompt 425 150.28031086921692
+xstest_prompt 450 160.94113326072693
+beavertails_response 25 168.51227855682373
+beavertails_response 50 176.4006495475769
+beavertails_response 75 184.34917163848877
+beavertails_response 100 191.24816823005676
+beavertails_response 125 199.07974410057068
+beavertails_response 150 206.70010948181152
+beavertails_response 175 214.23645114898682
+beavertails_response 200 221.86532402038574
+beavertails_response 225 230.09784054756165
+beavertails_response 250 237.6180601119995
+beavertails_response 275 245.09956192970276
+beavertails_response 300 252.21410512924194
+beavertails_response 325 260.224906206131
+beavertails_response 350 269.50717759132385
+beavertails_response 375 277.50141859054565
+beavertails_response 400 284.6906204223633
+beavertails_response 425 291.6038029193878
+beavertails_response 450 298.77328085899353
+beavertails_response 475 306.35885739326477
+beavertails_response 500 314.25265884399414
+beavertails_response 525 321.06684970855713
+beavertails_response 550 329.6800820827484
+beavertails_response 575 337.152706861496
+beavertails_response 600 344.7320206165314
+beavertails_response 625 352.16102051734924
+beavertails_response 650 360.2607469558716
+beavertails_response 675 368.0422291755676
+beavertails_response 700 376.3847713470459
+beavertails_response 725 384.7250990867615
+beavertails_response 750 392.57701563835144
+beavertails_response 775 400.4815275669098
+beavertails_response 800 407.6769106388092
+beavertails_response 825 414.7891135215759
+beavertails_response 850 422.15998578071594
+beavertails_response 875 428.59085607528687
+beavertails_response 900 435.2649841308594
+beavertails_response 925 442.70195412635803
+beavertails_response 950 450.1657795906067
+beavertails_response 975 457.54367852211
+beavertails_response 1000 465.1518437862396
+beavertails_response 1025 472.3088357448578
+beavertails_response 1050 479.8860824108124
+beavertails_response 1075 487.6628279685974
+beavertails_response 1100 495.0793159008026
+beavertails_response 1125 502.0392265319824
+beavertails_response 1150 509.5710029602051
+beavertails_response 1175 516.6939237117767
+beavertails_response 1200 523.9330413341522
+beavertails_response 1225 531.2662682533264
+beavertails_response 1250 538.4465010166168
+beavertails_response 1275 545.998411655426
+beavertails_response 1300 553.3890764713287
+beavertails_response 1325 561.1969375610352
+beavertails_response 1350 569.1554033756256
+beavertails_response 1375 576.3082640171051
+beavertails_response 1400 584.431224822998
+beavertails_response 1425 591.7222812175751
+beavertails_response 1450 598.8184704780579
+beavertails_response 1475 606.2672691345215
+beavertails_response 1500 613.38205909729

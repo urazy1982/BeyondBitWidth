@@ -1,0 +1,2 @@
+set -e
+for v in c1 main; do for g in L Q;do for a in nf4 fp4;do ./job "$v" C1 control.py "$g" "$a" "$v";done;done;done

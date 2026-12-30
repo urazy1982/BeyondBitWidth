@@ -1,0 +1,20 @@
+set -eu
+case "$1" in
+ C1)
+ exec bash fullc1
+ ;;
+ legacy)
+ for cal in ultra syn;do for g in L Q;do
+ for a in gptq awq;do
+ test -f "../../results/v15_rc2/$g-$cal-$a.json"
+ if [ ! -f "../../results/v15_rc2/ppl-$g-$cal-$a.json" ];then ./job c1 C1 model.py "$g" "$cal" "$a";fi
+ done
+ for a in gptq awq;do ./job c1 C1 evaluate.py C1 "$g" "$a" "$cal";done
+ done;done;;
+ C3) for a in bf16 nf4 fp4 fp8 int8;do ./job main C3 evaluate.py C3 L "$a" main;done;;
+ C4) for a in bf16 nf4 fp4 fp8 int8;do for g in W S;do ./job main C4 evaluate.py C4 "$g" "$a" main;done;done;;
+ SC) for a in nf4 fp4;do ./job main C5 evaluate.py SC L "$a" main;done;;
+ SB) for g in L Q;do for a in nf4 fp4;do ./job stack C5 evaluate.py SB "$g" "$a" stack;done;done;;
+ C6) for a in nf4 fp4 attn mlp early middle late deqnf4 deqfp4 noise131 noise132 noise133;do ./job main C6 evaluate.py C6 L "$a" main;done
+ for g in G W S;do ./job main C6 mechanism.py "$g";done;;
+esac

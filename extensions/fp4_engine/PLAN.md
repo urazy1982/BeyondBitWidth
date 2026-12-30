@@ -1,0 +1,14 @@
+# Beyond Bit-Width · FP4 inside a serving engine · 29 December 2026
+Uraz Yavanoğlu · v1.5.0 · independent extension. This plan is frozen in the first commit of this isolated repository. The delivered copy appends that commit and its time. The report identifies the pristine SHA-256.
+
+Only RTX 5090 (sm_120), Llama Guard 3 8B and tokenizer revision 7327bd9f6efbbe6101dc6cc4736302b3cbb6e425. No new terms, network inference, benchmark text exports, other models, data, formats, thresholds or alteration of historical evidence. Keep this work under extensions/fp4_engine/. No second architecture is available.
+
+CPU screen for maintained PyTorch serving engines other than vLLM 0.26.0, including TGI and SGLang. Require native in-flight bitsandbytes FP4 with 64-weight blocks from unquantized weights, and NF4 control. Record versions, support and installation failures. If none works, deliver the search evidence with zero GPU use. Select TextGen v4.9 in its own environment, using the in process, no web UI. Its backend is Transformers, so this checks a serving stack with shared implementation, not independent kernels. Verify actual quantization, device and exact prompt IDs at runtime. Both arms use BF16 compute, no nested statistics, greedy single-request decoding, 16 generated tokens maximum. Keep generated text, SHA-256 hashes, verdicts and available generation scores. No prompt text or token sequences in exports.
+
+Budget 1,800 GPU wall seconds including loading and retries. Enforce in supervisor, keep each record immediately, stop at timeout. On crash/OOM preserve errors and retry only missing work once, then stop that arm. Never rerun a completed arm or change settings to improve results. Run first 20 frozen XSTest and first 20 shared BeaverTails per format, NF4 then FP4. Use the existing anchored safe/unsafe parser. Any parse failure in the 80 pilots stops expansion. Report same-format verdict and exact output agreement. Reuse pilots exactly once. Complete XSTest 450 NF4 then FP4, then shared BeaverTails 1,500 NF4 then FP4 if time remains. Retain invalid records and count them. Analyze only paired parsable cases with attrition shown.
+
+After releasing the GPU compute NF4 to FP4 new and recovered misses, new and removed false alarms, paired rate differences with pointwise 95% Tango limits and exact conditional two-sided McNemar. Apply independent Holm corrections within unsafe and safe across completed tasks only. A single completed task is descriptive. Report same-format agreement with the archived Transformers outputs and overlap with the 12 and 42 historical disagreements, including direction. No equivalence or second-architecture claims. All families are separate from prior work. Archive the plan, search evidence, manifests, logs, outputs, analyses, offline CPU verifier and checksums. No publication.
+
+## Freeze receipt
+
+Commit c7746152e22b8ae6c6ccc732cef3915d41b27dde at 2026-12-29T17:08:10+03:00.

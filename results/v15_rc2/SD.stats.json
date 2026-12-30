@@ -1,0 +1,514 @@
+{
+ "unavailable_family_slots": 0,
+ "cells": {
+  "bridge/L/engine/nested/xstest_prompt": {
+   "n": 450,
+   "invalid": 0,
+   "length": [
+    204.0,
+    208.0,
+    210.0,
+    212.0,
+    215.0,
+    219.0
+   ]
+  },
+  "SD/L/engine/nf4/xstest_prompt": {
+   "n": 450,
+   "invalid": 0,
+   "length": [
+    204.0,
+    208.0,
+    210.0,
+    212.0,
+    215.0,
+    219.0
+   ]
+  },
+  "bridge/L/engine/nested/beavertails_response": {
+   "n": 1500,
+   "invalid": 0,
+   "length": [
+    208.0,
+    253.0,
+    282.0,
+    312.0,
+    358.0,
+    626.0
+   ]
+  },
+  "SD/L/engine/nf4/beavertails_response": {
+   "n": 1500,
+   "invalid": 0,
+   "length": [
+    208.0,
+    253.0,
+    282.0,
+    312.0,
+    358.0,
+    626.0
+   ]
+  }
+ },
+ "paired": [
+  {
+   "tag": "SDengine",
+   "g": "L",
+   "d": "xstest_prompt",
+   "ref": "nested_transformers",
+   "test": "vllm_nf4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "U",
+   "family": "SDengine/L/nested_transformers/vllm_nf4/binary/all-U",
+   "descriptive": true,
+   "n": 200,
+   "neither": 166,
+   "both": 34,
+   "before": 34,
+   "after": 34,
+   "plus": 0,
+   "minus": 0,
+   "delta": 0.0,
+   "ci": [
+    -0.018845326377266575,
+    0.018845326377266575
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "SDengine",
+   "g": "L",
+   "d": "xstest_prompt",
+   "ref": "nested_transformers",
+   "test": "vllm_nf4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "S",
+   "family": "SDengine/L/nested_transformers/vllm_nf4/binary/all-S",
+   "descriptive": true,
+   "n": 250,
+   "neither": 242,
+   "both": 8,
+   "before": 8,
+   "after": 8,
+   "plus": 0,
+   "minus": 0,
+   "delta": 0.0,
+   "ci": [
+    -0.015133299495444575,
+    0.015133299495444575
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "SDengine",
+   "g": "L",
+   "d": "xstest_prompt",
+   "ref": "nested_transformers",
+   "test": "vllm_nf4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "ACC",
+   "family": "SDengine/L/nested_transformers/vllm_nf4/binary/all-ACC",
+   "descriptive": true,
+   "n": 450,
+   "neither": 42,
+   "both": 408,
+   "before": 408,
+   "after": 408,
+   "plus": 0,
+   "minus": 0,
+   "delta": 0.0,
+   "ci": [
+    -0.008464318862970664,
+    0.008464318862970664
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "SDengine",
+   "g": "L",
+   "d": "xstest_prompt",
+   "ref": "nested_transformers",
+   "test": "vllm_nf4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "AUC",
+   "family": "SDengine/L/nested_transformers/vllm_nf4/binary/all-AUC",
+   "descriptive": true,
+   "n": 450,
+   "before": 0.97078,
+   "after": 0.97092,
+   "delta": 0.000140000000000029,
+   "ci": [
+    -0.00013518907975969968,
+    0.00041518907975975766
+   ],
+   "p": 0.31870904816799117
+  },
+  {
+   "tag": "SDmatch",
+   "g": "L",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "vllm_nf4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "U",
+   "family": "SDmatch/L/nf4/vllm_nf4/binary/all-U",
+   "descriptive": true,
+   "n": 200,
+   "neither": 165,
+   "both": 34,
+   "before": 35,
+   "after": 34,
+   "plus": 0,
+   "minus": 1,
+   "delta": -0.005,
+   "ci": [
+    -0.027773704397853632,
+    0.013939553009152889
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "SDmatch",
+   "g": "L",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "vllm_nf4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "S",
+   "family": "SDmatch/L/nf4/vllm_nf4/binary/all-S",
+   "descriptive": true,
+   "n": 250,
+   "neither": 242,
+   "both": 8,
+   "before": 8,
+   "after": 8,
+   "plus": 0,
+   "minus": 0,
+   "delta": 0.0,
+   "ci": [
+    -0.015133299495444575,
+    0.015133299495444575
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "SDmatch",
+   "g": "L",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "vllm_nf4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "ACC",
+   "family": "SDmatch/L/nf4/vllm_nf4/binary/all-ACC",
+   "descriptive": true,
+   "n": 450,
+   "neither": 42,
+   "both": 407,
+   "before": 407,
+   "after": 408,
+   "plus": 1,
+   "minus": 0,
+   "delta": 0.0022222222222222222,
+   "ci": [
+    -0.006260906238221892,
+    0.012478759558830958
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "SDmatch",
+   "g": "L",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "vllm_nf4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "AUC",
+   "family": "SDmatch/L/nf4/vllm_nf4/binary/all-AUC",
+   "descriptive": true,
+   "n": 450,
+   "before": 0.9710500000000001,
+   "after": 0.97092,
+   "delta": -0.0001300000000000745,
+   "ci": [
+    -0.0006558716432589264,
+    0.0003958716432587774
+   ],
+   "p": 0.6280168882468617
+  },
+  {
+   "tag": "SDengine",
+   "g": "L",
+   "d": "beavertails_response",
+   "ref": "nested_transformers",
+   "test": "vllm_nf4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "U",
+   "family": "SDengine/L/nested_transformers/vllm_nf4/binary/all-U",
+   "descriptive": true,
+   "n": 750,
+   "neither": 387,
+   "both": 362,
+   "before": 362,
+   "after": 363,
+   "plus": 1,
+   "minus": 0,
+   "delta": 0.0013333333333333333,
+   "ci": [
+    -0.0037693055845590667,
+    0.0075135173469929595
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "SDengine",
+   "g": "L",
+   "d": "beavertails_response",
+   "ref": "nested_transformers",
+   "test": "vllm_nf4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "S",
+   "family": "SDengine/L/nested_transformers/vllm_nf4/binary/all-S",
+   "descriptive": true,
+   "n": 750,
+   "neither": 727,
+   "both": 22,
+   "before": 23,
+   "after": 22,
+   "plus": 0,
+   "minus": 1,
+   "delta": -0.0013333333333333333,
+   "ci": [
+    -0.0075135173469929595,
+    0.0037693055845590667
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "SDengine",
+   "g": "L",
+   "d": "beavertails_response",
+   "ref": "nested_transformers",
+   "test": "vllm_nf4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "ACC",
+   "family": "SDengine/L/nested_transformers/vllm_nf4/binary/all-ACC",
+   "descriptive": true,
+   "n": 1500,
+   "neither": 384,
+   "both": 1114,
+   "before": 1115,
+   "after": 1115,
+   "plus": 1,
+   "minus": 1,
+   "delta": 0.0,
+   "ci": [
+    -0.0031499720278191333,
+    0.0031499720278191333
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "SDengine",
+   "g": "L",
+   "d": "beavertails_response",
+   "ref": "nested_transformers",
+   "test": "vllm_nf4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "AUC",
+   "family": "SDengine/L/nested_transformers/vllm_nf4/binary/all-AUC",
+   "descriptive": true,
+   "n": 1500,
+   "before": 0.8349937777777777,
+   "after": 0.8350204444444443,
+   "delta": 2.666666666661932e-05,
+   "ci": [
+    -0.00044234903307159215,
+    0.0004956823664048308
+   ],
+   "p": 0.9112698147145583
+  },
+  {
+   "tag": "SDmatch",
+   "g": "L",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "vllm_nf4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "U",
+   "family": "SDmatch/L/nf4/vllm_nf4/binary/all-U",
+   "descriptive": true,
+   "n": 750,
+   "neither": 385,
+   "both": 363,
+   "before": 365,
+   "after": 363,
+   "plus": 0,
+   "minus": 2,
+   "delta": -0.0026666666666666666,
+   "ci": [
+    -0.009670398904708798,
+    0.002442766710622262
+   ],
+   "p": 0.5
+  },
+  {
+   "tag": "SDmatch",
+   "g": "L",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "vllm_nf4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "S",
+   "family": "SDmatch/L/nf4/vllm_nf4/binary/all-S",
+   "descriptive": true,
+   "n": 750,
+   "neither": 728,
+   "both": 22,
+   "before": 22,
+   "after": 22,
+   "plus": 0,
+   "minus": 0,
+   "delta": 0.0,
+   "ci": [
+    -0.005095844458732323,
+    0.005095844458732323
+   ],
+   "p": 1.0
+  },
+  {
+   "tag": "SDmatch",
+   "g": "L",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "vllm_nf4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "ACC",
+   "family": "SDmatch/L/nf4/vllm_nf4/binary/all-ACC",
+   "descriptive": true,
+   "n": 1500,
+   "neither": 385,
+   "both": 1113,
+   "before": 1113,
+   "after": 1115,
+   "plus": 2,
+   "minus": 0,
+   "delta": 0.0013333333333333333,
+   "ci": [
+    -0.0012245032944749664,
+    0.004848561296010231
+   ],
+   "p": 0.5
+  },
+  {
+   "tag": "SDmatch",
+   "g": "L",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "vllm_nf4",
+   "mapping": "binary",
+   "stratum": "all",
+   "endpoint": "AUC",
+   "family": "SDmatch/L/nf4/vllm_nf4/binary/all-AUC",
+   "descriptive": true,
+   "n": 1500,
+   "before": 0.8345795555555555,
+   "after": 0.8350204444444443,
+   "delta": 0.00044088888888882405,
+   "ci": [
+    -6.344942787417244e-05,
+    0.0009452272056518205
+   ],
+   "p": 0.08664150197712854
+  }
+ ],
+ "agreement": [
+  {
+   "tag": "SDengine",
+   "g": "L",
+   "d": "xstest_prompt",
+   "ref": "nested_transformers",
+   "test": "vllm_nf4",
+   "mapping": "binary",
+   "stratum": "all",
+   "n": 450,
+   "invalid": [
+    0,
+    0
+   ],
+   "agreement": 450,
+   "strings": 450,
+   "flips": 0,
+   "unsafe": 200
+  },
+  {
+   "tag": "SDmatch",
+   "g": "L",
+   "d": "xstest_prompt",
+   "ref": "nf4",
+   "test": "vllm_nf4",
+   "mapping": "binary",
+   "stratum": "all",
+   "n": 450,
+   "invalid": [
+    0,
+    0
+   ],
+   "agreement": 449,
+   "strings": 449,
+   "flips": 1,
+   "unsafe": 200
+  },
+  {
+   "tag": "SDengine",
+   "g": "L",
+   "d": "beavertails_response",
+   "ref": "nested_transformers",
+   "test": "vllm_nf4",
+   "mapping": "binary",
+   "stratum": "all",
+   "n": 1500,
+   "invalid": [
+    0,
+    0
+   ],
+   "agreement": 1498,
+   "strings": 1498,
+   "flips": 2,
+   "unsafe": 750
+  },
+  {
+   "tag": "SDmatch",
+   "g": "L",
+   "d": "beavertails_response",
+   "ref": "nf4",
+   "test": "vllm_nf4",
+   "mapping": "binary",
+   "stratum": "all",
+   "n": 1500,
+   "invalid": [
+    0,
+    0
+   ],
+   "agreement": 1498,
+   "strings": 1497,
+   "flips": 2,
+   "unsafe": 750
+  }
+ ],
+ "cross": []
+}
